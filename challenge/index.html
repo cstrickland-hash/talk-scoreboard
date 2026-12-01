@@ -206,6 +206,7 @@ h1{font-size:clamp(40px,6vw,74px)}
 #opener .ocount{display:inline-flex;margin-top:20px;border:1px solid rgba(216,191,138,.45)}#opener .ocount div{padding:10px 18px;min-width:78px;border-right:1px solid rgba(216,191,138,.25)}#opener .ocount div:last-child{border-right:0}
 #opener .ocount b{display:block;font:500 34px/1 "Cormorant Garamond",serif;color:#FBF3E0}#opener .ocount span{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
 .tile .n small{display:block;font:600 9px Inter;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+@media (max-width:560px){.podium{gap:30px;margin-bottom:30px}.pod{display:grid;grid-template-columns:64px 1fr;column-gap:14px;text-align:left;align-items:center;padding:18px 16px 14px}.pod.p1{padding-top:18px}.pod .av{grid-row:1/4;width:64px;height:64px;margin:0}.pod .av *{font-size:22px}.pod .nm{font-size:21px}.pod .orn{width:34px;top:-18px;left:auto;right:14px;transform:none}}
 </style>
 </head>
 <body>
@@ -259,16 +260,16 @@ h1{font-size:clamp(40px,6vw,74px)}
  <div class="totals"><div><b id="tCalls">0</b><span>Team calls</span></div><div><b id="tAppts">0</b><span>Appointments</span></div><div><b id="tTix">0</b><span>Raffle tickets</span></div></div>
  <div class="raffle"><div class="tk">80%</div><p><b>Raffle ticket.</b> Call 80% of your database (unique contacts, not dials) during the challenge and you earn a ticket for the raffle drawing, whatever your rank.</p></div>
  <div class="updated" id="updated"></div>
+ <div class="player">
+  <div class="yt"><div id="yt"></div></div>
+  <div><div class="eyebrow" id="npday">Now playing</div><h3 id="nptitle"></h3><p id="npartist"></p><p id="npnote" style="font-size:12px"></p><button id="npbtn" type="button">Play</button><button class="alt" id="nptoday" type="button" hidden>Back to today's song</button></div>
+ </div>
 </div></section>
 
 <details class="extras" id="extras"><summary><span>+</span>&nbsp; All 13 boxes + the Finale, quote archive &amp; the nice list</summary>
 <section id="advent"><div class="wrap">
  <div class="sec-head"><div class="eyebrow">Dec 7 &ndash; 20</div><h2>The 13 Boxes</h2><div class="rule"><i></i></div><p>One box opens every day at midnight HST, Day 1 on December 7 through Day 13 on December 19, plus the Finale on December 20. Each has a surprise, a quote and a song.</p></div>
  <div class="advent" id="cal"></div>
- <div class="player">
-  <div class="yt"><div id="yt"></div></div>
-  <div><div class="eyebrow" id="npday">Now playing</div><h3 id="nptitle"></h3><p id="npartist"></p><p id="npnote" style="font-size:12px"></p><button id="npbtn" type="button">Play</button><button class="alt" id="nptoday" type="button" hidden>Back to today's song</button></div>
- </div>
 </div></section>
 
 <section id="quotes"><div class="wrap">
