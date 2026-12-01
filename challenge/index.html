@@ -407,10 +407,10 @@ fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}
  var b=BURST[gag],t1=setTimeout(function(){burst(b[1],b[2])},b[0]*1000),t2=setTimeout(clip,(b[0]+1.3)*1000),t3,closed=false,oP=null,oSound=false;
  function clip(){var c=window.DDC_INTRO_CLIP;if(closed)return;if(!c||!window.ddcOnYT){done();return}
   var box=document.createElement('div');box.className='clipbox';box.innerHTML='<div class="cv"><div id="olafp"></div></div><div class="cc"><span>'+esc(c.title)+'</span><span id="olafsnd">Tap for sound</span></div>';I.appendChild(box);I.classList.add('clip');window.ddcIntroClip=true;
-  var ready=false;t3=setTimeout(function(){if(!ready)done()},4000);
-  window.ddcOnYT(function(){if(closed)return;oP=new YT.Player('olafp',{videoId:c.youtube,playerVars:{autoplay:1,mute:1,playsinline:1,rel:0,controls:0,start:c.start||0,end:(c.start||0)+(c.seconds||20)},
-   events:{onReady:function(e){ready=true;clearTimeout(t3);e.target.mute();e.target.playVideo();box.classList.add('on');t3=setTimeout(done,((c.seconds||20)+1.5)*1000)},
-    onStateChange:function(e){if(e.data===0)done()},onError:function(){done()}}})})}
+  var ready=false,playT=false;t3=setTimeout(function(){if(!ready)done()},4000);
+  window.ddcOnYT(function(){if(closed)return;oP=new YT.Player('olafp',{host:'https://www.youtube-nocookie.com',videoId:c.youtube,playerVars:{autoplay:1,mute:1,playsinline:1,rel:0,controls:0,start:c.start||0,end:(c.start||0)+(c.seconds||20)},
+   events:{onReady:function(e){ready=true;clearTimeout(t3);e.target.mute();e.target.playVideo();box.classList.add('on');t3=setTimeout(done,((c.seconds||20)+30)*1000)},
+    onStateChange:function(e){if(e.data===0)done();if(e.data===1&&!playT){playT=true;clearTimeout(t3);t3=setTimeout(done,((c.seconds||20)+1)*1000)}},onError:function(){done()}}})})}
  function done(){if(closed)return;closed=true;window.ddcIntroClip=false;clearTimeout(t1);clearTimeout(t2);clearTimeout(t3);try{oP&&oP.stopVideo&&oP.stopVideo()}catch(_){}if(oSound&&window.ddcGesture)setTimeout(function(){window.ddcGesture()},200);I.classList.add('out');document.documentElement.style.overflow='';setTimeout(function(){I.className='';I.style.display='none'},850)}
  document.getElementById('iskip').addEventListener('click',function(){done()});
  I.addEventListener('pointerdown',function(e){if(e.target.id==='iskip')return;if(oP&&oP.unMute){oP.unMute();oP.setVolume(80);oSound=true;var t=document.getElementById('olafsnd');if(t)t.textContent='Sound on'}else{window.ddcGesture&&window.ddcGesture()}});
