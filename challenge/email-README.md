@@ -69,3 +69,10 @@ FUB email is built for leads, so Gmail or Mailchimp is usually easier for an age
 - **Morning reminder line** (burgundy bar under the header): text comes from `reminder` in `challenge/data/challenge.json` (set in `ci/challenge_config.json`).
 - **Advent tile of the day** and **Villain of the Day**: pulled from `challenge/data/advent.json` for the email's date (Dec 1 to 25, HST). Edit that file to change a day's surprise, villain quote, or song.
 - Images are hosted on the GitHub Pages site (`challenge/img/...`), JPG/PNG only so Outlook and Gmail render them.
+
+## v4: The 13 Days of Christmas (Dec 1, 2026)
+- Renamed to "The 13 Days of Christmas". `data/advent.json` now has 14 boxes: Day 1 = Dec 7 ... Day 13 = Dec 19, plus the Finale box on Dec 20 (`label`, `date`, `quote`, `song`). A `teaser` object drives the pre-Dec 7 opener (countdown + sneak-peek box). Old 25-day file: /workspace/xmas-challenge/advent-25day-backup.json (box only).
+- Page flow: full-screen Christmas Quote of the Day opener, then a click starts the day's song and opens today's box, then "On to the scoreboard". The scoreboard shows only header + countdown, the reminder, prizes, the leaderboard (rank, name/photo, calls, appts, points, database called, raffle), totals and the song player. All 13 boxes, the quote archive, hosts and the nice list sit in a collapsed section.
+- Clips are optional buttons only ("Watch the scene", "Olaf clip"). They're official studio or rights-holder uploads, embed-verified.
+- The villain concept and the snowman intro are removed.
+- The Render mirror (talk-scoreboard.onrender.com) serves /workspace/the-draw/site_public/challenge/, a copy. After changes, re-copy: `cp -a challenge/. /workspace/the-draw/site_public/challenge/`.
