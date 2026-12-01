@@ -76,3 +76,9 @@ FUB email is built for leads, so Gmail or Mailchimp is usually easier for an age
 - Clips are optional buttons only ("Watch the scene", "Olaf clip"). They're official studio or rights-holder uploads, embed-verified.
 - The villain concept and the snowman intro are removed.
 - The Render mirror (talk-scoreboard.onrender.com) serves /workspace/the-draw/site_public/challenge/, a copy. After changes, re-copy: `cp -a challenge/. /workspace/the-draw/site_public/challenge/`.
+
+## v4.1 (Dec 1, 2026)
+- Opener: the screen is gift-wrapped (burgundy wrap, gold ribbons, bow). The day's character (original art in `img/cast/*.webp`) crosses the screen with a one-line gag, then the quote card appears with one button: **See the Scoreboard**. That click starts the day's song with sound and plays the unwrap: the bow lifts, the ribbons slide off, the wrap parts, and a gold burst with sparkles fades into the scoreboard (about 2.3 seconds). Skip jumps straight to the quote. Reduced motion skips the scene and uses a short gold fade.
+- Each quote in `advent.json` has `character, line, cast, move (walk/run/sneak/gallop/sled/tumble), gag`.
+- There is no music UI. Autoplay with sound is tried on load; otherwise the first pointerdown, keydown or touchstart anywhere starts it. The 200x200 YouTube player stays visible under the leaderboard because YouTube requires a visible player.
+- Movie clips are removed. Team photos are back in the hero. The garland uses `img/garland-sym.webp`, a mirrored version that is exactly centered.
