@@ -77,6 +77,11 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
   <div style="{S}font-size:13px;color:{MUTED};margin-top:8px">{movertxt}</div></td>
  </tr></table>
 </td></tr>
+<tr><td style="padding:6px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+ <td align="center" width="33%"><img src="{PAGE}img/devin-elf.jpg" width="72" height="72" alt="Devin the Elf" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Devin the Elf</b></div></td>
+ <td align="center" width="33%"><img src="{PAGE}img/amelia-elf.jpg" width="72" height="72" alt="Amelia the Elf" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Amelia the Elf</b></div></td>
+ <td align="center" width="33%"><img src="{PAGE}img/christopher-reindeer.jpg" width="72" height="72" alt="Christopher the Reindeer" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Christopher</b> · cheering, not competing</div></td>
+</tr></table></td></tr>
 <tr><td style="padding:14px 18px 0"><div style="{F}font-size:24px;font-weight:bold;color:{PINE}">Top of the Nice List</div>
  <div style="{S}font-size:12px;color:{MUTED}">{"SAMPLE · " if sample else ""}Updated {gen.strftime("%a %b %-d, %-I:%M %p")} HST</div></td></tr>
 <tr><td style="padding:12px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{pod}</tr></table></td></tr>
