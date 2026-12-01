@@ -190,8 +190,7 @@
  "va_exclusions": [
   {
    "user_id": 130,
-   "agent": "Joey Carter Jr.",
-   "va": "Elle Munoz",
+   "agent": "FUB user 130",
    "windows_hst": [
     {
      "days": [
@@ -208,7 +207,7 @@
     }
    ],
    "also_exclude_appointments": true,
-   "source": "FUB call log for seat 130, Oct 29 to Nov 24 2026: Elle's dialing sessions all fall between about 1:00 PM and 9:00 PM HST (her Philippine morning). Not confirmed by Elle or Christopher.",
+   "source": "Observed VA calling window from FUB call history. Details kept on the office box, not in this public repo.",
    "verified": false
   }
  ],
