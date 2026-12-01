@@ -29,11 +29,8 @@ jobs:
         env:
           FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
         run: python3 ci/refresh.py
-      - name: December Databank Challenge data (sample until Dec 7 HST)
-        continue-on-error: true
-        env:
-          FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
-        run: python3 ci/challenge.py && python3 ci/challenge_email.py --out challenge/email
+      # The 13 Days of Christmas data is computed hourly 8 AM-8 PM HST by challenge-refresh.yml, which commits
+      # challenge/data/challenge.json and dispatches this workflow; this job publishes the committed copy.
       - name: Decide whether to deploy
         id: gate
         run: |

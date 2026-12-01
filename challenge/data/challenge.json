@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:59:31Z",
+ "generated_at": "2026-12-01T12:29:26Z",
  "mode": "PREVIEW",
  "phase": "pre",
  "challenge": {
@@ -38,26 +38,6 @@
   ]
  },
  "rows": [
-  {
-   "name": "Alan Koenig",
-   "initials": "AK",
-   "photo": null,
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": true,
-   "rank": 1
-  },
   {
    "name": "Amy Marksberry",
    "initials": "AM",
@@ -141,7 +121,7 @@
   {
    "name": "Anthony Cox",
    "initials": "AC",
-   "photo": null,
+   "photo": "assets/agents/anthony-cox.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -461,7 +441,7 @@
   {
    "name": "Faye Falcon",
    "initials": "FF",
-   "photo": null,
+   "photo": "assets/agents/faye-falcon.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -481,7 +461,7 @@
   {
    "name": "Hervick Fender",
    "initials": "HF",
-   "photo": null,
+   "photo": "assets/agents/hervick-fender.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -601,7 +581,7 @@
   {
    "name": "Kristi Shumaker",
    "initials": "KS",
-   "photo": null,
+   "photo": "assets/agents/kristi-shumaker.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -641,7 +621,7 @@
   {
    "name": "Kylah Gruspe",
    "initials": "KG",
-   "photo": null,
+   "photo": "assets/agents/kylah-gruspe.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -656,26 +636,6 @@
    "tagged": null,
    "tagged_and_called": null,
    "no_fub": false,
-   "rank": 1
-  },
-  {
-   "name": "Kyle Gephart",
-   "initials": "KG",
-   "photo": null,
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": true,
    "rank": 1
   },
   {
@@ -781,7 +741,7 @@
   {
    "name": "Oak Gjonaj",
    "initials": "OG",
-   "photo": null,
+   "photo": "assets/agents/oak-gjonaj.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -841,7 +801,7 @@
   {
    "name": "Teondra Mills",
    "initials": "TM",
-   "photo": null,
+   "photo": "assets/agents/teondra-mills.jpg",
    "calls": 0,
    "appointments": 0,
    "points": 0,
@@ -1009,6 +969,11 @@
    "photo": "assets/agents/annie-chen.png"
   },
   {
+   "name": "Anthony Cox",
+   "initials": "AC",
+   "photo": "assets/agents/anthony-cox.jpg"
+  },
+  {
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg"
@@ -1069,6 +1034,16 @@
    "photo": "assets/agents/ethan-hollandsworth.jpg"
   },
   {
+   "name": "Faye Falcon",
+   "initials": "FF",
+   "photo": "assets/agents/faye-falcon.jpg"
+  },
+  {
+   "name": "Hervick Fender",
+   "initials": "HF",
+   "photo": "assets/agents/hervick-fender.jpg"
+  },
+  {
    "name": "Jasmin Davis",
    "initials": "JD",
    "photo": "assets/agents/jasmin-maria-davis.jpg"
@@ -1089,9 +1064,19 @@
    "photo": "assets/agents/joey-carter.jpg"
   },
   {
+   "name": "Kristi Shumaker",
+   "initials": "KS",
+   "photo": "assets/agents/kristi-shumaker.jpg"
+  },
+  {
    "name": "Kristina Lin",
    "initials": "KL",
    "photo": "assets/agents/kristina-lin.jpg"
+  },
+  {
+   "name": "Kylah Gruspe",
+   "initials": "KG",
+   "photo": "assets/agents/kylah-gruspe.jpg"
   },
   {
    "name": "Liz Baird",
@@ -1114,6 +1099,11 @@
    "photo": "assets/agents/montana-martinez.jpg"
   },
   {
+   "name": "Oak Gjonaj",
+   "initials": "OG",
+   "photo": "assets/agents/oak-gjonaj.jpg"
+  },
+  {
    "name": "Sadie Leavitt",
    "initials": "SL",
    "photo": "assets/agents/sadie-leavitt.jpg"
@@ -1122,6 +1112,11 @@
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg"
+  },
+  {
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg"
   },
   {
    "name": "Tiffany Kekumu",
@@ -1154,18 +1149,8 @@
    "photo": "assets/agents/zain-zahid.png"
   },
   {
-   "name": "Alan Koenig",
-   "initials": "AK",
-   "photo": null
-  },
-  {
    "name": "Amy Marksberry",
    "initials": "AM",
-   "photo": null
-  },
-  {
-   "name": "Anthony Cox",
-   "initials": "AC",
    "photo": null
   },
   {
@@ -1184,48 +1169,13 @@
    "photo": null
   },
   {
-   "name": "Faye Falcon",
-   "initials": "FF",
-   "photo": null
-  },
-  {
-   "name": "Hervick Fender",
-   "initials": "HF",
-   "photo": null
-  },
-  {
    "name": "James Wong",
    "initials": "JW",
    "photo": null
   },
   {
-   "name": "Kristi Shumaker",
-   "initials": "KS",
-   "photo": null
-  },
-  {
-   "name": "Kylah Gruspe",
-   "initials": "KG",
-   "photo": null
-  },
-  {
-   "name": "Kyle Gephart",
-   "initials": "KG",
-   "photo": null
-  },
-  {
    "name": "Megan McDonnell",
    "initials": "MM",
-   "photo": null
-  },
-  {
-   "name": "Oak Gjonaj",
-   "initials": "OG",
-   "photo": null
-  },
-  {
-   "name": "Teondra Mills",
-   "initials": "TM",
    "photo": null
   }
  ]

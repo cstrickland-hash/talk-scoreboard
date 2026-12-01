@@ -1,0 +1,43 @@
+name: challenge-refresh
+# The 13 Days of Christmas leaderboard (Dec 7-20, 2026). Runs on GitHub's servers, so it never needs the office box.
+# Hourly from 8:00 AM to 8:00 PM HST (UTC-10): 18:00-23:00 and 00:00-06:00 UTC = 13 runs a day.
+# Pulls Follow Up Boss (GET only, FUB_API_KEY repo secret), writes challenge/data/challenge.json and the
+# email preview files (built only, NEVER sent), commits them, then dispatches refresh-scoreboard to publish Pages.
+# Before Dec 7 12:00 AM HST it makes no FUB calls and writes the official roster at 0.
+on:
+  schedule:
+    - cron: "0 18-23,0-6 * * *"
+  workflow_dispatch:
+permissions: { contents: write, actions: write }
+concurrency: { group: challenge-refresh, cancel-in-progress: false }
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Compute leaderboard from Follow Up Boss
+        env:
+          FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
+        run: python3 ci/challenge.py && python3 ci/challenge_email.py --out challenge/email
+      - name: Commit data if it changed
+        id: commit
+        run: |
+          git config user.name "challenge-refresh[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add challenge/data/challenge.json challenge/email ci/challenge_db_lock.json 2>/dev/null || git add challenge/data/challenge.json challenge/email
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "nothing changed"; exit 0; fi
+          git commit -m "challenge: hourly data refresh $(TZ=Pacific/Honolulu date '+%a %b %-d %-I:%M %p') HST [actions]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Publish to GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run refresh.yml --ref main
+      - name: Keep the schedule from auto-disabling after 60 quiet days
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/challenge-refresh.yml/enable" || true

@@ -38,7 +38,14 @@
     "Chad Snater": "assets/agents/chad-snater.jpg",
     "Jennifer Ann Brancieri": "assets/agents/jennifer-ann-brancieri.jpg",
     "Tory Eborn": "assets/agents/tory-eborn.jpg",
-    "Kristina Lin": "assets/agents/kristina-lin.jpg"
+    "Kristina Lin": "assets/agents/kristina-lin.jpg",
+    "Anthony Cox": "assets/agents/anthony-cox.jpg",
+    "Faye Falcon": "assets/agents/faye-falcon.jpg",
+    "Kristi Shumaker": "assets/agents/kristi-shumaker.jpg",
+    "Kylah Gruspe": "assets/agents/kylah-gruspe.jpg",
+    "Oak Gjonaj": "assets/agents/oak-gjonaj.jpg",
+    "Teondra Mills": "assets/agents/teondra-mills.jpg",
+    "Hervick Fender": "assets/agents/hervick-fender.jpg"
   },
   "missing": [
     "Jennifer Brancieri",
@@ -46,5 +53,14 @@
     "Shilo Garner",
     "Tory Eborn"
   ],
-  "source": "https://www.talkrealty.co/team"
+  "source": "https://www.talkrealty.co/team",
+  "extra_sources": {
+    "Anthony Cox": "https://www.talkrealty.co/team",
+    "Faye Falcon": "https://www.talkrealty.co/team",
+    "Kristi Shumaker": "https://www.talkrealty.co/team",
+    "Kylah Gruspe": "https://www.talkrealty.co/team",
+    "Oak Gjonaj": "https://www.talkrealty.co/team",
+    "Teondra Mills": "https://www.talkrealty.co/team",
+    "Hervick Fender": "https://www.soldbyhervick.com/"
+  }
 }

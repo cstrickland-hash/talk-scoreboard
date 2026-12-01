@@ -1,251 +1,243 @@
 {
- "name": "The 13 Days of Christmas",
- "tagline": "Mele Kalikimaka, Dec 7 to 20",
- "timezone": "Pacific/Honolulu",
- "start": "2026-12-07T00:00:00-10:00",
- "end": "2026-12-20T23:59:59-10:00",
- "winners": "2026-12-21T09:00:00-10:00",
- "points": {
-  "call": 2,
-  "appointment": 10
- },
- "raffle_threshold": 0.8,
- "count_incoming_calls": false,
- "excluded_user_ids": [
-  60
- ],
- "excluded_note": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u).",
- "rsvp_user_ids": [],
- "rsvp_note": "Empty list = every agent in participants is on the board. Once RSVPs are in, list their FUB user ids here and only they show.",
- "participants": [
-  {
-   "name": "Amy Marksberry",
-   "fub_user_id": 140
+  "name": "The 13 Days of Christmas",
+  "tagline": "Mele Kalikimaka, Dec 7 to 20",
+  "timezone": "Pacific/Honolulu",
+  "start": "2026-12-07T00:00:00-10:00",
+  "end": "2026-12-20T23:59:59-10:00",
+  "winners": "2026-12-21T09:00:00-10:00",
+  "points": {
+    "call": 2,
+    "appointment": 10
   },
-  {
-   "name": "Andrea Inman",
-   "fub_user_id": 128
-  },
-  {
-   "name": "Angel Tadeo",
-   "fub_user_id": 101
-  },
-  {
-   "name": "Annie Chen",
-   "fub_user_id": 123
-  },
-  {
-   "name": "Bonnie Walker",
-   "fub_user_id": 71
-  },
-  {
-   "name": "Bruce Potter",
-   "fub_user_id": 82
-  },
-  {
-   "name": "Caixin Zhang",
-   "fub_user_id": 129
-  },
-  {
-   "name": "Chris Finateri",
-   "fub_user_id": 8
-  },
-  {
-   "name": "Christopher Strickland",
-   "fub_user_id": 60
-  },
-  {
-   "name": "Danielle Butler",
-   "fub_user_id": 51
-  },
-  {
-   "name": "David Hwang",
-   "fub_user_id": 3
-  },
-  {
-   "name": "Denia Oingerang",
-   "fub_user_id": 68
-  },
-  {
-   "name": "Devan Fenumiai",
-   "fub_user_id": 78
-  },
-  {
-   "name": "Dustin Kyle Dyer",
-   "fub_user_id": 90
-  },
-  {
-   "name": "Liz Baird",
-   "fub_user_id": 120
-  },
-  {
-   "name": "Ethan Hollandsworth",
-   "fub_user_id": 36
-  },
-  {
-   "name": "Faye Falcon",
-   "fub_user_id": 135
-  },
-  {
-   "name": "Harold Daniel Perea",
-   "fub_user_id": 50
-  },
-  {
-   "name": "Jasmin Davis",
-   "fub_user_id": 70
-  },
-  {
-   "name": "Jeffrey Trimble",
-   "fub_user_id": 113
-  },
-  {
-   "name": "Jennifer Brancieri",
-   "fub_user_id": 88
-  },
-  {
-   "name": "Joey Carter Jr.",
-   "fub_user_id": 130
-  },
-  {
-   "name": "Kristi Shumaker",
-   "fub_user_id": 141
-  },
-  {
-   "name": "Kristina Lin",
-   "fub_user_id": 133
-  },
-  {
-   "name": "Kylah Gruspe",
-   "fub_user_id": 136
-  },
-  {
-   "name": "Matthew (Mateo) Ramirez",
-   "fub_user_id": 111
-  },
-  {
-   "name": "Molly Amai",
-   "fub_user_id": 125
-  },
-  {
-   "name": "Montana Martinez",
-   "fub_user_id": 117
-  },
-  {
-   "name": "Sadie Leavitt",
-   "fub_user_id": 42
-  },
-  {
-   "name": "Sophia Cretu",
-   "fub_user_id": 131
-  },
-  {
-   "name": "Teondra Mills",
-   "fub_user_id": 137
-  },
-  {
-   "name": "Tiffany Kekumu",
-   "fub_user_id": 79
-  },
-  {
-   "name": "Tom Van",
-   "fub_user_id": 81
-  },
-  {
-   "name": "Tori Palmer",
-   "fub_user_id": 103
-  },
-  {
-   "name": "Tory Eborn",
-   "fub_user_id": 87
-  },
-  {
-   "name": "William Thompson",
-   "fub_user_id": 124
-  },
-  {
-   "name": "Zain Zahid",
-   "fub_user_id": 132
-  },
-  {
-   "name": "Alan Koenig",
-   "fub_user_id": null
-  },
-  {
-   "name": "Anthony Cox",
-   "fub_user_id": 99
-  },
-  {
-   "name": "Ashley Ing",
-   "fub_user_id": 138
-  },
-  {
-   "name": "Audrey Alessi",
-   "fub_user_id": 104
-  },
-  {
-   "name": "Brittany Fee",
-   "fub_user_id": 97
-  },
-  {
-   "name": "Chad Snater",
-   "fub_user_id": 112
-  },
-  {
-   "name": "Hervick Fender",
-   "fub_user_id": 65
-  },
-  {
-   "name": "James Wong",
-   "fub_user_id": 96
-  },
-  {
-   "name": "Kyle Gephart",
-   "fub_user_id": null
-  },
-  {
-   "name": "Megan McDonnell",
-   "fub_user_id": 105
-  },
-  {
-   "name": "Oak Gjonaj",
-   "fub_user_id": 54
-  }
- ],
- "va_exclusions": [
-  {
-   "user_id": 130,
-   "agent": "FUB user 130",
-   "windows_hst": [
+  "raffle_threshold": 0.8,
+  "count_incoming_calls": false,
+  "excluded_user_ids": [
+    60
+  ],
+  "excluded_note": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u).",
+  "rsvp_user_ids": [],
+  "rsvp_note": "Empty list = every agent in participants is on the board. Once RSVPs are in, list their FUB user ids here and only they show.",
+  "participants": [
     {
-     "days": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-     ],
-     "start": "13:00",
-     "end": "21:00"
+      "name": "Amy Marksberry",
+      "fub_user_id": 140
+    },
+    {
+      "name": "Andrea Inman",
+      "fub_user_id": 128
+    },
+    {
+      "name": "Angel Tadeo",
+      "fub_user_id": 101
+    },
+    {
+      "name": "Annie Chen",
+      "fub_user_id": 123
+    },
+    {
+      "name": "Bonnie Walker",
+      "fub_user_id": 71
+    },
+    {
+      "name": "Bruce Potter",
+      "fub_user_id": 82
+    },
+    {
+      "name": "Caixin Zhang",
+      "fub_user_id": 129
+    },
+    {
+      "name": "Chris Finateri",
+      "fub_user_id": 8
+    },
+    {
+      "name": "Christopher Strickland",
+      "fub_user_id": 60
+    },
+    {
+      "name": "Danielle Butler",
+      "fub_user_id": 51
+    },
+    {
+      "name": "David Hwang",
+      "fub_user_id": 3
+    },
+    {
+      "name": "Denia Oingerang",
+      "fub_user_id": 68
+    },
+    {
+      "name": "Devan Fenumiai",
+      "fub_user_id": 78
+    },
+    {
+      "name": "Dustin Kyle Dyer",
+      "fub_user_id": 90
+    },
+    {
+      "name": "Liz Baird",
+      "fub_user_id": 120
+    },
+    {
+      "name": "Ethan Hollandsworth",
+      "fub_user_id": 36
+    },
+    {
+      "name": "Faye Falcon",
+      "fub_user_id": 135
+    },
+    {
+      "name": "Harold Daniel Perea",
+      "fub_user_id": 50
+    },
+    {
+      "name": "Jasmin Davis",
+      "fub_user_id": 70
+    },
+    {
+      "name": "Jeffrey Trimble",
+      "fub_user_id": 113
+    },
+    {
+      "name": "Jennifer Brancieri",
+      "fub_user_id": 88
+    },
+    {
+      "name": "Joey Carter Jr.",
+      "fub_user_id": 130
+    },
+    {
+      "name": "Kristi Shumaker",
+      "fub_user_id": 141
+    },
+    {
+      "name": "Kristina Lin",
+      "fub_user_id": 133
+    },
+    {
+      "name": "Kylah Gruspe",
+      "fub_user_id": 136
+    },
+    {
+      "name": "Matthew (Mateo) Ramirez",
+      "fub_user_id": 111
+    },
+    {
+      "name": "Molly Amai",
+      "fub_user_id": 125
+    },
+    {
+      "name": "Montana Martinez",
+      "fub_user_id": 117
+    },
+    {
+      "name": "Sadie Leavitt",
+      "fub_user_id": 42
+    },
+    {
+      "name": "Sophia Cretu",
+      "fub_user_id": 131
+    },
+    {
+      "name": "Teondra Mills",
+      "fub_user_id": 137
+    },
+    {
+      "name": "Tiffany Kekumu",
+      "fub_user_id": 79
+    },
+    {
+      "name": "Tom Van",
+      "fub_user_id": 81
+    },
+    {
+      "name": "Tori Palmer",
+      "fub_user_id": 103
+    },
+    {
+      "name": "Tory Eborn",
+      "fub_user_id": 87
+    },
+    {
+      "name": "William Thompson",
+      "fub_user_id": 124
+    },
+    {
+      "name": "Zain Zahid",
+      "fub_user_id": 132
+    },
+    {
+      "name": "Anthony Cox",
+      "fub_user_id": 99
+    },
+    {
+      "name": "Ashley Ing",
+      "fub_user_id": 138
+    },
+    {
+      "name": "Audrey Alessi",
+      "fub_user_id": 104
+    },
+    {
+      "name": "Brittany Fee",
+      "fub_user_id": 97
+    },
+    {
+      "name": "Chad Snater",
+      "fub_user_id": 112
+    },
+    {
+      "name": "Hervick Fender",
+      "fub_user_id": 65
+    },
+    {
+      "name": "James Wong",
+      "fub_user_id": 96
+    },
+    {
+      "name": "Megan McDonnell",
+      "fub_user_id": 105
+    },
+    {
+      "name": "Oak Gjonaj",
+      "fub_user_id": 54
     }
-   ],
-   "also_exclude_appointments": true,
-   "source": "Observed VA calling window from FUB call history. Details kept on the office box, not in this public repo.",
-   "verified": false
-  }
- ],
- "tags": [
-  "2027-Yes",
-  "2027-Maybe",
-  "2027-No"
- ],
- "holiday_hat_photos": false,
- "call_tags": [
-  "2027-Yes",
-  "2027-Maybe",
-  "2027-No"
- ],
- "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No).",
- "participants_note": "Official roster = the agents on the 'Team Roster' tab of Christopher's Team/Vendor Roster sheet (Dec 1 2026, t6331u), matched to FUB users by email or name. Staff, VAs, vendors, offboarded and applicants are not included. fub_user_id null = no FUB login found, shown at 0 (calls not tracked)."
+  ],
+  "va_exclusions": [
+    {
+      "user_id": 130,
+      "agent": "FUB user 130",
+      "windows_hst": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "13:00",
+          "end": "21:00"
+        }
+      ],
+      "also_exclude_appointments": true,
+      "source": "Observed VA calling window from FUB call history. Details kept on the office box, not in this public repo.",
+      "verified": false
+    }
+  ],
+  "tags": [
+    "2027-Yes",
+    "2027-Maybe",
+    "2027-No"
+  ],
+  "holiday_hat_photos": false,
+  "call_tags": [
+    "2027-Yes",
+    "2027-Maybe",
+    "2027-No"
+  ],
+  "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No).",
+  "participants_note": "Official roster = the agents on the 'Team Roster' tab of Christopher's Team/Vendor Roster sheet (Dec 1 2026, t6331u), matched to FUB users by email or name. Staff, VAs, vendors, offboarded and applicants are not included. fub_user_id null = no FUB login found, shown at 0 (calls not tracked)."
 }

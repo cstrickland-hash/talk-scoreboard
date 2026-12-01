@@ -48,8 +48,26 @@ else:
     adv = ADV[bn - 1] if ADV else None
     dlabel, dbig = ("BONUS", "Finale") if bn > 13 else ("DAY", str(bn))
 dnum = (adv or {}).get("label", "")
+# Hanging ornaments in the header (mirrors the page): only when there are real leaders (LIVE data, points > 0). Never fake leaders.
+leaders = [r for r in rows if r.get("points")][:3] if d["mode"] == "LIVE" else []
+TIER = {1: ("#C9A04A", "#F3D88E"), 2: ("#A9B0BA", "#EEF1F5"), 3: ("#A8642F", "#E9AE79")}
+def ord_(n): return f"{n}{'st' if n == 1 else 'nd' if n == 2 else 'rd' if n == 3 else 'th'}"
+orn = ""
+if leaders:
+    cells = ""
+    for i in (1, 0, 2):
+        if i >= len(leaders): cells += '<td width="33%"></td>'; continue
+        r = leaders[i]; t = i + 1; dark, light = TIER[t]; size = 96 if t == 1 else 74; rl = 34 if t == 1 else 12
+        cells += (f'<td width="33%" align="center" valign="top" style="padding:0 4px">'
+                  f'<div style="width:5px;height:{rl}px;background:#8E2236;margin:0 auto;font-size:0;line-height:0">&nbsp;</div>'
+                  f'<div style="width:{size // 4}px;height:9px;background:{dark};border-radius:3px 3px 1px 1px;margin:0 auto;font-size:0;line-height:0">&nbsp;</div>'
+                  f'<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="padding:7px;border-radius:50%;background:{dark};background-image:radial-gradient(circle at 34% 28%,#ffffff 0%,{light} 18%,{dark} 55%,#4a3210 100%)">{avatar(r, size)}</td></tr></table>'
+                  f'<div style="{S}font-size:9.5px;letter-spacing:2px;color:{GOLD2};margin-top:9px">{ord_(r.get("rank") or t).upper()} PLACE</div>'
+                  f'<div style="{F}font-size:{20 if t == 1 else 17}px;color:#FBF3E0;margin-top:3px;line-height:1.1">{e(r["name"])}</div>'
+                  f'<div style="{S}font-size:11.5px;color:{GOLD2};margin-top:3px">{fmt(r.get("unique_called"))} unique calls</div></td>')
+    orn = f'<tr><td style="background:{EM};padding:0 14px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{cells}</tr></table></td></tr>'
 pod = ""
-for i in ((1, 0, 2) if not zero else ()):
+for i in ((1, 0, 2) if not (zero or leaders) else ()):
     if i >= len(rows): continue
     r = rows[i]; size = 96 if i == 0 else 74; pad = 0 if i == 0 else 22
     pod += (f'<td width="33%" align="center" valign="top" style="padding:{pad}px 6px 0">'
@@ -107,6 +125,7 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{IVORY}"><tr><td align="center" style="padding:20px 8px">
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#fff;border:1px solid {LINE}">
 <tr><td style="background:{EM};padding:0;text-align:center"><img src="{PAGE}img/garland-email.jpg" width="640" alt="" style="display:block;width:100%;height:auto"></td></tr>
+{orn}
 <tr><td style="background:{EM};text-align:center;padding:4px 24px 30px">
  <div style="{S}font-size:10.5px;letter-spacing:3.2px;color:{GOLD2}">TALK REALTY · {e(daytxt.upper())}</div>
  <div style="{F}font-size:40px;line-height:1.05;color:#FBF3E0;margin-top:12px">The 13 Days of <i style="color:{GOLD2}">Christmas</i></div>
@@ -115,7 +134,7 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 <tr><td style="background:{BUR};color:#FBF3E0;{S}font-size:13.5px;text-align:center;padding:12px 18px;border-top:1px solid {GOLD};border-bottom:1px solid {GOLD}"><span style="color:{GOLD2}">&#10022;</span> <b style="color:#F1E3C2">Good morning.</b> {e(reminder)}</td></tr>
 {ribbon}
 <tr><td style="padding:26px 26px 0;text-align:center"><div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">STANDINGS</div><div style="{F}font-size:30px;color:{EM};margin-top:6px">Top of the Nice List</div>
- <div style="{S}font-size:12px;color:{MUTED};margin-top:4px">{"Sample · " if sample else ""}Updated {gen.strftime("%a %b %-d, %-I:%M %p")} HST</div></td></tr>
+ <div style="{S}font-size:12px;color:{MUTED};margin-top:4px">{"Sample · " if sample else ""}Updated hourly, 8 AM to 8 PM HST · Last updated {gen.strftime("%a %b %-d, %-I:%M %p")} HST</div></td></tr>
 <tr><td style="padding:22px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{pod}</tr></table></td></tr>
 <tr><td style="padding:16px 26px 0;text-align:center;{S}font-size:13px;color:{MUTED}">{movertxt}</td></tr>
 <tr><td style="padding:22px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border:1px solid {LINE}">
@@ -139,7 +158,8 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 </td></tr>
 </table></td></tr></table></body></html>'''
 
-txt = [f"The 13 Days of Christmas · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else ""), "Good morning. " + reminder, ""]
+txt = [f"The 13 Days of Christmas · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else f"Official roster: {len(rows)} agents, everyone at 0. Live numbers start Mon Dec 7." if preview else ""), "Good morning. " + reminder, ""]
+if leaders: txt += ["Top 3: " + " · ".join(f'{ord_(r.get("rank") or k + 1)} {r["name"]} ({fmt(r.get("unique_called"))} unique calls)' for k, r in enumerate(leaders)), ""]
 for r in rows: txt.append(f'{r["rank"]}. {r["name"]}: {fmt(r["points"])} pts ({fmt(r["calls"])} calls, {fmt(r["appointments"])} appts){" · raffle ticket" if r.get("raffle") else ""}')
 txt += ["", "Live leaderboard: " + PAGE, "", "Know who's ready to move. Build stronger relationships. Happy dialing & Mele Kalikimaka!"]
 subj = ("PRACTICE - " if PRACTICE else "") + f"The 13 Days of Christmas leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")

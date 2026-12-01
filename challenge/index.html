@@ -58,6 +58,39 @@ h1 em{font-style:italic;color:var(--gold2);font-weight:500}
 /* reminder */
 .remind{background:var(--bur);color:#FBF3E0;text-align:center;padding:13px 18px;font-size:14.5px;letter-spacing:.01em;border-bottom:1px solid var(--gold)}
 .remind b{font-weight:600;color:var(--gold3)}.remind .tagicon{display:inline-block;margin-right:8px;color:var(--gold2)}
+
+/* hanging ornaments: top 3 */
+header .garland{position:relative;z-index:3}
+.orns{position:relative;z-index:2;display:flex;justify-content:center;align-items:flex-start;gap:54px;margin:-46px auto 4px;padding:0 12px}
+.orn-h{display:flex;flex-direction:column;align-items:center;width:190px;text-decoration:none;color:inherit;transform-origin:50% 0;animation:sway 6.5s ease-in-out infinite}
+.orn-h.t2{animation-delay:-2.1s}.orn-h.t3{animation-delay:-4.2s}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.orn-h .rbn{width:8px;height:var(--l);background:linear-gradient(90deg,#3E0A14,#9A2639 45%,#6B1626 60%,#3E0A14);box-shadow:0 2px 4px rgba(0,0,0,.35)}
+.orn-h .cap{position:relative;width:calc(var(--s)*.27);height:calc(var(--s)*.13);margin-bottom:-5px;border-radius:5px 5px 3px 3px;z-index:1;box-shadow:inset 0 -3px 5px rgba(0,0,0,.35),0 2px 3px rgba(0,0,0,.3)}
+.orn-h .cap::before{content:"";position:absolute;left:50%;top:-11px;width:12px;height:12px;margin-left:-6px;border:2.5px solid #C9A65A;border-radius:50%;border-bottom-color:transparent}
+.orn-h .ball{position:relative;width:var(--s);height:var(--s);border-radius:50%;display:grid;place-items:center;box-shadow:inset -12px -16px 26px rgba(0,0,0,.38),inset 10px 12px 20px rgba(255,255,255,.28),0 20px 34px rgba(0,0,0,.5)}
+.orn-h .ball::after{content:"";position:absolute;left:17%;top:11%;width:30%;height:19%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(255,255,255,0));transform:rotate(-28deg);pointer-events:none}
+.orn-h .ball::before{content:"";position:absolute;inset:6%;border-radius:50%;border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.orn-h.t1 .ball,.orn-h.t1 .cap{background:radial-gradient(circle at 34% 28%,#FFF6D2 0%,#F3D88E 14%,#CFA24A 38%,#9B7024 64%,#5E4110 100%)}
+.orn-h.t2 .ball,.orn-h.t2 .cap{background:radial-gradient(circle at 34% 28%,#FFFFFF 0%,#EEF1F5 14%,#C3C9D2 38%,#8A929E 66%,#4C535D 100%)}
+.orn-h.t3 .ball,.orn-h.t3 .cap{background:radial-gradient(circle at 34% 28%,#FFE6CC 0%,#E9AE79 14%,#B9733D 40%,#82481F 66%,#4B260D 100%)}
+.orn-h .ph{position:relative;width:66%;height:66%;border-radius:50%;overflow:hidden;border:3px solid rgba(255,250,235,.9);box-shadow:0 0 0 1px rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.35);background:var(--em);display:grid;place-items:center}
+.orn-h .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.orn-h .ph .ini{font:500 calc(var(--s)*.22)/1 "Cormorant Garamond",serif;color:var(--gold3)}
+.orn-h .ph.empty{background:radial-gradient(circle at 40% 30%,#1E4A3C,#0A211B);font:500 calc(var(--s)*.3)/1 "Cormorant Garamond",serif;color:var(--gold2)}
+.orn-h .ph.empty sup{font-size:.42em;margin-left:1px}
+.orn-h .lbl{margin-top:12px;text-align:center;line-height:1.15}
+.orn-h .pl{display:block;font-size:10.5px;letter-spacing:2.6px;text-transform:uppercase;color:var(--gold2)}
+.orn-h .nm{display:block;font:500 22px/1.15 "Cormorant Garamond",serif;color:#FBF3E0;margin-top:4px}
+.orn-h .ph.empty+.x{display:none}
+.orn-h.ph-on .nm{font-style:italic;color:var(--gold3);opacity:.92}
+.orn-h .ct{display:block;font-size:12.5px;color:var(--gold2);margin-top:4px;letter-spacing:.3px}
+.orn-h.t1{--s:150px;--l:78px;width:220px}.orn-h.t2,.orn-h.t3{--s:116px;--l:40px}
+.orn-h.t1 .nm{font-size:26px}
+.ornnote{position:relative;z-index:2;text-align:center;font-size:12.5px;letter-spacing:.4px;color:var(--gold2);margin:10px auto 30px;padding:0 16px}
+.ornnote a{color:var(--gold3)}.ornnote i{font-style:normal}
+@media (max-width:560px){.orns{gap:10px;margin-top:-22px}.orn-h{width:31%}.orn-h.t1{--s:104px;--l:42px;width:36%}.orn-h.t2,.orn-h.t3{--s:80px;--l:16px}.orn-h .nm{font-size:16px}.orn-h.t1 .nm{font-size:19px}.orn-h .pl{font-size:9px;letter-spacing:1.8px}.orn-h .ct{font-size:11px}.orn-h .cap::before{top:-9px;width:10px;height:10px;margin-left:-5px}.ornnote{font-size:11.5px;margin:4px auto 10px}.ornnote span{display:block}.ornnote .dot{display:none}}
+@media (prefers-reduced-motion:reduce){.orn-h{animation:none}}
 .sample.pre div{border-style:solid;color:var(--em);background:linear-gradient(180deg,#fff,var(--paper))}.startline{grid-column:1/-1;width:100%;text-align:center;max-width:620px;margin:0 auto 34px;padding:22px;border:1px solid var(--gold);background:#fff;font:500 italic 22px/1.35 "Cormorant Garamond",serif;color:var(--em)}.startline b{font-style:normal;color:var(--bur)}
 .sample{max-width:1120px;margin:22px auto 0;padding:0 22px}.sample div{border:1px dashed var(--gold);background:#fff;padding:12px 16px;text-align:center;font-size:14px;color:var(--bur2)}
 /* prizes */
@@ -272,6 +305,8 @@ header .hosts{margin-top:40px}
 </div></nav>
 <header id="top">
  <img class="garland" src="img/garland-sym.webp" alt="" aria-hidden="true">
+ <section class="orns" id="orns" aria-label="Top three agents"></section>
+ <div class="ornnote" id="ornnote"></div>
  <div class="wrap">
   <div class="eyebrow">Talk Realty presents</div>
   <h1>The 13 Days<br>of <em>Christmas</em></h1>
@@ -462,15 +497,27 @@ function opener(){var O=document.getElementById('opener'),f=qs.get('intro');if(O
 var dl=document.getElementById('dlg');document.getElementById('dnext').onclick=function(){dl.close()};
 document.getElementById('advlink').onclick=function(){document.getElementById('extras').open=true};
 /* ---------- leaderboard ---------- */
-function render(d){LB=d;var sample=d.mode==='SAMPLE',pre=d.mode==='PREVIEW',sb=document.getElementById('sample');sb.hidden=!(sample||pre);sb.classList.toggle('pre',pre);
+function ordSuf(n){return n===1?'st':n===2?'nd':n===3?'rd':'th'}
+function renderOrns(d){var rows=(d&&d.rows)||[],live=d&&d.mode==='LIVE',zero=rows.every(function(a){return !a.points});
+ var L=(live&&!zero)?rows.filter(function(a){return a.points>0}).slice(0,3):[];
+ var h='';[1,0,2].forEach(function(i){var a=L[i],t=i+1,rk=a?(a.rank||t):t;
+  h+='<a class="orn-h t'+t+(a?'':' ph-on')+'" href="#board" aria-label="'+(a?esc(a.name)+', '+rk+ordSuf(rk)+' place':t+ordSuf(t)+' place, open')+'"><i class="rbn"></i><i class="cap"></i><span class="ball">'+
+   (a?'<span class="ph">'+(a.photo?'<img src="'+BASE+esc(a.photo)+'" alt="">':'<span class="ini">'+esc(a.initials)+'</span>')+'</span>':'<span class="ph empty"><span>'+t+'<sup>'+ordSuf(t)+'</sup></span></span>')+
+   '</span><span class="lbl"><span class="pl">'+(a?rk+ordSuf(rk)+' place':t+ordSuf(t)+' place')+'</span><span class="nm">'+(a?esc(a.name):'Your name here')+'</span><span class="ct">'+(a?fmt(a.unique_called)+' unique calls':'Starts Dec 7')+'</span></span></a>'});
+ document.getElementById('orns').innerHTML=h;
+ var n=rows.length,note=document.getElementById('ornnote');
+ note.innerHTML=L.length?'Top 3 by points, live from Follow Up Boss &middot; <a href="#board">Full leaderboard</a>':(live?n+' agents in the race. First call takes the gold.':'<span>'+(n?n+' agents on the starting line':'The starting line')+'</span><i class="dot"> &middot; </i><span>Rankings go live Monday, Dec 7</span>');
+}
+try{renderOrns({rows:[]})}catch(e){}
+function render(d){LB=d;renderOrns(d);var sample=d.mode==='SAMPLE',pre=d.mode==='PREVIEW',sb=document.getElementById('sample');sb.hidden=!(sample||pre);sb.classList.toggle('pre',pre);
  if(sample)sb.firstChild.textContent=(d.sample_note||'Sample data.')+' Names and numbers below are placeholders.';
  if(pre)sb.firstChild.textContent=d.preview_note||'Official roster. Everyone starts at 0 on Dec 7.';
  var zero=(d.rows||[]).every(function(a){return !a.points});
  var rm=document.getElementById('remind'),txt=d.reminder||'';rm.hidden=!txt;
  rm.innerHTML='<span class="tagicon">&#10022;</span>'+(TODAY>='2026-12-08'&&TODAY<='2026-12-21'?'<b>Good morning.</b> ':'<b>Every morning from Dec 8:</b> ')+esc(txt.replace(/^Morning reminder:\s*/i,'').replace(/^./,function(m){return m.toUpperCase()}));
- var g=new Date(d.generated_at);document.getElementById('updated').textContent=(sample?'Sample data \u00b7 ':'')+'Updated '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
+ var g=new Date(d.generated_at);document.getElementById('updated').textContent=(sample?'Sample data \u00b7 ':'')+'Updated hourly, 8 AM to 8 PM HST \u00b7 Last updated '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
  var r=d.rows||[],p='';if(!zero)[1,0,2].forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><img class="orn" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' points</div><div class="meta">'+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appointments</div></div>'});
- document.getElementById('podium').innerHTML=p||'<div class="startline"><b>'+r.length+' agents</b> on the starting line. Everyone is at 0 until Monday, Dec 7 at 12:00 AM HST.</div>';
+ document.getElementById('podium').innerHTML='';document.getElementById('podium').hidden=true;
  document.getElementById('rows').innerHTML=r.map(function(a){var pc=Math.min(100,Math.round((a.pct_called||0)*100));
   return '<tr><td class="rk">'+(zero?'\u00b7':a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+(a.no_fub?' <small title="No Follow Up Boss login found, so calls are not tracked yet">(not in FUB)</small>':'')+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i><b></b></div><small>'+(pre?'Counts from Dec 7':fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%')+'</small></td><td class="n tix">'+(a.raffle?'Ticket':pre?'\u2013':pc+'%')+'</td></tr>'}).join('');
  document.getElementById('nice').innerHTML=(d.roster||[]).map(function(a){return '<div><span class="mini" style="display:block">'+av(a)+'</span>'+esc(a.name)+'</div>'}).join('');
