@@ -215,5 +215,12 @@
   "2027-Yes",
   "2027-Maybe",
   "2027-No"
- ]
+ ],
+ "holiday_hat_photos": false,
+ "call_tags": [
+  "2027-Yes",
+  "2027-Maybe",
+  "2027-No"
+ ],
+ "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No)."
 }

@@ -22,105 +22,113 @@ if today < start.date(): daytxt = f"{(start.date() - today).days} days to kickof
 elif today <= end.date(): daytxt = f"Day {(today - start.date()).days + 1} of 14 · {(end.date() - today).days} days left"
 else: daytxt = "Final results"
 e = html.escape
-F = "font-family:Georgia,'Times New Roman',serif;"
+EM, EM2, BUR, GOLD, GOLD2, IVORY, PAPER, INK, MUTED, LINE = "#0F2E25", "#16392F", "#6B1626", "#B8935A", "#D8BF8A", "#FBF8F1", "#F4EEE2", "#1D1B18", "#6E675C", "#E4DACA"
+F = "font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;"
 S = "font-family:Helvetica,Arial,sans-serif;"
-PINE, CREAM, RED, GOLD, INK, MUTED = "#0E3B2C", "#F7F1E1", "#B3262E", "#C9A227", "#1F1A16", "#6B6457"
 def fmt(n): return f"{n or 0:,}"
-BALL = ["#B3262E", "#1d6b47", "#B8921F"]
-def avatar(r, size, i=0):
+def avatar(r, size):
+    inner = size - 6
     if r.get("photo"):
-        return f'<img src="{BASE}{e(r["photo"])}" width="{size}" height="{size}" alt="" style="display:block;border-radius:50%;border:3px solid {GOLD};width:{size}px;height:{size}px;object-fit:cover">'
-    return (f'<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td width="{size}" height="{size}" align="center" valign="middle" '
-            f'style="width:{size}px;height:{size}px;border-radius:50%;background:{BALL[i % 3]};border:3px solid {GOLD};color:#fff;{F}font-size:{size//3}px;font-weight:bold">{e(r["initials"])}</td></tr></table>')
+        core = f'<img src="{BASE}{e(r["photo"])}" width="{inner}" height="{inner}" alt="" style="display:block;border-radius:50%;width:{inner}px;height:{inner}px;object-fit:cover;object-position:50% 22%;border:2px solid #fff">'
+    else:
+        core = (f'<table role="presentation" cellpadding="0" cellspacing="0"><tr><td width="{inner}" height="{inner}" align="center" valign="middle" '
+                f'style="width:{inner}px;height:{inner}px;border-radius:50%;background:{EM};color:{GOLD2};border:2px solid #fff;{F}font-size:{inner//3}px">{e(r["initials"])}</td></tr></table>')
+    return (f'<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="padding:2px;border-radius:50%;background:{GOLD}">{core}</td></tr></table>')
+# advent day for the email date
+try: ADV = json.load(open(os.path.join(ROOT, "challenge", "data", "advent.json")))["days"]
+except Exception: ADV = []
+dnum = min(25, max(1, today.day)) if today.month == 12 else (1 if today.month == 11 else 25)
+adv = ADV[dnum - 1] if ADV else None
 pod = ""
 for i in (1, 0, 2):
     if i >= len(rows): continue
-    r = rows[i]; ow = 110 if i == 0 else 84; size = 84 if i == 0 else 66; pad = 0 if i == 0 else 26
-    pod += (f'<td width="33%" align="center" valign="top" style="padding:{pad}px 4px 0">'
-            f'<img src="{PAGE}img/ornament-{i + 1}.png" width="{ow}" alt="{i + 1}" style="display:block;margin:0 auto;width:{ow}px;height:auto">'
-            f'<div style="height:8px;line-height:8px;font-size:0">&nbsp;</div>{avatar(r, size, i)}'
-            f'<div style="{F}font-size:16px;font-weight:bold;color:{INK};margin-top:6px">{e(r["name"])}</div>'
-            f'<div style="{S}font-size:18px;font-weight:bold;color:{RED}">{fmt(r["points"])} pts</div>'
-            f'<div style="{S}font-size:12px;color:{MUTED}">{fmt(r["calls"])} calls · {fmt(r["appointments"])} appts</div></td>')
+    r = rows[i]; size = 96 if i == 0 else 74; pad = 0 if i == 0 else 22
+    pod += (f'<td width="33%" align="center" valign="top" style="padding:{pad}px 6px 0">'
+            f'<img src="{PAGE}img/ornament-{i + 1}.png" width="34" alt="{i + 1}" style="display:block;margin:0 auto 6px;width:34px;height:auto">{avatar(r, size)}'
+            f'<div style="{F}font-size:19px;font-weight:bold;color:{EM};margin-top:8px;line-height:1.1">{e(r["name"])}</div>'
+            f'<div style="{S}font-size:13px;color:{BUR};margin-top:4px;letter-spacing:.5px">{fmt(r["points"])} points</div>'
+            f'<div style="{S}font-size:11px;color:{MUTED}">{fmt(r["calls"])} calls · {fmt(r["appointments"])} appts</div></td>')
+TH = f'style="padding:10px 8px;border-bottom:1px solid {GOLD};{S}font-size:9.5px;letter-spacing:1.6px;color:{MUTED}"'
 trs = ""
 for k, r in enumerate(rows):
-    bg = "#fbf6e8" if k % 2 else "#ffffff"; pc = round((r.get("pct_called") or 0) * 100)
-    rk = (f'<img src="{PAGE}img/ornament-{r["rank"]}.png" width="26" alt="{r["rank"]}" style="display:block;width:26px;height:auto">' if r["rank"] <= 3 else str(r["rank"]))
-    trs += (f'<tr style="background:{bg}"><td style="padding:7px 6px;{F}font-weight:bold;color:{PINE}">{rk}</td>'
-            f'<td style="padding:7px 6px;{S}font-weight:bold;color:{INK}"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding-right:8px">{avatar(r, 30, k)}</td><td style="{S}font-weight:bold;color:{INK};font-size:14px">{e(r["name"])}</td></tr></table></td>'
-            f'<td align="right" style="padding:9px 6px;{S}color:{INK}">{fmt(r["calls"])}</td>'
-            f'<td align="right" style="padding:9px 6px;{S}color:{INK}">{fmt(r["appointments"])}</td>'
-            f'<td align="right" style="padding:9px 6px;{S}font-weight:bold;color:{RED}">{fmt(r["points"])}</td>'
-            f'<td align="right" style="padding:9px 6px;{S}color:#2a7a4f;font-size:13px">{("+" + fmt(r["yesterday_points"])) if r.get("yesterday_points") else "·"}</td>'
-            f'<td align="right" style="padding:9px 6px;{S}color:#8a6d12;font-size:13px;font-weight:bold">{"🎟️" if r.get("raffle") else str(pc) + "%"}</td></tr>')
+    pc = round((r.get("pct_called") or 0) * 100)
+    rk = (f'<img src="{PAGE}img/ornament-{r["rank"]}.png" width="22" alt="{r["rank"]}" style="display:block;width:22px;height:auto">' if r["rank"] <= 3 else str(r["rank"]))
+    td = f'style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{S}font-size:13.5px;color:{INK}"'
+    trs += (f'<tr><td style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{F}font-size:18px;color:{EM}">{rk}</td>'
+            f'<td {td}><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding-right:9px">{avatar(r, 32)}</td><td style="{S}font-size:13.5px;color:{INK}">{e(r["name"])}</td></tr></table></td>'
+            f'<td align="right" {td}>{fmt(r["calls"])}</td><td align="right" {td}>{fmt(r["appointments"])}</td>'
+            f'<td align="right" style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{S}font-size:13.5px;font-weight:bold;color:{BUR}">{fmt(r["points"])}</td>'
+            f'<td align="right" style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{S}font-size:12.5px;color:#2F6B4F">{("+" + fmt(r["yesterday_points"])) if r.get("yesterday_points") else "·"}</td>'
+            f'<td align="right" style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{F}font-size:15px;font-style:italic;color:{BUR}">{"Ticket" if r.get("raffle") else str(pc) + "%"}</td></tr>')
 mover = max(rows, key=lambda r: r.get("yesterday_points") or 0) if rows else None
-ros = [r for r in d.get("roster", [])]
-cells = ""
-for k, r in enumerate(ros):
-    if k and k % 8 == 0: cells += "</tr><tr>"
-    cells += (f'<td width="12.5%" align="center" valign="top" style="padding:6px 2px">{avatar(r, 52, k)}'
-              f'<div style="{S}font-size:10px;line-height:1.2;color:{PINE};margin-top:4px">{e(r["name"].split()[0])}</div></td>')
-nice = (f'<tr><td style="padding:18px 18px 0"><div style="{F}font-size:22px;font-weight:bold;color:{PINE}">On the Nice List this year</div>'
-        f'<div style="{S}font-size:12px;color:{MUTED}">Everyone in the challenge, Santa hats on 🎅</div>'
-        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:6px"><tr>{cells}</tr></table></td></tr>') if ros else ""
-movertxt = (f'<b>{e(mover["name"])}</b> led yesterday with <b>+{fmt(mover["yesterday_points"])} pts</b> '
-            f'({fmt(mover["yesterday_calls"])} calls, {fmt(mover["yesterday_appointments"])} appts).') if mover and mover.get("yesterday_points") else "Fresh board. Every dial counts from here."
+movertxt = (f'<b>{e(mover["name"])}</b> led yesterday with <b>+{fmt(mover["yesterday_points"])} points</b> '
+            f'({fmt(mover["yesterday_calls"])} calls, {fmt(mover["yesterday_appointments"])} appointments).') if mover and mover.get("yesterday_points") else "Fresh board. Every dial counts from here."
+reminder = d.get("reminder") or "Don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No)."
+reminder = reminder.replace("Morning reminder: ", "")
+reminder = reminder[0].upper() + reminder[1:]
 ribbon = ""
 if sample:
-    ribbon = (f'<tr><td style="background:{RED};color:#fff;{S}font-size:14px;font-weight:bold;text-align:center;padding:10px 14px;border-top:2px dashed #E6C766;border-bottom:2px dashed #E6C766">'
-              f'{"PRACTICE EMAIL · " if PRACTICE else ""}SAMPLE DATA. Fictional elves, not real agents. Live Follow Up Boss numbers start Mon Dec 7.</td></tr>')
+    ribbon = (f'<tr><td style="background:#fff;border-bottom:1px dashed {GOLD};{S}font-size:12.5px;color:{BUR};text-align:center;padding:10px 14px">'
+              f'{"PRACTICE EMAIL · " if PRACTICE else ""}Sample data: fictional names and numbers. Live Follow Up Boss numbers start Monday, Dec 7.</td></tr>')
+villain = ""
+if adv:
+    v = adv["villain"]; s_ = adv["song"]
+    villain = (f'<tr><td style="background:{EM};padding:26px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+               f'<td width="150" valign="top"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding:6px;background:{GOLD}"><img src="{PAGE}{e(v["img"])}" width="132" height="176" alt="{e(v["name"])}" style="display:block;width:132px;height:176px;object-fit:cover"></td></tr></table></td>'
+               f'<td valign="middle" style="padding-left:20px"><div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">VILLAIN OF THE DAY · DEC {dnum}</div>'
+               f'<div style="{F}font-size:26px;color:#FBF3E0;margin-top:6px;line-height:1.1">{e(v["name"])}</div>'
+               f'<div style="{F}font-size:19px;font-style:italic;color:{GOLD2};margin-top:12px;line-height:1.3;border-left:2px solid {GOLD};padding-left:12px">“{e(v["quote"])}”</div>'
+               f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:14px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div></td>'
+               f'</tr></table></td></tr>')
+    body = e(adv["body"]); extra = adv.get("extra") or ""
+    if extra == "leader" and rows: body += f' Right now that is <b>{e(rows[0]["name"])}</b>.'
+    if extra.startswith("A:"): body += f'<br><span style="color:{MUTED};font-size:12px">Answer on the live page.</span>'
+    advtile = (f'<tr><td style="padding:26px 26px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {LINE};background:#fff"><tr>'
+               f'<td width="86" align="center" valign="middle" style="background:{PAPER};border-right:1px solid {LINE};padding:16px 6px"><div style="{S}font-size:9px;letter-spacing:2px;color:{GOLD}">DEC</div><div style="{F}font-size:40px;color:{EM};line-height:1">{dnum}</div></td>'
+               f'<td valign="middle" style="padding:16px 18px"><div style="{S}font-size:9.5px;letter-spacing:2.2px;color:{GOLD}">ADVENT · {e(adv["type"].upper())}</div>'
+               f'<div style="{F}font-size:21px;color:{EM};margin-top:4px">{e(adv["title"])}</div><div style="{S}font-size:13px;color:{INK};margin-top:6px;line-height:1.5">{body}</div></td></tr></table></td></tr>')
+else:
+    advtile = ""
+prz = "".join(f'<td width="33%" valign="top" style="padding:0 5px"><img src="{PAGE}img/prizes/{f}" width="180" alt="" style="display:block;width:100%;max-width:180px;height:auto;border:1px solid {LINE}"><div style="{S}font-size:9px;letter-spacing:2px;color:{GOLD};margin-top:8px">{p}</div><div style="{F}font-size:16px;color:{EM};line-height:1.15;margin-top:2px">{t}</div></td>'
+              for f, p, t in [("hilton.jpg", "FIRST", "A night at the Hilton Waikiki"), ("sunset-sail.jpg", "SECOND", "Sunset cruise for two"), ("printing.jpg", "THIRD", "Three months of free printing")])
 html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>December Databank Challenge</title></head>
-<body style="margin:0;padding:0;background:{CREAM}">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{CREAM}"><tr><td align="center" style="padding:16px 8px">
-<table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#fffdf6;border:1px solid #e3d6b5;border-radius:16px;overflow:hidden">
-<tr><td style="background:{PINE};text-align:center;padding:26px 18px 18px;border-bottom:5px solid {GOLD}">
- <div style="{S}font-size:12px;letter-spacing:3px;color:#E6C766">TALK REALTY · 🎄 · {e(daytxt.upper())}</div>
- <div style="{F}font-size:34px;line-height:1.1;font-weight:bold;color:{CREAM};margin-top:8px">December <i style="color:#E6C766">Databank</i> Challenge</div>
- <div style="{S}font-size:15px;color:#EFE5CC;margin-top:6px">Mele Kalikimaka · Dec 7 to 20 · Daily leaderboard</div>
+<body style="margin:0;padding:0;background:{IVORY}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{IVORY}"><tr><td align="center" style="padding:20px 8px">
+<table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#fff;border:1px solid {LINE}">
+<tr><td style="background:{EM};padding:0;text-align:center"><img src="{PAGE}img/garland-email.jpg" width="640" alt="" style="display:block;width:100%;height:auto"></td></tr>
+<tr><td style="background:{EM};text-align:center;padding:4px 24px 30px">
+ <div style="{S}font-size:10.5px;letter-spacing:3.2px;color:{GOLD2}">TALK REALTY · {e(daytxt.upper())}</div>
+ <div style="{F}font-size:40px;line-height:1.05;color:#FBF3E0;margin-top:12px">The December <i style="color:{GOLD2}">Databank</i> Challenge</div>
+ <div style="{S}font-size:11.5px;letter-spacing:2.4px;color:{GOLD2};margin-top:12px">DECEMBER 7 – 20, 2026 · DAILY LEADERBOARD</div>
 </td></tr>
-<tr><td height="10" style="background:{RED};font-size:0;line-height:0;border-bottom:4px solid #F7F1E1">&nbsp;</td></tr>
+<tr><td style="background:{BUR};color:#FBF3E0;{S}font-size:13.5px;text-align:center;padding:12px 18px;border-top:1px solid {GOLD};border-bottom:1px solid {GOLD}"><span style="color:{GOLD2}">&#10022;</span> <b style="color:#F1E3C2">Good morning.</b> {e(reminder)}</td></tr>
 {ribbon}
-<tr><td style="padding:20px 18px 6px">
- <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-  <td width="130" valign="middle"><img src="{PAGE}img/david-santa-real.jpg" width="120" height="120" alt="Santa David" style="display:block;border-radius:50%;border:4px solid {RED}"></td>
-  <td valign="middle" style="padding-left:12px"><div style="background:#fff;border:2px solid {RED};border-radius:16px;padding:12px 14px;{F}font-style:italic;font-weight:bold;font-size:17px;color:#8E1C23">“Santa Claus wants you to have a great Christmas and a great business!”</div>
-  <div style="{S}font-size:13px;color:{MUTED};margin-top:8px">{movertxt}</div></td>
- </tr></table>
-</td></tr>
-<tr><td style="padding:6px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
- <td align="center" width="33%"><img src="{PAGE}img/devin-elf-real.jpg" width="72" height="72" alt="Devin the Elf" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Devin the Elf</b></div></td>
- <td align="center" width="33%"><img src="{PAGE}img/amelia-elf-real.jpg" width="72" height="72" alt="Amelia the Elf" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Amelia the Elf</b></div></td>
- <td align="center" width="33%"><img src="{PAGE}img/christopher-reindeer-real.jpg" width="72" height="72" alt="Christopher the Reindeer" style="display:block;margin:0 auto;border-radius:50%;border:3px solid {GOLD}"><div style="{S}font-size:12px;color:{INK};margin-top:4px"><b>Christopher</b> · cheering, not competing</div></td>
-</tr></table></td></tr>
-<tr><td style="padding:14px 18px 0"><div style="{F}font-size:24px;font-weight:bold;color:{PINE}">Top of the Nice List</div>
- <div style="{S}font-size:12px;color:{MUTED}">{"SAMPLE · " if sample else ""}Updated {gen.strftime("%a %b %-d, %-I:%M %p")} HST</div></td></tr>
-<tr><td style="padding:12px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{pod}</tr></table></td></tr>
-<tr><td style="padding:18px 18px 4px"><div style="{F}font-size:22px;font-weight:bold;color:{PINE}">Full Leaderboard</div>
- <div style="{S}font-size:12px;color:{MUTED}">2 pts per call logged in FUB · 10 pts per appointment set · Tiebreaker: most appointments</div></td></tr>
-<tr><td style="padding:6px 12px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:14px">
- <tr style="{S}font-size:10px;letter-spacing:1px;color:{MUTED}"><td style="padding:6px;border-bottom:2px solid {GOLD}">#</td><td style="padding:6px;border-bottom:2px solid {GOLD}">AGENT</td><td align="right" style="padding:6px;border-bottom:2px solid {GOLD}">CALLS</td><td align="right" style="padding:6px;border-bottom:2px solid {GOLD}">APPTS</td><td align="right" style="padding:6px;border-bottom:2px solid {GOLD}">PTS</td><td align="right" style="padding:6px;border-bottom:2px solid {GOLD}">YDAY</td><td align="right" style="padding:6px;border-bottom:2px solid {GOLD}">RAFFLE</td></tr>
+<tr><td style="padding:26px 26px 0;text-align:center"><div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">STANDINGS</div><div style="{F}font-size:30px;color:{EM};margin-top:6px">Top of the Nice List</div>
+ <div style="{S}font-size:12px;color:{MUTED};margin-top:4px">{"Sample · " if sample else ""}Updated {gen.strftime("%a %b %-d, %-I:%M %p")} HST</div></td></tr>
+<tr><td style="padding:22px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{pod}</tr></table></td></tr>
+<tr><td style="padding:16px 26px 0;text-align:center;{S}font-size:13px;color:{MUTED}">{movertxt}</td></tr>
+<tr><td style="padding:22px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border:1px solid {LINE}">
+ <tr><td {TH}>#</td><td {TH}>AGENT</td><td align="right" {TH}>CALLS</td><td align="right" {TH}>APPTS</td><td align="right" {TH}>POINTS</td><td align="right" {TH}>YDAY</td><td align="right" {TH}>RAFFLE</td></tr>
  {trs}
-</table></td></tr>
-<tr><td style="padding:18px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="6"><tr>
- <td width="33%" align="center" style="background:#E8F2EC;border:2px solid #2a7a4f;border-radius:12px;padding:10px"><div style="{F}font-size:24px;font-weight:bold;color:#1d5a3a">{fmt(tags.get("2027-Yes"))}</div><div style="{S}font-size:12px;color:#1d5a3a">2027-Yes</div></td>
- <td width="33%" align="center" style="background:#FBF3DA;border:2px solid {GOLD};border-radius:12px;padding:10px"><div style="{F}font-size:24px;font-weight:bold;color:#7d6312">{fmt(tags.get("2027-Maybe"))}</div><div style="{S}font-size:12px;color:#7d6312">2027-Maybe</div></td>
- <td width="33%" align="center" style="background:#F8E4E4;border:2px solid {RED};border-radius:12px;padding:10px"><div style="{F}font-size:24px;font-weight:bold;color:#8E1C23">{fmt(tags.get("2027-No"))}</div><div style="{S}font-size:12px;color:#8E1C23">2027-No</div></td>
-</tr></table><div style="{S}font-size:13px;color:{MUTED};text-align:center;margin-top:6px">Brokerage total: {fmt(team.get("calls"))} calls · {fmt(team.get("appointments"))} appointments · {fmt(team.get("raffle_tickets"))} raffle tickets</div></td></tr>
-{nice}
-<tr><td style="padding:16px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
- <td valign="middle" style="padding-right:10px"><div style="background:#fff;border:2px solid #4b6b1f;border-radius:14px;padding:10px 12px;{F}font-style:italic;font-weight:bold;font-size:15px;color:#3b5216">The Holiday Grump says: “Bah! Nobody calls their WHOLE database in two weeks.” Prove him wrong today. 📞</div></td>
- <td width="96" valign="middle"><img src="{PAGE}img/grump.png" width="96" alt="The Holiday Grump" style="display:block;width:96px;height:auto"></td>
+</table><div style="{S}font-size:11px;color:{MUTED};margin-top:8px;text-align:center">2 points per call logged in FUB · 10 per appointment set · Raffle ticket at 80% of your database called</div></td></tr>
+<tr><td style="padding:22px 26px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {LINE}"><tr>
+ <td width="25%" align="center" style="padding:14px 4px;border-right:1px solid {LINE}"><div style="{F}font-size:26px;color:{EM}">{fmt(team.get("calls"))}</div><div style="{S}font-size:9px;letter-spacing:1.6px;color:{MUTED}">TEAM CALLS</div></td>
+ <td width="25%" align="center" style="padding:14px 4px;border-right:1px solid {LINE}"><div style="{F}font-size:26px;color:{EM}">{fmt(tags.get("2027-Yes"))}</div><div style="{S}font-size:9px;letter-spacing:1.6px;color:{MUTED}">2027 YES</div></td>
+ <td width="25%" align="center" style="padding:14px 4px;border-right:1px solid {LINE}"><div style="{F}font-size:26px;color:{EM}">{fmt(tags.get("2027-Maybe"))}</div><div style="{S}font-size:9px;letter-spacing:1.6px;color:{MUTED}">2027 MAYBE</div></td>
+ <td width="25%" align="center" style="padding:14px 4px"><div style="{F}font-size:26px;color:{EM}">{fmt(team.get("raffle_tickets"))}</div><div style="{S}font-size:9px;letter-spacing:1.6px;color:{MUTED}">RAFFLE TICKETS</div></td>
 </tr></table></td></tr>
-<tr><td style="padding:18px"><div style="background:#EFE5CC;border-left:5px solid {RED};border-radius:10px;padding:12px 14px;{F}font-style:italic;font-size:16px;color:{PINE}">Today's script: “Hey [name]! I'm calling everyone in my world before the year ends. What are your big plans for 2027? Is real estate anywhere on the radar?”</div>
- <div style="{S}font-size:13px;color:{INK};margin-top:10px">Tag every contact <b>2027-Yes</b>, <b>2027-Maybe</b> or <b>2027-No</b> with a one line note. 🎟️ Call 80% of your locked database to earn a raffle ticket.</div></td></tr>
-<tr><td align="center" style="padding:0 18px 22px"><a href="{PAGE}" style="display:inline-block;background:{RED};color:#fff;text-decoration:none;{S}font-weight:bold;font-size:16px;padding:13px 26px;border-radius:999px;border:2px solid {GOLD}">See the live leaderboard 🎄</a></td></tr>
-<tr><td style="background:{PINE};text-align:center;padding:18px;border-top:5px solid {GOLD}">
- <div style="{F}font-size:17px;color:#E6C766">Know who's ready to move. Build stronger relationships.</div>
- <div style="{S}font-size:14px;color:{CREAM};margin-top:4px">Happy dialing &amp; Mele Kalikimaka!</div>
- <div style="{S}font-size:11px;color:#cfc6ad;margin-top:10px">🎄 Open the live page for the music (Carol of the Bells, rock).<br>Prizes: 1st one night at the Hilton Waikiki · 2nd sunset cruise for two · 3rd free printing for 3 months.<br>Only calls and appointments logged in Follow Up Boss count. Calls placed by a VA or assistant are left out. Final day Sun Dec 20, log everything by 11:59 PM HST.</div>
+{advtile}
+<tr><td style="padding:26px 0 0">&nbsp;</td></tr>
+{villain}
+<tr><td style="padding:26px 21px 0"><div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD};text-align:center;margin-bottom:12px">THE PRIZES</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{prz}</tr></table></td></tr>
+<tr><td align="center" style="padding:28px 18px 30px"><a href="{PAGE}" style="display:inline-block;background:{EM};color:#F1E3C2;text-decoration:none;{S}font-size:14px;letter-spacing:1.2px;padding:14px 30px;border:1px solid {GOLD}">VIEW THE LIVE LEADERBOARD</a></td></tr>
+<tr><td style="background:{EM};text-align:center;padding:20px 22px;border-top:1px solid {GOLD}">
+ <div style="{F}font-size:18px;font-style:italic;color:{GOLD2}">Know who's ready to move. Build stronger relationships.</div>
+ <div style="{S}font-size:11px;color:#b9b19f;margin-top:10px;line-height:1.6">Only calls and appointments logged in Follow Up Boss count. Calls placed by an assistant on an agent's line during their calling hours are left out. Final day Sunday, Dec 20: log everything by 11:59 PM HST.</div>
 </td></tr>
 </table></td></tr></table></body></html>'''
-txt = [f"December Databank Challenge · {daytxt}", ("SAMPLE DATA. Fictional elves, not real agents. Live numbers start Mon Dec 7." if sample else ""), ""]
+
+txt = [f"December Databank Challenge · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else ""), "Good morning. " + reminder, ""]
 for r in rows: txt.append(f'{r["rank"]}. {r["name"]}: {fmt(r["points"])} pts ({fmt(r["calls"])} calls, {fmt(r["appointments"])} appts){" · raffle ticket" if r.get("raffle") else ""}')
 txt += ["", "Live leaderboard: " + PAGE, "", "Know who's ready to move. Build stronger relationships. Happy dialing & Mele Kalikimaka!"]
 subj = ("PRACTICE - " if PRACTICE else "") + f"December Databank Challenge leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")

@@ -64,3 +64,8 @@ FUB email is built for leads, so Gmail or Mailchimp is usually easier for an age
 - Keep it under 100 KB so Gmail does not clip it. Today's file is about 25 KB.
 - Send one email a day, between 8 AM and 9 PM HST.
 - Use BCC for the agent list so addresses stay private.
+
+## v3 additions (Dec 1 2026)
+- **Morning reminder line** (burgundy bar under the header): text comes from `reminder` in `challenge/data/challenge.json` (set in `ci/challenge_config.json`).
+- **Advent tile of the day** and **Villain of the Day**: pulled from `challenge/data/advent.json` for the email's date (Dec 1 to 25, HST). Edit that file to change a day's surprise, villain quote, or song.
+- Images are hosted on the GitHub Pages site (`challenge/img/...`), JPG/PNG only so Outlook and Gmail render them.

@@ -32,6 +32,7 @@ except Exception: _RAW = {}
 def _holiday(rel):
     base = os.path.basename(rel.split("?")[0]).rsplit(".", 1)[0]
     h = "challenge/img/agents/" + base + ".jpg"
+    if not CFG.get("holiday_hat_photos"): return rel  # v3: real headshot in a gold frame (CSS), no pasted hats
     return h if os.path.exists(os.path.join(ROOT, h)) else rel
 PLACEHOLDER = {"shilo-garner"}  # grey silhouette, not a real photo: show an initials ornament instead
 PHOTOS = {n: (None if os.path.basename(r.split("?")[0]).rsplit(".", 1)[0] in PLACEHOLDER else _holiday(r)) for n, r in _RAW.items()}  # holiday (Santa hat) versions of the real headshots
@@ -41,7 +42,9 @@ def photo_for(n):
     p = [w.lower().strip(".()") for w in n.split() if w.lower().strip(".") not in ("jr", "sr")]
     d = os.path.join(ROOT, "challenge", "img", "agents")
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        if f.startswith(p[0] + "-") and f.rsplit(".", 1)[0].endswith("-" + p[-1]): return "challenge/img/agents/" + f
+        if f.startswith(p[0] + "-") and f.rsplit(".", 1)[0].endswith("-" + p[-1]):
+            orig = "assets/agents/" + f
+            return "challenge/img/agents/" + f if CFG.get("holiday_hat_photos") or not os.path.exists(os.path.join(ROOT, orig)) else orig
     return None
 DISPLAY = {"Harold Daniel Perea": "Daniel Perea"}
 
@@ -72,7 +75,7 @@ def base_doc(mode, rows, extra=None):
          "challenge": {k: CFG[k] for k in ("name", "tagline", "start", "end", "winners", "points", "raffle_threshold")},
          "rules_notes": {"excluded": CFG["excluded_note"],
                          "va_windows_hst": [{"windows_hst": v["windows_hst"], "verified": v["verified"]} for v in CFG["va_exclusions"]]},
-         "rows": rank(rows)}
+         "rows": rank(rows), "call_tags": CFG.get("call_tags", []), "reminder": CFG.get("reminder", "")}
     if extra: d.update(extra)
     d["roster"] = roster()
     return d
@@ -96,7 +99,8 @@ def sample():
                      "yesterday_points": y_calls * PTS["call"] + y_ap * PTS["appointment"],
                      "yesterday_calls": y_calls, "yesterday_appointments": y_ap,
                      "unique_called": uniq, "db_count": db, "pct_called": round(uniq / db, 4), "raffle": uniq / db >= CFG["raffle_threshold"],
-                     "excluded_va_calls": 0})
+                     "excluded_va_calls": 0, "tagged": int(uniq * rng.uniform(.6, 1.0)), "tagged_and_called": 0})
+        rows[-1]["tagged_and_called"] = int(rows[-1]["tagged"] * rng.uniform(.85, 1.0))
     tags = {"2027-Yes": 143, "2027-Maybe": 388, "2027-No": 512}
     return base_doc("SAMPLE", rows, {"sample_note": "SAMPLE DATA. Fictional elves, not real agents. Live Follow Up Boss numbers start Mon Dec 7 2026.",
                                       "team": {"calls": sum(r["calls"] for r in rows), "appointments": sum(r["appointments"] for r in rows), "tags": tags,
@@ -185,15 +189,29 @@ def live():
         if lead is None or (uid, lead) in seen: continue
         seen.add((uid, lead)); S[uid]["appts"] += 1
         if y0 <= ts.astimezone(TZ) < today0: S[uid]["yappts"] += 1
+    call_tags = CFG.get("call_tags", [])
+    def tagged_ids(uid):
+        out = set()
+        for t in call_tags:
+            nxt = None
+            for _ in range(100):
+                q = dict(limit=100, assignedUserId=uid, tags=t, fields="id")
+                if nxt: q["next"] = nxt
+                d = get("people", **q); out.update(p["id"] for p in d.get("people", []))
+                nxt = d.get("_metadata", {}).get("next")
+                if not nxt or not d.get("people"): break
+        return out
     rows = []
     for uid, s in S.items():
+        tg = tagged_ids(uid) if call_tags else set()
         n = DISPLAY.get(ids[uid], ids[uid]); db = lock["counts"].get(str(uid), 0); u = len(s["uniq"])
         rows.append({"name": n, "initials": initials(n), "photo": photo_for(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
                      "points": s["calls"] * PTS["call"] + s["appts"] * PTS["appointment"],
                      "yesterday_points": s["ycalls"] * PTS["call"] + s["yappts"] * PTS["appointment"],
                      "yesterday_calls": s["ycalls"], "yesterday_appointments": s["yappts"],
                      "unique_called": u, "db_count": db, "pct_called": round(u / db, 4) if db else 0,
-                     "raffle": bool(db) and u / db >= CFG["raffle_threshold"], "excluded_va_calls": s["va"]})
+                     "raffle": bool(db) and u / db >= CFG["raffle_threshold"], "excluded_va_calls": s["va"],
+                     "tagged": len(tg), "tagged_and_called": len(tg & s["uniq"])})
     tags = {}
     for t in CFG["tags"]:
         try: tags[t] = total(tags=t)

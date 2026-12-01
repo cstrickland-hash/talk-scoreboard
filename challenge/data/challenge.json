@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:21:16Z",
+ "generated_at": "2026-12-01T10:43:43Z",
  "mode": "SAMPLE",
  "phase": "pre",
  "challenge": {
@@ -39,105 +39,117 @@
  },
  "rows": [
   {
-   "name": "Noel Makana",
-   "initials": "NM",
+   "name": "Ivy Pualani",
+   "initials": "IP",
    "photo": null,
-   "calls": 877,
-   "appointments": 6,
-   "points": 1814,
-   "yesterday_points": 44,
-   "yesterday_calls": 12,
-   "yesterday_appointments": 2,
-   "unique_called": 805,
-   "db_count": 892,
-   "pct_called": 0.9025,
+   "calls": 688,
+   "appointments": 9,
+   "points": 1466,
+   "yesterday_points": 20,
+   "yesterday_calls": 10,
+   "yesterday_appointments": 0,
+   "unique_called": 643,
+   "db_count": 725,
+   "pct_called": 0.8869,
    "raffle": true,
    "excluded_va_calls": 0,
+   "tagged": 387,
+   "tagged_and_called": 330,
    "rank": 1
-  },
-  {
-   "name": "Candy Kahale",
-   "initials": "CK",
-   "photo": null,
-   "calls": 628,
-   "appointments": 0,
-   "points": 1256,
-   "yesterday_points": 62,
-   "yesterday_calls": 31,
-   "yesterday_appointments": 0,
-   "unique_called": 577,
-   "db_count": 735,
-   "pct_called": 0.785,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "rank": 2
-  },
-  {
-   "name": "Jolly Leilani",
-   "initials": "JL",
-   "photo": null,
-   "calls": 405,
-   "appointments": 0,
-   "points": 810,
-   "yesterday_points": 78,
-   "yesterday_calls": 39,
-   "yesterday_appointments": 0,
-   "unique_called": 371,
-   "db_count": 784,
-   "pct_called": 0.4732,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "rank": 3
   },
   {
    "name": "Snow Keola",
    "initials": "SK",
    "photo": null,
-   "calls": 345,
-   "appointments": 9,
-   "points": 780,
-   "yesterday_points": 74,
-   "yesterday_calls": 37,
-   "yesterday_appointments": 0,
-   "unique_called": 287,
-   "db_count": 598,
-   "pct_called": 0.4799,
+   "calls": 476,
+   "appointments": 7,
+   "points": 1022,
+   "yesterday_points": 18,
+   "yesterday_calls": 4,
+   "yesterday_appointments": 1,
+   "unique_called": 469,
+   "db_count": 821,
+   "pct_called": 0.5713,
    "raffle": false,
    "excluded_va_calls": 0,
-   "rank": 4
+   "tagged": 287,
+   "tagged_and_called": 256,
+   "rank": 2
   },
   {
    "name": "Merry Akana",
    "initials": "MA",
    "photo": null,
-   "calls": 353,
+   "calls": 433,
    "appointments": 1,
-   "points": 716,
-   "yesterday_points": 16,
-   "yesterday_calls": 8,
-   "yesterday_appointments": 0,
-   "unique_called": 345,
-   "db_count": 687,
-   "pct_called": 0.5022,
+   "points": 876,
+   "yesterday_points": 88,
+   "yesterday_calls": 39,
+   "yesterday_appointments": 1,
+   "unique_called": 399,
+   "db_count": 514,
+   "pct_called": 0.7763,
    "raffle": false,
    "excluded_va_calls": 0,
+   "tagged": 273,
+   "tagged_and_called": 271,
+   "rank": 3
+  },
+  {
+   "name": "Jingle Mahoe",
+   "initials": "JM",
+   "photo": null,
+   "calls": 305,
+   "appointments": 7,
+   "points": 680,
+   "yesterday_points": 32,
+   "yesterday_calls": 11,
+   "yesterday_appointments": 1,
+   "unique_called": 268,
+   "db_count": 420,
+   "pct_called": 0.6381,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 218,
+   "tagged_and_called": 200,
+   "rank": 4
+  },
+  {
+   "name": "Kris Kringle",
+   "initials": "KK",
+   "photo": null,
+   "calls": 297,
+   "appointments": 2,
+   "points": 614,
+   "yesterday_points": 90,
+   "yesterday_calls": 45,
+   "yesterday_appointments": 0,
+   "unique_called": 257,
+   "db_count": 758,
+   "pct_called": 0.3391,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 232,
+   "tagged_and_called": 214,
    "rank": 5
   },
   {
-   "name": "Starla Nohea",
-   "initials": "SN",
+   "name": "Noel Makana",
+   "initials": "NM",
    "photo": null,
-   "calls": 248,
-   "appointments": 4,
-   "points": 536,
-   "yesterday_points": 26,
-   "yesterday_calls": 13,
+   "calls": 228,
+   "appointments": 9,
+   "points": 546,
+   "yesterday_points": 16,
+   "yesterday_calls": 8,
    "yesterday_appointments": 0,
-   "unique_called": 164,
-   "db_count": 417,
-   "pct_called": 0.3933,
+   "unique_called": 215,
+   "db_count": 378,
+   "pct_called": 0.5688,
    "raffle": false,
    "excluded_va_calls": 0,
+   "tagged": 163,
+   "tagged_and_called": 138,
    "rank": 6
   },
   {
@@ -155,290 +167,308 @@
    "pct_called": 0.285,
    "raffle": false,
    "excluded_va_calls": 0,
+   "tagged": 205,
+   "tagged_and_called": 190,
    "rank": 7
   },
   {
-   "name": "Kris Kringle",
-   "initials": "KK",
+   "name": "Starla Nohea",
+   "initials": "SN",
    "photo": null,
-   "calls": 217,
-   "appointments": 2,
-   "points": 454,
-   "yesterday_points": 14,
-   "yesterday_calls": 2,
-   "yesterday_appointments": 1,
-   "unique_called": 138,
-   "db_count": 422,
-   "pct_called": 0.327,
+   "calls": 258,
+   "appointments": 1,
+   "points": 526,
+   "yesterday_points": 24,
+   "yesterday_calls": 12,
+   "yesterday_appointments": 0,
+   "unique_called": 216,
+   "db_count": 473,
+   "pct_called": 0.4567,
    "raffle": false,
    "excluded_va_calls": 0,
+   "tagged": 207,
+   "tagged_and_called": 199,
    "rank": 8
+  },
+  {
+   "name": "Jolly Leilani",
+   "initials": "JL",
+   "photo": null,
+   "calls": 226,
+   "appointments": 6,
+   "points": 512,
+   "yesterday_points": 96,
+   "yesterday_calls": 38,
+   "yesterday_appointments": 2,
+   "unique_called": 187,
+   "db_count": 332,
+   "pct_called": 0.5633,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 125,
+   "tagged_and_called": 113,
+   "rank": 9
+  },
+  {
+   "name": "Candy Kahale",
+   "initials": "CK",
+   "photo": null,
+   "calls": 223,
+   "appointments": 5,
+   "points": 496,
+   "yesterday_points": 100,
+   "yesterday_calls": 40,
+   "yesterday_appointments": 2,
+   "unique_called": 200,
+   "db_count": 330,
+   "pct_called": 0.6061,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 155,
+   "tagged_and_called": 147,
+   "rank": 10
   },
   {
    "name": "Rudy Nakoa",
    "initials": "RN",
    "photo": null,
-   "calls": 174,
-   "appointments": 6,
-   "points": 408,
-   "yesterday_points": 78,
-   "yesterday_calls": 34,
+   "calls": 212,
+   "appointments": 7,
+   "points": 494,
+   "yesterday_points": 18,
+   "yesterday_calls": 4,
    "yesterday_appointments": 1,
-   "unique_called": 106,
-   "db_count": 194,
-   "pct_called": 0.5464,
-   "raffle": false,
+   "unique_called": 154,
+   "db_count": 184,
+   "pct_called": 0.837,
+   "raffle": true,
    "excluded_va_calls": 0,
-   "rank": 9
-  },
-  {
-   "name": "Jingle Mahoe",
-   "initials": "JM",
-   "photo": null,
-   "calls": 142,
-   "appointments": 4,
-   "points": 324,
-   "yesterday_points": 60,
-   "yesterday_calls": 20,
-   "yesterday_appointments": 2,
-   "unique_called": 105,
-   "db_count": 366,
-   "pct_called": 0.2869,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "rank": 10
-  },
-  {
-   "name": "Ivy Pualani",
-   "initials": "IP",
-   "photo": null,
-   "calls": 140,
-   "appointments": 1,
-   "points": 290,
-   "yesterday_points": 34,
-   "yesterday_calls": 17,
-   "yesterday_appointments": 0,
-   "unique_called": 63,
-   "db_count": 194,
-   "pct_called": 0.3247,
-   "raffle": false,
-   "excluded_va_calls": 0,
+   "tagged": 113,
+   "tagged_and_called": 97,
    "rank": 11
   },
   {
    "name": "Tinsel Kai",
    "initials": "TK",
    "photo": null,
-   "calls": 114,
-   "appointments": 6,
-   "points": 288,
-   "yesterday_points": 62,
-   "yesterday_calls": 31,
-   "yesterday_appointments": 0,
-   "unique_called": 55,
-   "db_count": 216,
-   "pct_called": 0.2546,
-   "raffle": false,
+   "calls": 181,
+   "appointments": 2,
+   "points": 382,
+   "yesterday_points": 88,
+   "yesterday_calls": 34,
+   "yesterday_appointments": 2,
+   "unique_called": 170,
+   "db_count": 184,
+   "pct_called": 0.9239,
+   "raffle": true,
    "excluded_va_calls": 0,
+   "tagged": 159,
+   "tagged_and_called": 141,
    "rank": 12
   }
  ],
+ "call_tags": [
+  "2027-Yes",
+  "2027-Maybe",
+  "2027-No"
+ ],
+ "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No).",
  "sample_note": "SAMPLE DATA. Fictional elves, not real agents. Live Follow Up Boss numbers start Mon Dec 7 2026.",
  "team": {
-  "calls": 3889,
-  "appointments": 43,
+  "calls": 3773,
+  "appointments": 60,
   "tags": {
    "2027-Yes": 143,
    "2027-Maybe": 388,
    "2027-No": 512
   },
-  "raffle_tickets": 1
+  "raffle_tickets": 3
  },
  "roster": [
   {
    "name": "Amelia Nowell",
    "initials": "AN",
-   "photo": "challenge/img/agents/amelia-nowell.jpg"
+   "photo": "assets/agents/amelia-nowell.jpg"
   },
   {
    "name": "Andrea Inman",
    "initials": "AI",
-   "photo": "challenge/img/agents/andrea-inman.jpg"
+   "photo": "assets/agents/andrea-inman.jpg"
   },
   {
    "name": "Angel Tadeo",
    "initials": "AT",
-   "photo": "challenge/img/agents/angel-tadeo.jpg"
+   "photo": "assets/agents/angel-tadeo.jpg"
   },
   {
    "name": "Annie Chen",
    "initials": "AC",
-   "photo": "challenge/img/agents/annie-chen.jpg"
+   "photo": "assets/agents/annie-chen.png"
   },
   {
    "name": "Bonnie Walker",
    "initials": "BW",
-   "photo": "challenge/img/agents/bonnie-walker.jpg"
+   "photo": "assets/agents/bonnie-walker.jpg"
   },
   {
    "name": "Bruce Potter",
    "initials": "BP",
-   "photo": "challenge/img/agents/bruce-potter.jpg"
+   "photo": "assets/agents/bruce-potter.jpg"
   },
   {
    "name": "Caixin Zhang",
    "initials": "CZ",
-   "photo": "challenge/img/agents/cai-zhang.jpg"
+   "photo": "assets/agents/cai-zhang.png"
   },
   {
    "name": "Chad Snater",
    "initials": "CS",
-   "photo": "challenge/img/agents/chad-snater.jpg"
+   "photo": "assets/agents/chad-snater.jpg"
   },
   {
    "name": "Chris Finateri",
    "initials": "CF",
-   "photo": "challenge/img/agents/chris-finateri.jpg"
+   "photo": "assets/agents/chris-finateri.jpg"
   },
   {
    "name": "Daniel Perea",
    "initials": "HP",
-   "photo": "challenge/img/agents/daniel-perea.jpg"
+   "photo": "assets/agents/daniel-perea.jpg"
   },
   {
    "name": "Danielle Butler",
    "initials": "DB",
-   "photo": "challenge/img/agents/danielle-butler.jpg"
+   "photo": "assets/agents/danielle-butler.jpg"
   },
   {
    "name": "David Hwang",
    "initials": "DH",
-   "photo": "challenge/img/agents/david-hwang.jpg"
+   "photo": "assets/agents/david-hwang.jpg"
   },
   {
    "name": "Denia Oingerang",
    "initials": "DO",
-   "photo": "challenge/img/agents/denia-oingerang.jpg"
+   "photo": "assets/agents/denia-oingerang.jpg"
   },
   {
    "name": "Devan Fenumiai",
    "initials": "DF",
-   "photo": "challenge/img/agents/devan-ibias-fenumiai.jpg"
+   "photo": "assets/agents/devan-ibias-fenumiai.jpg"
   },
   {
    "name": "Devin Tryan",
    "initials": "DT",
-   "photo": "challenge/img/agents/devin-tryan.jpg"
+   "photo": "assets/agents/devin-tryan.jpg"
   },
   {
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
-   "photo": "challenge/img/agents/dustin-dyer.jpg"
+   "photo": "assets/agents/dustin-dyer.jpg"
   },
   {
    "name": "Ethan Hollandsworth",
    "initials": "EH",
-   "photo": "challenge/img/agents/ethan-hollandsworth.jpg"
+   "photo": "assets/agents/ethan-hollandsworth.jpg"
   },
   {
    "name": "Florencia Ezcurra",
    "initials": "FE",
-   "photo": "challenge/img/agents/florencia-ezcurra.jpg"
+   "photo": "assets/agents/florencia-ezcurra.jpg"
   },
   {
    "name": "Jasmin Davis",
    "initials": "JD",
-   "photo": "challenge/img/agents/jasmin-maria-davis.jpg"
+   "photo": "assets/agents/jasmin-maria-davis.jpg"
   },
   {
    "name": "Jeffrey Trimble",
    "initials": "JT",
-   "photo": "challenge/img/agents/jeffrey-trimble.jpg"
+   "photo": "assets/agents/jeffrey-trimble.jpg"
   },
   {
    "name": "Jennifer Brancieri",
    "initials": "JB",
-   "photo": "challenge/img/agents/jennifer-ann-brancieri.jpg"
+   "photo": "assets/agents/jennifer-ann-brancieri.jpg"
   },
   {
    "name": "Joey Carter Jr.",
    "initials": "JC",
-   "photo": "challenge/img/agents/joey-carter.jpg"
+   "photo": "assets/agents/joey-carter.jpg"
   },
   {
    "name": "Kristina Lin",
    "initials": "KL",
-   "photo": "challenge/img/agents/kristina-lin.jpg"
+   "photo": "assets/agents/kristina-lin.jpg"
   },
   {
    "name": "Liz Baird",
    "initials": "LB",
-   "photo": "challenge/img/agents/liz-baird.jpg"
+   "photo": "assets/agents/liz-baird.jpg?v=2"
   },
   {
    "name": "Matthew (Mateo) Ramirez",
    "initials": "MR",
-   "photo": "challenge/img/agents/mateo-ramirez.jpg"
+   "photo": "assets/agents/mateo-ramirez.jpg"
   },
   {
    "name": "Molly Amai",
    "initials": "MA",
-   "photo": "challenge/img/agents/molly-amai.jpg"
+   "photo": "assets/agents/molly-amai.jpg"
   },
   {
    "name": "Montana Martinez",
    "initials": "MM",
-   "photo": "challenge/img/agents/montana-martinez.jpg"
+   "photo": "assets/agents/montana-martinez.jpg"
   },
   {
    "name": "Preston Varley",
    "initials": "PV",
-   "photo": "challenge/img/agents/preston-varley.jpg"
+   "photo": "assets/agents/preston-varley.jpg"
   },
   {
    "name": "Sadie Leavitt",
    "initials": "SL",
-   "photo": "challenge/img/agents/sadie-leavitt.jpg"
+   "photo": "assets/agents/sadie-leavitt.jpg"
   },
   {
    "name": "Sophia Cretu",
    "initials": "SC",
-   "photo": "challenge/img/agents/sophia-cretu.jpg"
+   "photo": "assets/agents/sophia-cretu.jpg"
   },
   {
    "name": "Tiffany Kekumu",
    "initials": "TK",
-   "photo": "challenge/img/agents/tiffany-kekumu.jpg"
+   "photo": "assets/agents/tiffany-kekumu.jpg"
   },
   {
    "name": "Tom Van",
    "initials": "TV",
-   "photo": "challenge/img/agents/tom-van.jpg"
+   "photo": "assets/agents/tom-van.jpg"
   },
   {
    "name": "Tori Palmer",
    "initials": "TP",
-   "photo": "challenge/img/agents/tori-palmer.jpg"
+   "photo": "assets/agents/tori-palmer.jpg"
   },
   {
    "name": "Tory Eborn",
    "initials": "TE",
-   "photo": "challenge/img/agents/tory-eborn.jpg"
+   "photo": "assets/agents/tory-eborn.jpg"
   },
   {
    "name": "William Thompson",
    "initials": "WT",
-   "photo": "challenge/img/agents/will-thompson.jpg"
+   "photo": "assets/agents/will-thompson.jpg"
   },
   {
    "name": "Yanina Soto",
    "initials": "YS",
-   "photo": "challenge/img/agents/yanina-soto.jpg"
+   "photo": "assets/agents/yanina-soto.png"
   },
   {
    "name": "Zain Zahid",
    "initials": "ZZ",
-   "photo": "challenge/img/agents/zain-zahid.jpg"
+   "photo": "assets/agents/zain-zahid.png"
   },
   {
    "name": "Audrey Alessi",

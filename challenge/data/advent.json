@@ -1,0 +1,505 @@
+{
+ "note": "Edit freely. [FILL IN] marks content that still needs a verified source or a decision. Tiles unlock at 12:00 AM HST on their date.",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-12-01",
+   "type": "Game plan",
+   "title": "Know your number",
+   "body": "The challenge starts Monday, Dec 7. Today, open FUB, filter People by Assigned To = you (leave out Trash), and write down the total. 80% of that number is your raffle target.",
+   "extra": "",
+   "villain": {
+    "name": "The Rogue Elf",
+    "quote": "Gift-wrapped referrals? I re-gift them to your competitors.",
+    "img": "img/villains/villain-13.jpg"
+   },
+   "song": {
+    "title": "Canon Rock",
+    "artist": "Sungha Jung",
+    "youtube": "VO3ZF92I-_I",
+    "note": "Christopher's pick: rock Canon in D (Pachelbel).",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 2,
+   "date": "2026-12-02",
+   "type": "Script tip",
+   "title": "The 2027 question",
+   "body": "\"Hi [Name], it's [Agent] with Talk Realty. Quick holiday check-in: are you thinking about any real estate moves in 2027? Yes, maybe, or not this year?\" Then tag them 2027-Yes, 2027-Maybe or 2027-No.",
+   "extra": "",
+   "villain": {
+    "name": "Stripe the Gremlin",
+    "quote": "Never feed your leads after midnight. Actually, never feed them at all.",
+    "img": "img/villains/villain-12.jpg"
+   },
+   "song": {
+    "title": "Carol of the Bells",
+    "artist": "Lindsey Stirling",
+    "youtube": "EKkzbbLYPuI",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 3,
+   "date": "2026-12-03",
+   "type": "Trivia",
+   "title": "Mele Kalikimaka trivia",
+   "body": "Q: In what year did Bing Crosby and the Andrews Sisters record \"Mele Kalikimaka\"?",
+   "extra": "A: 1950.",
+   "villain": {
+    "name": "Ebenezer Scrooge",
+    "quote": "Bah, humbug! Every call you skip is a commission in MY vault.",
+    "img": "img/villains/villain-03.jpg"
+   },
+   "song": {
+    "title": "Christmas Eve / Sarajevo 12/24",
+    "artist": "Trans-Siberian Orchestra",
+    "youtube": "2LbmhneqBnE",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 4,
+   "date": "2026-12-04",
+   "type": "Market stat",
+   "title": "Market stat of the day",
+   "body": "Oahu median single-family sales price, November 2026: [FILL IN from the Honolulu Board of REALTORS monthly report]. Use it as an opener: \"Did you see where prices landed this month?\"",
+   "extra": "",
+   "villain": {
+    "name": "Krampus",
+    "quote": "Naughty list: agents who let their leads go cold.",
+    "img": "img/villains/villain-04.jpg"
+   },
+   "song": {
+    "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
+    "artist": "Mariah Carey",
+    "youtube": "aAkMkVFwAoo",
+    "note": "Christopher's pick",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 5,
+   "date": "2026-12-05",
+   "type": "Game plan",
+   "title": "Block your power hours",
+   "body": "Put two calling blocks on your calendar for every weekday, Dec 7 to 20. Same time each day. Phone on, inbox off.",
+   "extra": "",
+   "villain": {
+    "name": "Jack Frost",
+    "quote": "I don't freeze pipes. I freeze pipelines.",
+    "img": "img/villains/villain-05.jpg"
+   },
+   "song": {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "youtube": "ZnDmmiiFSUU",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 6,
+   "date": "2026-12-06",
+   "type": "Mini-prize",
+   "title": "Early-bird mini-prize",
+   "body": "[FILL IN: mini-prize and rule, for example the first 5 agents to RSVP get a coffee card. Confirm with David or Devin before announcing.]",
+   "extra": "",
+   "villain": {
+    "name": "Hans Gruber",
+    "quote": "Now I have your leads. Ho, ho, ho.",
+    "img": "img/villains/villain-06.jpg"
+   },
+   "song": {
+    "title": "Rockin' Around the Christmas Tree",
+    "artist": "Brenda Lee",
+    "youtube": "TFsZy9t-qDc",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 7,
+   "date": "2026-12-07",
+   "type": "Bonus challenge",
+   "title": "Kickoff day",
+   "body": "The board is live. Proposed bonus: first appointment set today earns a shout-out in tomorrow's email. [Confirm any point bonus with Devin before announcing; the scoreboard does not add bonus points automatically.]",
+   "extra": "",
+   "villain": {
+    "name": "The Bumble",
+    "quote": "RAAAWR. (Translation: I ghost my leads too.)",
+    "img": "img/villains/villain-07.jpg"
+   },
+   "song": {
+    "title": "It's Beginning to Look a Lot Like Christmas",
+    "artist": "Michael Bublé",
+    "youtube": "QJ5DOWPGxwg",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 8,
+   "date": "2026-12-08",
+   "type": "Script tip",
+   "title": "The 20-second voicemail",
+   "body": "\"Hi [Name], it's [Agent] from Talk Realty. No agenda, just checking in before the holidays and sharing a quick market update. Call or text me back at [number]. Mele Kalikimaka!\"",
+   "extra": "",
+   "villain": {
+    "name": "Mr. Potter",
+    "quote": "Your sphere of influence? I'll gladly take it off your hands.",
+    "img": "img/villains/villain-08.jpg"
+   },
+   "song": {
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "youtube": "E8gmARGvPlI",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 9,
+   "date": "2026-12-09",
+   "type": "Agent spotlight",
+   "title": "Agent spotlight",
+   "body": "Today's spotlight goes to the current #1 on the leaderboard. [FILL IN: a one-line shout-out from David.]",
+   "extra": "leader",
+   "villain": {
+    "name": "Cousin Eddie",
+    "quote": "Don't mind me. I'll just park the RV on your leads till New Year's.",
+    "img": "img/villains/villain-09.jpg"
+   },
+   "song": {
+    "title": "Feliz Navidad",
+    "artist": "José Feliciano",
+    "youtube": "N8NcQzMQN_U",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 10,
+   "date": "2026-12-10",
+   "type": "Trivia",
+   "title": "Tree trivia",
+   "body": "Q: Which country is credited with starting the Christmas tree tradition?",
+   "extra": "A: Germany.",
+   "villain": {
+    "name": "Burgermeister Meisterburger",
+    "quote": "By royal decree: no phone calls until January!",
+    "img": "img/villains/villain-10.jpg"
+   },
+   "song": {
+    "title": "Mele Kalikimaka",
+    "artist": "Bing Crosby & The Andrews Sisters",
+    "youtube": "FezVApPddqU",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 11,
+   "date": "2026-12-11",
+   "type": "Bonus challenge",
+   "title": "Fifty by five",
+   "body": "Proposed: log 50 outgoing calls in FUB before 5 PM HST today for an extra raffle entry. [Confirm with Devin before announcing.]",
+   "extra": "",
+   "villain": {
+    "name": "Scut Farkus",
+    "quote": "Skip those follow-ups, kid. You'll shoot your pipeline out.",
+    "img": "img/villains/villain-11.jpg"
+   },
+   "song": {
+    "title": "Linus and Lucy (A Charlie Brown Christmas)",
+    "artist": "Vince Guaraldi Trio",
+    "youtube": "x6zypc_LhnM",
+    "note": "Holiday movie theme",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 12,
+   "date": "2026-12-12",
+   "type": "Market stat",
+   "title": "Rates check",
+   "body": "30-year fixed mortgage rate this week: [FILL IN from Freddie Mac PMMS, published Thursdays]. Opener: \"Rates moved this week. Want me to run what that means for you?\"",
+   "extra": "",
+   "villain": {
+    "name": "The Wet Bandits (Harry & Marv)",
+    "quote": "Nobody's home? Good, then nobody's calling them either.",
+    "img": "img/villains/villain-02.jpg"
+   },
+   "song": {
+    "title": "Somewhere in My Memory (Home Alone main title)",
+    "artist": "John Williams",
+    "youtube": "rQ0r-R0M0ZA",
+    "note": "Holiday movie theme",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 13,
+   "date": "2026-12-13",
+   "type": "Script tip",
+   "title": "The soft no",
+   "body": "When they say \"not right now\": \"Totally fair. Would it be okay if I checked back in the spring? I'll send you a quick note if anything changes in your neighborhood.\" Then tag 2027-Maybe and set a task.",
+   "extra": "",
+   "villain": {
+    "name": "The Grinch",
+    "quote": "Calling your whole database? All that noise, noise, NOISE.",
+    "img": "img/villains/villain-01.jpg"
+   },
+   "song": {
+    "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
+    "artist": "Tyler, The Creator",
+    "youtube": "GAs67cRfmQI",
+    "note": "Holiday movie theme",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 14,
+   "date": "2026-12-14",
+   "type": "Game plan",
+   "title": "Halfway check",
+   "body": "Week two starts today. Check your bar on the leaderboard: unique contacts called divided by your database. 80% earns a raffle ticket.",
+   "extra": "",
+   "villain": {
+    "name": "The Ghost of Christmas Yet to Come",
+    "quote": "Behold your January: zero appointments, unless you dial today.",
+    "img": "img/villains/villain-14.jpg"
+   },
+   "song": {
+    "title": "Merry Christmas, Happy Holidays",
+    "artist": "*NSYNC",
+    "youtube": "wKj92352UAE",
+    "note": "Christopher's pick. The link he sent (WiLzuBkjMTA) is actually a fan upload of Nick Jonas, Joy to the World, so this is *NSYNC's official upload of the song he named.",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 15,
+   "date": "2026-12-15",
+   "type": "Trivia",
+   "title": "Twelve Days trivia",
+   "body": "Q: Add up every gift in all twelve verses of \"The Twelve Days of Christmas.\" How many?",
+   "extra": "A: 364.",
+   "villain": {
+    "name": "The Mouse King",
+    "quote": "One crown, zero follow-ups. Be like me.",
+    "img": "img/villains/villain-15.jpg"
+   },
+   "song": {
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "youtube": "DkXIJe8CaIc",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 16,
+   "date": "2026-12-16",
+   "type": "Mini-prize",
+   "title": "Mid-week mini-prize",
+   "body": "[FILL IN: mini-prize, for example lunch on David for today's most appointments set.]",
+   "extra": "",
+   "villain": {
+    "name": "The White Witch",
+    "quote": "Always winter, never closing.",
+    "img": "img/villains/villain-16.jpg"
+   },
+   "song": {
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "youtube": "Rnil5LyK_B0",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 17,
+   "date": "2026-12-17",
+   "type": "Script tip",
+   "title": "The referral ask",
+   "body": "\"Before I let you go, is there anyone in your circle thinking about buying or selling next year? I'd take great care of them.\"",
+   "extra": "",
+   "villain": {
+    "name": "Bad Santa",
+    "quote": "Sit on my lap and tell me why you haven't called them back.",
+    "img": "img/villains/villain-17.jpg"
+   },
+   "song": {
+    "title": "A Holly Jolly Christmas",
+    "artist": "Burl Ives",
+    "youtube": "e_AMTbO50vU",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 18,
+   "date": "2026-12-18",
+   "type": "Agent spotlight",
+   "title": "Appointment spotlight",
+   "body": "Today's spotlight: the agent with the most appointments set so far.",
+   "extra": "appts",
+   "villain": {
+    "name": "Jacob Marley's Ghost",
+    "quote": "I wear the chains of every voicemail I never returned.",
+    "img": "img/villains/villain-18.jpg"
+   },
+   "song": {
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "youtube": "nlR0MkrRklg",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 19,
+   "date": "2026-12-19",
+   "type": "Market stat",
+   "title": "Inventory check",
+   "body": "Active Oahu listings and median days on market, November 2026: [FILL IN from the HBR report].",
+   "extra": "",
+   "villain": {
+    "name": "The Evil Snowman",
+    "quote": "Cold calls? I prefer frozen ones.",
+    "img": "img/villains/villain-19.jpg"
+   },
+   "song": {
+    "title": "Mistletoe",
+    "artist": "Justin Bieber",
+    "youtube": "LUjn3RpkcKY",
+    "note": "Christopher's pick",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 20,
+   "date": "2026-12-20",
+   "type": "Bonus challenge",
+   "title": "Last call",
+   "body": "Final day. The board closes at 11:59 PM HST tonight. Every unique contact counts toward your 80%.",
+   "extra": "",
+   "villain": {
+    "name": "The Coal Collector",
+    "quote": "Skip a call, get a lump. I deliver.",
+    "img": "img/villains/villain-20.jpg"
+   },
+   "song": {
+    "title": "Wizards in Winter",
+    "artist": "Trans-Siberian Orchestra",
+    "youtube": "pWBjl-jPcVM",
+    "note": "Final challenge day",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 21,
+   "date": "2026-12-21",
+   "type": "Holiday note",
+   "title": "Winners announced",
+   "body": "Winners are announced at 9 AM HST. 1st: one night at the Hilton Waikiki. 2nd: a sunset cruise for two. 3rd: free printing for 3 months. Raffle drawing for everyone who hit 80%.",
+   "extra": "",
+   "villain": {
+    "name": "The Gingerbread Rebel",
+    "quote": "Not my gumdrop buttons! And not my database either.",
+    "img": "img/villains/villain-21.jpg"
+   },
+   "song": {
+    "title": "Believe (The Polar Express)",
+    "artist": "Josh Groban",
+    "youtube": "3Avycrez66o",
+    "note": "Holiday movie theme",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 22,
+   "date": "2026-12-22",
+   "type": "Game plan",
+   "title": "Turn yeses into tasks",
+   "body": "Filter FUB by tag 2027-Yes and make sure every one of them has a follow-up task or action plan before the year ends.",
+   "extra": "",
+   "villain": {
+    "name": "The Elf on the Shelf",
+    "quote": "I'm watching. And I see you skipped row 47.",
+    "img": "img/villains/villain-22.jpg"
+   },
+   "song": {
+    "title": "Hallelujah",
+    "artist": "Pentatonix",
+    "youtube": "LRP8d7hhpoQ",
+    "note": "Christopher's pick",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 23,
+   "date": "2026-12-23",
+   "type": "Trivia",
+   "title": "Grinch trivia",
+   "body": "Q: In the classic story, how many sizes did the Grinch's heart grow?",
+   "extra": "A: Three.",
+   "villain": {
+    "name": "The Fruitcake",
+    "quote": "Nobody wants me either. Call anyway.",
+    "img": "img/villains/villain-23.jpg"
+   },
+   "song": {
+    "title": "The Christmas Song",
+    "artist": "Nat King Cole",
+    "youtube": "wKhRnZZ0cJI",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 24,
+   "date": "2026-12-24",
+   "type": "Holiday note",
+   "title": "Mele Kalikimaka",
+   "body": "Thank you for picking up the phone this month. From David, Devin, Amelia and Christopher: have a beautiful Christmas Eve.",
+   "extra": "",
+   "villain": {
+    "name": "The Grinch, Christmas Eve",
+    "quote": "Maybe Christmas doesn't come from a store. Maybe it comes from a follow-up call.",
+    "img": "img/villains/villain-24.jpg"
+   },
+   "song": {
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "youtube": "v5ryZdpEHqM",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 25,
+   "date": "2026-12-25",
+   "type": "Holiday note",
+   "title": "Merry Christmas",
+   "body": "Team totals for the December Databank Challenge are on the board below. Rest up. 2027 is going to be a great year.",
+   "extra": "team",
+   "villain": {
+    "name": "Scrooge, Reformed",
+    "quote": "God bless us, every one. Especially everyone who called.",
+    "img": "img/villains/villain-25.jpg"
+   },
+   "song": {
+    "title": "O Holy Night",
+    "artist": "HomeTown",
+    "youtube": "pUh7xDO-8bE",
+    "note": "Christopher's pick",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  }
+ ]
+}
