@@ -72,18 +72,6 @@ h1 em{font-style:italic;color:var(--gold2);font-weight:500}
 .raffle .tk{flex:none;width:64px;height:44px;border:1px solid var(--gold);display:grid;place-items:center;font:600 italic 22px "Cormorant Garamond",serif;color:var(--bur);position:relative;background:#fff}
 .raffle p{margin:0;font-size:14.5px}.raffle b{color:var(--em)}
 /* villain */
-.villain-sec{background:linear-gradient(180deg,var(--em) 0%,#0B241D 100%);color:var(--gold3)}
-.villain-sec .sec-head h2{color:#FBF3E0}.villain-sec .sec-head p{color:rgba(241,227,194,.7)}
-.villain{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:56px;align-items:center;max-width:960px;margin:0 auto}
-.frame{padding:14px;background:linear-gradient(135deg,#7A5A2B,#E9D3A3 30%,#9C7840 50%,#F1E3C2 70%,#8E6B34);box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 1px rgba(0,0,0,.25)}
-.frame div{padding:6px;background:#0B1F19}.frame img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
-.villain .vday{font:600 11px Inter;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.villain h3{font-size:clamp(34px,4vw,48px);margin:10px 0 0;color:#FBF3E0;font-weight:500;line-height:1.05}
-.villain blockquote{margin:24px 0 0;padding:0 0 0 22px;border-left:2px solid var(--gold);font:italic 500 clamp(24px,2.8vw,32px)/1.28 "Cormorant Garamond",serif;color:var(--gold3)}
-.villain .hint{margin-top:26px;font-size:13.5px;color:rgba(241,227,194,.65)}
-.vstrip{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}.vstrip img{width:44px;height:58px;object-fit:cover;opacity:.35;border:1px solid rgba(216,191,138,.3);cursor:pointer;transition:opacity .2s}
-.vstrip .lk{width:44px;height:58px;display:grid;place-items:center;border:1px solid rgba(216,191,138,.25);color:rgba(216,191,138,.5);font:500 18px "Cormorant Garamond",serif}
-.vstrip img.on{opacity:1;border-color:var(--gold2)}.vstrip img.past{opacity:.7}.vstrip img.lock{filter:blur(3px) grayscale(1);cursor:default}
 /* advent */
 .advent{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .tile{position:relative;aspect-ratio:1;border:1px solid var(--line);background:#fff;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;padding:14px;text-align:left;font:inherit;color:inherit;transition:transform .25s,box-shadow .25s;overflow:hidden}
@@ -153,70 +141,87 @@ footer{background:#0A211B;color:rgba(241,227,194,.7);font-size:12.5px;padding:40
 footer p{max-width:820px;margin:8px auto}footer a{color:var(--gold2)}
 
 
-.watch{margin-top:24px;display:inline-flex;align-items:center;gap:10px;background:transparent;border:1px solid var(--gold);color:var(--gold3);padding:10px 18px;font:500 13px Inter;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-.watch:hover{background:rgba(216,191,138,.12)}.watch .pl{width:0;height:0;border-left:9px solid var(--gold2);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.watch[hidden]{display:none}.clipsrc{font-size:11.5px;color:rgba(241,227,194,.5);margin-top:8px}
 #scene{max-width:900px;background:#0B1F19}#scene .sw{padding:16px;border-top:3px solid var(--gold);position:relative}
 #scene .sv{position:relative;width:100%;aspect-ratio:16/9;min-height:200px;background:#000}#scene .sv iframe,#scene .sv>div{position:absolute;inset:0;width:100%;height:100%}
 #scene .cap{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;color:var(--gold3);font-size:13px}#scene .cap b{font:500 20px "Cormorant Garamond",serif;color:#FBF3E0}
 #scene .cl{background:none;border:1px solid var(--gold);color:var(--gold3);padding:7px 14px;font:500 12px Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
-#intro .clipbox{position:absolute;left:50%;top:50%;width:min(80vw,760px);transform:translate(-50%,-46%) scale(.96);opacity:0;transition:opacity .7s,transform .7s;z-index:4;padding:10px;background:linear-gradient(135deg,#7A5A2B,#E9D3A3 30%,#9C7840 50%,#F1E3C2 70%,#8E6B34);box-shadow:0 30px 70px rgba(0,0,0,.6)}
-#intro .clipbox.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
-#intro .clipbox .cv{position:relative;width:100%;aspect-ratio:16/9;min-height:200px;background:#000}#intro .clipbox .cv iframe,#intro .clipbox .cv>div{position:absolute;inset:0;width:100%;height:100%}
-#intro .clipbox .cc{display:flex;justify-content:space-between;color:#1D1B18;font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;padding:8px 2px 0}
-#intro.clip .actor,#intro.clip .chim,#intro.clip .pwrap{opacity:.12;transition:opacity .6s}
-/* intro */
-#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(80% 90% at 50% 40%,#1F4D3F 0%,#0F2E25 55%,#08190F 100%);overflow:hidden;display:none;transition:opacity .8s ease,transform .8s ease}
-#intro.show{display:block}#intro.out{opacity:0;transform:scale(1.04);pointer-events:none}
-#intro .ititle{position:absolute;left:0;right:0;top:12%;text-align:center;color:#FBF3E0;opacity:0;animation:ifade .9s .3s ease forwards}
-#intro .ititle .eyebrow{color:#D8BF8A}#intro .ititle div+div{font:500 italic clamp(30px,5vw,58px)/1.05 "Cormorant Garamond",serif;margin-top:12px}
-#intro .floor{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,#E9EEF0,#fff);border-top:1px solid rgba(216,191,138,.6);box-shadow:0 -30px 60px rgba(255,255,255,.08)}
-#intro .floor:before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,transparent,#D8BF8A,transparent)}
-#intro .skip{position:absolute;right:20px;top:18px;z-index:3;background:rgba(0,0,0,.25);border:1px solid #B8935A;color:#F1E3C2;padding:8px 16px;font:500 12.5px Inter;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-#intro .tap{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:500 11px Inter;letter-spacing:.24em;text-transform:uppercase;color:#6E675C;z-index:3}
-#intro .actor{position:absolute;will-change:transform}
-#intro .sled{width:min(46vw,420px);bottom:14%;left:50%;margin-left:calc(min(46vw,420px)/-2);transform:translateX(-120vw);animation:sledIn 1.9s .5s cubic-bezier(.2,.75,.25,1) forwards}
-#intro .sled img{width:100%;display:block;transform-origin:70% 90%;animation:skid .9s 2.1s ease-out}
 @keyframes sledIn{0%{transform:translateX(-120vw)}80%{transform:translateX(3vw)}100%{transform:translateX(0)}}
 @keyframes skid{0%{transform:rotate(0)}25%{transform:rotate(-9deg) translateY(-6px)}55%{transform:rotate(4deg)}80%{transform:rotate(-2deg)}100%{transform:rotate(0)}}
-#intro .gift{width:min(13vw,120px);left:50%;bottom:24%;margin-left:min(8vw,70px);opacity:0}
-#intro.g0 .gift{animation:toss 1.1s 2.2s cubic-bezier(.3,.6,.4,1) forwards}
 @keyframes toss{0%{opacity:1;transform:translate(0,0) rotate(0)}55%{transform:translate(14vw,-30vh) rotate(200deg)}100%{opacity:1;transform:translate(22vw,4vh) rotate(380deg)}}
-#intro .chim{position:absolute;bottom:22%;left:50%;width:min(34vw,300px);height:min(26vh,220px);margin-left:calc(min(34vw,300px)/-2);z-index:2;background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 30%,transparent 70%,rgba(0,0,0,.3)),repeating-linear-gradient(0deg,#6B1626 0 24px,#4E0F1B 24px 26px);border:1px solid rgba(216,191,138,.5);border-bottom:0}
-#intro .chim:before{content:"";position:absolute;left:-14px;right:-14px;top:-18px;height:20px;background:linear-gradient(180deg,#F1E3C2,#B8935A);box-shadow:0 4px 8px rgba(0,0,0,.4)}
-#intro .chim:after{content:"";position:absolute;left:-18px;right:-18px;top:-30px;height:16px;background:#fff;border-radius:10px 10px 4px 4px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
-#intro .pwrap{position:absolute;left:50%;width:min(28vw,240px);margin-left:calc(min(28vw,240px)/-2);bottom:calc(22% + min(26vh,220px) + 22px);height:calc(min(28vw,240px)*1.07);overflow:hidden;z-index:1}
-#intro .peek{position:absolute;left:0;bottom:0;width:100%;transform:translateY(100%);animation:peek 3.4s .6s ease-in-out forwards}
 @keyframes peek{0%{transform:translateY(100%)}18%{transform:translateY(62%) rotate(0)}30%{transform:translateY(62%) rotate(-8deg)}42%{transform:translateY(62%) rotate(8deg)}52%{transform:translateY(62%) rotate(0)}62%{transform:translateY(100%)}74%{transform:translateY(100%)}86%{transform:translateY(-6%) scale(1.04)}93%{transform:translateY(2%)}100%{transform:translateY(0)}}
-#intro.g1 .gift{left:50%;bottom:50%;margin-left:-60px;animation:pop1 1s 3.4s cubic-bezier(.3,1.6,.5,1) forwards}
 @keyframes pop1{0%{opacity:0;transform:translateY(10vh) scale(.3)}100%{opacity:1;transform:translateY(-8vh) scale(1) rotate(-12deg)}}
-#intro .box{width:min(26vw,230px);left:50%;bottom:21%;margin-left:calc(min(26vw,230px)/-2);z-index:2;transform-origin:50% 100%;animation:wob 1.8s .5s ease-in-out,boxgo .4s 2.5s ease-in forwards}
 @keyframes wob{0%,100%{transform:rotate(0)}15%{transform:rotate(-6deg) scaleY(.95)}30%{transform:rotate(6deg)}45%{transform:rotate(-4deg) translateY(-12px)}60%{transform:rotate(4deg)}75%{transform:rotate(-2deg) translateY(-22px)}}
 @keyframes boxgo{to{transform:scale(1.25);opacity:0}}
-#intro .jack{width:min(32vw,280px);left:50%;bottom:21%;margin-left:calc(min(32vw,280px)/-2);transform:scale(0);transform-origin:50% 100%;animation:jack .9s 2.5s cubic-bezier(.3,1.7,.5,1) forwards}
 @keyframes jack{0%{transform:scale(.1,.1)}60%{transform:scale(1.08,.94)}100%{transform:scale(1)}}
-#intro .spark{position:absolute;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle,#FFF6DA,#D8BF8A 50%,#8E6B34);pointer-events:none;animation:spk 1.3s ease-out forwards}
-#intro .spark.r{background:radial-gradient(circle,#ffd6dc,#8E1C2E 60%)}#intro .spark.s{width:5px;height:12px;border-radius:2px}
 @keyframes spk{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(540deg) scale(.6);opacity:0}}
 @keyframes ifade{to{opacity:1}}
 @media (max-width:860px){.hosts{grid-template-columns:repeat(2,1fr);max-width:420px}.prizes{grid-template-columns:1fr;max-width:460px;margin:0 auto}.villain{grid-template-columns:1fr;gap:30px;max-width:440px}.advent{grid-template-columns:repeat(3,1fr)}.navlinks{display:none}.totals{grid-template-columns:repeat(3,1fr)}.totals div:nth-child(3){border-right:0}.totals div:nth-child(-n+3){border-bottom:1px solid var(--line)}}
 @media (max-width:560px){section{padding:54px 0}.count div{padding:10px 12px;min-width:68px}.podium{grid-template-columns:1fr;max-width:320px}.pod.p1{order:-1}.player{flex-direction:column;text-align:center}.hide-sm{display:none}.advent{gap:9px}.tile{padding:10px}.tile .song{display:none}.raffle{flex-direction:column;text-align:center}#music .lbl{display:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#snow,#intro{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#snow{display:none!important}}
+
+/* opener: Christmas Quote of the Day */
+#opener{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:28px;background:radial-gradient(80% 90% at 50% 35%,#1F4D3F 0%,#0F2E25 55%,#08190F 100%);color:var(--gold3);cursor:pointer;transition:opacity .9s ease,transform .9s ease}
+#opener.out{opacity:0;transform:scale(1.03);pointer-events:none}
+#opener .card{position:relative;max-width:780px;width:100%;text-align:center;padding:56px 48px 44px;border:1px solid rgba(216,191,138,.55);background:linear-gradient(180deg,rgba(11,31,25,.65),rgba(8,25,15,.85));box-shadow:0 40px 90px rgba(0,0,0,.5),inset 0 0 0 6px rgba(15,46,37,.9),inset 0 0 0 7px rgba(216,191,138,.35);animation:oin 1s ease both}
+#opener .card:before{content:"\201C";position:absolute;left:50%;top:-46px;transform:translateX(-50%);font:500 120px/1 "Cormorant Garamond",serif;color:var(--gold2);background:#0F2E25;padding:0 18px;height:92px;overflow:hidden}
+#opener .og{display:block;width:min(560px,90%);margin:-30px auto 14px;opacity:.95}
+#opener .eyebrow{color:var(--gold2)}
+#opener .line{font:500 italic clamp(30px,4.6vw,52px)/1.16 "Cormorant Garamond",serif;color:#FBF3E0;margin:18px 0 0}
+#opener .who{margin-top:22px;font:600 12px Inter;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2)}
+#opener .who i{font:italic 500 17px "Cormorant Garamond",serif;letter-spacing:0;text-transform:none;color:rgba(241,227,194,.7)}
+#opener .go{margin-top:34px;display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#9C7840,#E9D3A3 45%,#B8935A);color:#14251F;border:0;padding:16px 30px;font:600 13px Inter;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.35);animation:pulse 2.4s 1.4s ease-in-out infinite}
+#opener .alt{margin-top:18px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+#opener .alt button{background:none;border:0;border-bottom:1px solid rgba(216,191,138,.5);color:var(--gold3);padding:2px 0;font:500 12px Inter;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;opacity:.85}
+#opener .alt button:hover{opacity:1;border-color:var(--gold2)}
+#opener .fine{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:500 10.5px Inter;letter-spacing:.24em;text-transform:uppercase;color:rgba(241,227,194,.45)}
+@keyframes oin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 0 rgba(216,191,138,.45)}50%{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 12px rgba(216,191,138,0)}}
+/* box opening */
+#dlg[open]{animation:boxopen .75s cubic-bezier(.2,1.3,.4,1) both}
+#dlg .dlg{border-top:0;padding-top:46px}
+#dlg .dlg:before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:linear-gradient(90deg,var(--bur2),var(--bur) 46%,var(--gold2) 46%,var(--gold2) 54%,var(--bur) 54%,var(--bur2))}
+#dlg .bow{position:absolute;left:50%;top:-6px;transform:translateX(-50%);width:62px;height:26px}
+#dlg .next{margin-top:22px;width:100%;background:var(--em);color:var(--gold3);border:0;padding:14px;font:600 12.5px Inter;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+@keyframes boxopen{0%{opacity:0;transform:scale(.6) rotate(-3deg)}60%{opacity:1;transform:scale(1.03) rotate(1deg)}100%{transform:none}}
+body.reveal header,body.reveal #prizes,body.reveal #board{animation:rise .9s ease both}body.reveal #board{animation-delay:.15s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* compact main view */
+header{padding-bottom:46px}header .garland{max-height:150px}
+h1{font-size:clamp(40px,6vw,74px)}
+.count{margin-top:24px}.count div{padding:10px 18px;min-width:80px}.count b{font-size:clamp(28px,3.6vw,40px)}
+#prizes{padding:46px 0 20px}#prizes .sec-head{margin-bottom:24px}
+.prize .ph{aspect-ratio:16/9}.prize .body{padding:14px 18px 16px}.prize h3{font-size:22px}.prize p{font-size:13px}.prize .cr{font-size:10px;margin-top:6px}
+.board-sec{padding-top:30px}
+.extras{margin:0 auto;max-width:1120px;padding:0 24px 60px}
+.extras>summary{list-style:none;cursor:pointer;text-align:center;padding:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:600 12px Inter;letter-spacing:.22em;text-transform:uppercase;color:var(--em)}
+.extras>summary::-webkit-details-marker{display:none}.extras>summary span{color:var(--gold)}
+.extras[open]>summary span{display:inline-block;transform:rotate(45deg)}
+.extras section{padding:46px 0}
+.qarch{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.qarch div{background:var(--em);color:var(--gold3);padding:18px 18px 14px;border:1px solid rgba(216,191,138,.35)}
+.qarch q{display:block;font:italic 500 19px/1.25 "Cormorant Garamond",serif;color:#FBF3E0}.qarch small{display:block;margin-top:10px;font:600 10px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.qarch button{margin-top:8px;background:none;border:0;color:var(--gold2);font:500 11px Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;padding:0;text-decoration:underline}
+.qarch .lk{background:transparent;border:1px dashed var(--line);color:var(--muted);display:grid;place-items:center;min-height:90px;font:500 22px "Cormorant Garamond",serif}
+@media (max-width:640px){#opener .card{padding:48px 22px 34px}#opener .og{margin-top:-24px}}
 </style>
 </head>
 <body>
 <canvas id="snow" aria-hidden="true"></canvas>
-<div id="intro" aria-label="Intro animation" role="dialog">
- <button class="skip" type="button" id="iskip">Skip</button>
- <div class="ititle"><div class="eyebrow">Talk Realty presents</div><div>The December Databank Challenge</div></div>
- <div class="floor"></div>
- <div id="istage"></div>
- <div class="tap">Tap anywhere for music</div>
+<div id="opener" role="dialog" aria-label="Christmas Quote of the Day" hidden>
+ <div class="card">
+  <img class="og" src="img/garland.webp" alt="" aria-hidden="true">
+  <div class="eyebrow" id="oday">Christmas Quote of the Day</div>
+  <p class="line" id="oline"></p>
+  <div class="who" id="owho"></div>
+  <button class="go" type="button" id="ogo">&#9835;&nbsp; Open today's box</button>
+  <div class="alt"><button type="button" id="oclip" hidden>Watch the scene</button><button type="button" id="oolaf" hidden>Olaf clip</button><button type="button" id="oskip">Straight to the scoreboard</button></div>
+ </div>
+ <div class="fine">The December Databank Challenge &middot; Talk Realty</div>
 </div>
 
 <nav><div class="wrap">
  <a class="logo" href="#top"><svg viewBox="0 0 120 100" fill="none" aria-hidden="true"><path d="M18 12h84a14 14 0 0 1 14 14v40a14 14 0 0 1-14 14H68l-12 16-4-16H18A14 14 0 0 1 4 66V26A14 14 0 0 1 18 12Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><text x="60" y="60" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-style="italic" fill="currentColor">talk.</text></svg>Talk Realty</a>
- <div class="navlinks"><a href="#prizes">Prizes</a><a href="#villain">Villain of the Day</a><a href="#advent">Advent</a><a href="#board">Leaderboard</a></div>
+ <div class="navlinks"><a href="#prizes">Prizes</a><a href="#board">Leaderboard</a><a href="#extras" id="advlink">Advent calendar</a></div>
  <button id="music" type="button" aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><span class="lbl" id="mlabel">Play music</span></button>
 </div></nav>
 <header id="top">
@@ -228,12 +233,6 @@ footer p{max-width:820px;margin:8px auto}footer a{color:var(--gold2)}
   <div class="dates">December 7 &ndash; 20, 2026 &nbsp;&middot;&nbsp; Mele Kalikimaka</div>
   <div class="count" aria-live="polite"><div><b id="cd">0</b><span>Days</span></div><div><b id="ch">00</b><span>Hours</span></div><div><b id="cm">00</b><span>Minutes</span></div><div><b id="cs">00</b><span>Seconds</span></div></div>
   <div class="countlabel" id="countlabel"></div>
-  <div class="hosts">
-   <div class="host"><div class="pic"><img src="img/david-santa-real.jpg" alt="David as Santa"></div><h3>David</h3><p>Santa</p></div>
-   <div class="host"><div class="pic"><img src="img/devin-elf-real.jpg" alt="Devin as an elf"></div><h3>Devin</h3><p>Head Elf &middot; Host</p></div>
-   <div class="host"><div class="pic"><img src="img/amelia-elf-real.jpg" alt="Amelia as an elf"></div><h3>Amelia</h3><p>Elf</p></div>
-   <div class="host"><div class="pic"><img src="img/christopher-reindeer-real.jpg" alt="Christopher as a reindeer"></div><h3>Christopher</h3><p>Reindeer</p><small>Cheering, not competing</small></div>
-  </div>
  </div>
 </header>
 <div class="remind" id="remind"></div>
@@ -246,17 +245,20 @@ footer p{max-width:820px;margin:8px auto}footer a{color:var(--gold2)}
   <div class="prize"><div class="ph"><img src="img/prizes/sunset-sail.jpg" alt="Sailboat at sunset off Waikiki" loading="lazy"><span class="place">Second place</span></div><div class="body"><h3>Sunset cruise for two</h3><p>Golden hour off the Waikiki coast for you and a guest.</p><div class="cr">Photo: Sailing into the Sunset, Waikiki. Bernard Spragg, CC0, via Wikimedia Commons. Representative image.</div></div></div>
   <div class="prize"><div class="ph"><img src="img/prizes/printing.jpg" alt="Real estate marketing prints" loading="lazy"><span class="place">Third place</span></div><div class="body"><h3>Three months of free printing</h3><p>Postcards, flyers, listing books and cards, on the house.</p><div class="cr">Illustrative image.</div></div></div>
  </div>
+</div></section>
+
+<section class="board-sec" id="board"><div class="wrap">
+ <div class="sec-head"><div class="eyebrow">Standings</div><h2>The Leaderboard</h2><div class="rule"><i></i></div></div>
+ <div class="podium" id="podium"></div>
+ <div class="tbl"><table>
+  <thead><tr><th>#</th><th>Agent</th><th class="n">Calls</th><th class="n">Appts</th><th class="n">Points</th><th class="hide-sm">Database called</th><th class="n">Raffle</th></tr></thead>
+  <tbody id="rows"></tbody></table></div>
+ <div class="totals"><div><b id="tCalls">0</b><span>Team calls</span></div><div><b id="tAppts">0</b><span>Appointments</span></div><div><b id="tTix">0</b><span>Raffle tickets</span></div></div>
  <div class="raffle"><div class="tk">80%</div><p><b>Raffle ticket.</b> Call 80% of your database (unique contacts, not dials) during the challenge and you earn a ticket for the raffle drawing, whatever your rank.</p></div>
+ <div class="updated" id="updated"></div>
 </div></section>
 
-<section class="villain-sec" id="villain"><div class="wrap">
- <div class="sec-head"><div class="eyebrow">Enemies of Christmas</div><h2>Villain of the Day</h2><div class="rule"><i></i></div><p>A new scoundrel every morning. Beat them by picking up the phone.</p></div>
- <div class="villain">
-  <div class="frame"><div><img id="vimg" src="img/villains/villain-13.jpg" alt=""></div></div>
-  <div><div class="vday" id="vday"></div><h3 id="vname"></h3><blockquote id="vquote"></blockquote><div class="hint">The season's most notorious villains, one per day.</div><button class="watch" id="vwatch" type="button" hidden><span class="pl"></span>Watch the scene</button><div class="clipsrc" id="vsrc"></div><div class="vstrip" id="vstrip"></div></div>
- </div>
-</div></section>
-
+<details class="extras" id="extras"><summary><span>+</span>&nbsp; Advent calendar, quote archive &amp; the nice list</summary>
 <section id="advent"><div class="wrap">
  <div class="sec-head"><div class="eyebrow">25 days of Christmas</div><h2>The Advent Calendar</h2><div class="rule"><i></i></div><p>A new door opens every day at midnight HST: bonus challenges, call scripts, market notes, mini-prizes, spotlights and trivia, each with its own song.</p></div>
  <div class="advent" id="cal"></div>
@@ -266,27 +268,29 @@ footer p{max-width:820px;margin:8px auto}footer a{color:var(--gold2)}
  </div>
 </div></section>
 
-<section class="board-sec" id="board"><div class="wrap">
- <div class="sec-head"><div class="eyebrow">Standings</div><h2>The Leaderboard</h2><div class="rule"><i></i></div></div>
- <div class="podium" id="podium"></div>
- <div class="tbl"><table>
-  <thead><tr><th>#</th><th>Agent</th><th class="n">Calls</th><th class="n">Appts</th><th class="n">Points</th><th class="n hide-sm">Yesterday</th><th class="hide-sm">Database called</th><th class="n hide-sm" title="People in the agent's database with a 2027 tag">Tagged</th><th class="n">Raffle</th></tr></thead>
-  <tbody id="rows"></tbody></table></div>
- <div class="totals"><div><b id="tCalls">0</b><span>Team calls</span></div><div><b id="tAppts">0</b><span>Appointments</span></div><div><b id="tTix">0</b><span>Raffle tickets</span></div><div><b id="tgY">&middot;</b><span>2027 Yes</span></div><div><b id="tgM">&middot;</b><span>2027 Maybe</span></div><div><b id="tgN">&middot;</b><span>2027 No</span></div></div>
- <div class="updated" id="updated"></div>
+<section id="quotes"><div class="wrap">
+ <div class="sec-head"><div class="eyebrow">Christmas Quote of the Day</div><h2>The Quote Archive</h2><div class="rule"><i></i></div><p>Famous Christmas characters, lightly edited for real estate. A new one every morning.</p></div>
+ <div class="qarch" id="qarch"></div>
 </div></section>
-
 <section id="roster"><div class="wrap">
  <div class="sec-head"><div class="eyebrow">On the nice list</div><h2>This Year's Team</h2><div class="rule"><i></i></div></div>
+ <div class="hosts" style="margin:0 auto 40px">
+   <div class="host"><div class="pic"><img src="img/david-santa-real.jpg" alt="David as Santa"></div><h3>David</h3><p>Santa</p></div>
+   <div class="host"><div class="pic"><img src="img/devin-elf-real.jpg" alt="Devin as an elf"></div><h3>Devin</h3><p>Head Elf &middot; Host</p></div>
+   <div class="host"><div class="pic"><img src="img/amelia-elf-real.jpg" alt="Amelia as an elf"></div><h3>Amelia</h3><p>Elf</p></div>
+   <div class="host"><div class="pic"><img src="img/christopher-reindeer-real.jpg" alt="Christopher as a reindeer"></div><h3>Christopher</h3><p>Reindeer</p><small>Cheering, not competing</small></div>
+  </div>
  <div class="nice" id="nice"></div>
 </div></section>
+
+</details>
 
 <footer><div class="wrap">
  <p id="fine"></p>
  <p id="credit"></p>
  <p>&copy; 2026 Talk Realty &middot; Mele Kalikimaka</p>
 </div></footer>
-<dialog id="dlg"><div class="dlg"><button class="x" type="button" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button><div class="eyebrow" id="dty"></div><h3 id="dtt"></h3><p id="dbody"></p><p class="ans" id="dans" hidden></p><button class="reveal" id="drev" type="button" hidden>Reveal the answer</button><div class="vil"><img id="dvimg" alt=""><div><div class="eyebrow" id="dvname"></div><q id="dvq"></q><div><button type="button" id="dvwatch" class="reveal" style="margin-top:8px" hidden>Watch the scene</button></div></div></div><div class="sg" id="dsg"></div></div></dialog>
+<dialog id="dlg"><div class="dlg"><svg class="bow" viewBox="0 0 62 26" aria-hidden="true"><path d="M31 13C22 0 6 0 6 9s16 8 25 4c9 4 25 5 25-4S40 0 31 13z" fill="#D8BF8A" stroke="#8E6B34"/><circle cx="31" cy="13" r="5" fill="#B8935A"/></svg><button class="x" type="button" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button><div class="eyebrow" id="dty"></div><h3 id="dtt"></h3><p id="dbody"></p><p class="ans" id="dans" hidden></p><button class="reveal" id="drev" type="button" hidden>Reveal the answer</button><div class="sg" id="dsg"></div><button class="next" type="button" id="dnext">On to the scoreboard</button></div></dialog>
 <dialog id="scene"><div class="sw"><div class="sv"><div id="scenep"></div></div><div class="cap"><div><b id="stitle"></b><div id="schan" style="font-size:11.5px;opacity:.7;margin-top:2px"></div></div><button class="cl" type="button" id="sclose">Close</button></div></div></dialog>
 <audio id="fallback" preload="none" src="audio/carol-of-the-bells-rock-alexander-nakarada.mp3"></audio>
 <script>
@@ -363,59 +367,44 @@ var LB={rows:[],team:{}};
 function dyn(d){if(d.extra==='leader'&&LB.rows[0])return ' Right now that is <b>'+esc(LB.rows[0].name)+'</b> with '+fmt(LB.rows[0].points)+' points.';
  if(d.extra==='appts'&&LB.rows.length){var m=LB.rows.slice().sort(function(a,b){return b.appointments-a.appointments})[0];return ' Right now that is <b>'+esc(m.name)+'</b> with '+fmt(m.appointments)+' appointments.'}
  if(d.extra==='team')return ' The team logged <b>'+fmt(LB.team.calls)+'</b> calls and <b>'+fmt(LB.team.appointments)+'</b> appointments.';return ''}
-function openDay(n){var d=ADVD[n-1];if(!d||n>TDAY)return;var g=document.getElementById('dlg');
+function openDay(n,fromOpener){var d=ADVD[n-1];if(!d||n>Math.max(TDAY,CUR))return;var g=document.getElementById('dlg');if(fromOpener)g.dataset.fromOpener='1';document.getElementById('dnext').textContent=fromOpener?'On to the scoreboard':'Close';
  document.getElementById('dty').textContent='December '+n+' \u00b7 '+d.type;document.getElementById('dtt').textContent=d.title;document.getElementById('dbody').innerHTML=esc(d.body)+dyn(d);
  var a=document.getElementById('dans'),r=document.getElementById('drev'),isA=/^A:/.test(d.extra||'');a.hidden=true;r.hidden=!isA;a.textContent=isA?d.extra:'';r.onclick=function(){a.hidden=false;r.hidden=true};
- var dv=document.getElementById('dvwatch');dv.hidden=!d.villain.clip;dv.onclick=function(){g.close();openScene(d.villain.clip)};
- document.getElementById('dvimg').src=d.villain.img;document.getElementById('dvname').textContent=d.villain.name;document.getElementById('dvq').textContent=d.villain.quote;
  document.getElementById('dsg').innerHTML='Song of the day: <b>'+esc(d.song.title)+'</b>, '+esc(d.song.artist)+'<button type="button" id="dplay">Play</button>';
- document.getElementById('dplay').onclick=function(){muted=false;try{localStorage.removeItem('ddcMute')}catch(_){}loadDay(n,true);g.close()};
+ document.getElementById('dplay').onclick=function(){muted=false;try{localStorage.removeItem('ddcMute')}catch(_){}loadDay(n,true)};
  g.showModal?g.showModal():g.setAttribute('open','')}
-function showVillain(n){var d=ADVD[n-1];if(!d)return;document.getElementById('vimg').src=d.villain.img;document.getElementById('vimg').alt=d.villain.name;
- document.getElementById('vday').textContent=(n===CUR&&TDAY>=1&&TDAY<=25?'Today':'December '+n)+' \u00b7 Villain no. '+n;document.getElementById('vname').textContent=d.villain.name;document.getElementById('vquote').textContent='\u201c'+d.villain.quote+'\u201d';
- [].forEach.call(document.querySelectorAll('#vstrip img'),function(im,i){im.classList.toggle('on',i===n-1)});
- var cl=d.villain.clip,w=document.getElementById('vwatch');w.hidden=!cl;document.getElementById('vsrc').textContent=cl?'Official clip: '+cl.title+' \u00b7 '+cl.channel:'';w.onclick=function(){openScene(cl)}}
+function renderQuotes(){document.getElementById('qarch').innerHTML=ADVD.map(function(d){if(d.day>TDAY)return '<div class="lk" title="Opens Dec '+d.day+'">'+d.day+'</div>';var q=d.quote;
+ return '<div><q>'+esc(q.line)+'</q><small>Dec '+d.day+' \u00b7 '+esc(q.character)+'</small>'+(q.clip?'<button type="button" data-d="'+d.day+'">Watch the scene</button>':'')+'</div>'}).join('');
+ document.getElementById('qarch').onclick=function(e){var t=e.target.closest('button');if(t)openScene(ADVD[+t.dataset.d-1].quote.clip)}}
 var scP=null,scResume=false;
 function openScene(cl){if(!cl)return;var g=document.getElementById('scene');scResume=window.ddcMusic&&ddcMusic.playing();if(scResume)ddcMusic.pause();
  document.getElementById('stitle').textContent=cl.title;document.getElementById('schan').textContent='Official upload \u00b7 '+cl.channel;g.showModal?g.showModal():g.setAttribute('open','');
  window.ddcOnYT(function(){if(scP&&scP.loadVideoById){scP.loadVideoById(cl.youtube)}else{scP=new YT.Player('scenep',{videoId:cl.youtube,playerVars:{autoplay:1,playsinline:1,rel:0},events:{onReady:function(e){e.target.playVideo()}}})}})}
 document.getElementById('sclose').onclick=function(){document.getElementById('scene').close()};
 document.getElementById('scene').addEventListener('close',function(){try{scP&&scP.stopVideo&&scP.stopVideo()}catch(_){}if(scResume&&window.ddcMusic)setTimeout(function(){ddcMusic.resume()},300)});
-function renderAdvent(){var h='',v='';ADVD.forEach(function(d){var open=d.day<=TDAY,today=d.day===TDAY;
-  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+(open&&d.type==='Bonus challenge'?' ch':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open?esc(d.type):'')+'</span><span class="n">'+d.day+'</span><span class="tt">'+(open?esc(d.title):'Opens Dec '+d.day)+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';
-  v+=open?'<img src="'+d.villain.img+'" data-d="'+d.day+'" class="'+(today?'':'past')+'" alt="'+esc(d.villain.name)+'" title="'+esc(d.villain.name)+'">':'<span class="lk" title="Opens Dec '+d.day+'">'+d.day+'</span>'});
+function renderAdvent(){var h='';ADVD.forEach(function(d){var open=d.day<=TDAY,today=d.day===TDAY;
+  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+(open&&d.type==='Bonus challenge'?' ch':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open?esc(d.type):'')+'</span><span class="n">'+d.day+'</span><span class="tt">'+(open?esc(d.title):'Opens Dec '+d.day)+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';});
  var cal=document.getElementById('cal');cal.innerHTML=h;cal.onclick=function(e){var t=e.target.closest('.tile');if(t)openDay(+t.dataset.d)};
- var vs=document.getElementById('vstrip');vs.innerHTML=v;vs.onclick=function(e){var t=e.target.closest('img');if(t&&+t.dataset.d<=TDAY)showVillain(+t.dataset.d)};
- showVillain(CUR);showSong(ADVD[CUR-1])}
-fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(a){ADVD=a.days;window.DDC_INTRO_CLIP=a.intro_clip;renderAdvent();if(qs.get('noyt'))return;
+ renderQuotes();showSong(ADVD[CUR-1]);opener()}
+fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(a){ADVD=a.days;introClip=a.intro_clip;renderAdvent();if(qs.get('noyt'))return;
  var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=function(){goFallback();addG()};document.head.appendChild(s)}).catch(function(){});
 
-/* ---------- intro: once per day per visitor, three rotating gags ---------- */
-(function(){var I=document.getElementById('intro'),st=document.getElementById('istage');
- var force=qs.get('intro'),key='ddcIntro',seen;try{seen=localStorage.getItem(key)}catch(_){}
- var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
- if(force==='0'||rm||(seen===TODAY&&force!=='1'))return;
- var gag=qs.get('gag')!=null?+qs.get('gag'):(CUR%3);
- var A=['<div class="actor sled"><img src="img/intro-sled.webp" alt=""></div><img class="actor gift" src="img/intro-gift.webp" alt="">',
-  '<div class="chim"></div><div class="pwrap"><img class="peek" src="img/intro-wave.webp" alt=""></div><img class="actor gift" src="img/intro-gift.webp" alt="">',
-  '<img class="actor box" src="img/intro-gift.webp" alt=""><img class="actor jack" src="img/intro-wave.webp" alt="">'];
- var BURST=[[3.25,72,62],[4.0,50,42],[2.55,50,62]]; // seconds, x%, y%
- st.innerHTML=A[gag];I.className='show g'+gag;document.documentElement.style.overflow='hidden';
- try{localStorage.setItem(key,TODAY)}catch(_){}
- function burst(x,y){for(var i=0;i<46;i++){var e=document.createElement('i'),a=Math.random()*6.283,r=90+Math.random()*260;
-   e.className='spark'+(i%5===0?' r':'')+(i%3===0?' s':'');e.style.left=x+'%';e.style.top=y+'%';e.style.setProperty('--dx',Math.cos(a)*r+'px');e.style.setProperty('--dy',(Math.sin(a)*r-60)+'px');e.style.animationDelay=(Math.random()*.15)+'s';I.appendChild(e)}}
- var b=BURST[gag],t1=setTimeout(function(){burst(b[1],b[2])},b[0]*1000),t2=setTimeout(clip,(b[0]+1.3)*1000),t3,closed=false,oP=null,oSound=false;
- function clip(){var c=window.DDC_INTRO_CLIP;if(closed)return;if(!c||!window.ddcOnYT){done();return}
-  var box=document.createElement('div');box.className='clipbox';box.innerHTML='<div class="cv"><div id="olafp"></div></div><div class="cc"><span>'+esc(c.title)+'</span><span id="olafsnd">Tap for sound</span></div>';I.appendChild(box);I.classList.add('clip');window.ddcIntroClip=true;
-  var ready=false,playT=false;t3=setTimeout(function(){if(!ready)done()},4000);
-  window.ddcOnYT(function(){if(closed)return;oP=new YT.Player('olafp',{host:'https://www.youtube-nocookie.com',videoId:c.youtube,playerVars:{autoplay:1,mute:1,playsinline:1,rel:0,controls:0,start:c.start||0,end:(c.start||0)+(c.seconds||20)},
-   events:{onReady:function(e){ready=true;clearTimeout(t3);e.target.mute();e.target.playVideo();box.classList.add('on');t3=setTimeout(done,((c.seconds||20)+30)*1000)},
-    onStateChange:function(e){if(e.data===0)done();if(e.data===1&&!playT){playT=true;clearTimeout(t3);t3=setTimeout(done,((c.seconds||20)+1)*1000)}},onError:function(){done()}}})})}
- function done(){if(closed)return;closed=true;window.ddcIntroClip=false;clearTimeout(t1);clearTimeout(t2);clearTimeout(t3);try{oP&&oP.stopVideo&&oP.stopVideo()}catch(_){}if(oSound&&window.ddcGesture)setTimeout(function(){window.ddcGesture()},200);I.classList.add('out');document.documentElement.style.overflow='';setTimeout(function(){I.className='';I.style.display='none'},850)}
- document.getElementById('iskip').addEventListener('click',function(){done()});
- I.addEventListener('pointerdown',function(e){if(e.target.id==='iskip')return;if(oP&&oP.unMute){oP.unMute();oP.setVolume(80);oSound=true;var t=document.getElementById('olafsnd');if(t)t.textContent='Sound on'}else{window.ddcGesture&&window.ddcGesture()}});
- document.getElementById('iskip').addEventListener('pointerdown',function(){oSound=true});
-})();
+/* ---------- opener: quote of the day -> click (music) -> today's box -> scoreboard ---------- */
+var OPENED=false,introClip=null;
+function opener(){var O=document.getElementById('opener'),f=qs.get('intro');if(OPENED)return;OPENED=true;if(f==='0')return;
+ var d=ADVD[CUR-1],q=d.quote;
+ document.getElementById('oday').textContent='Christmas Quote of the Day \u00b7 December '+CUR;
+ document.getElementById('oline').textContent=q.line;
+ document.getElementById('owho').innerHTML='\u2014 '+esc(q.character)+' &nbsp;<i>'+esc(q.from)+' (sort of)</i>';
+ var oc=document.getElementById('oclip');oc.hidden=!q.clip;oc.onclick=function(e){e.stopPropagation();openScene(q.clip)};
+ var ol=document.getElementById('oolaf');ol.hidden=!introClip||(q.clip&&q.clip.youtube===introClip.youtube);ol.onclick=function(e){e.stopPropagation();openScene(introClip)};
+ O.hidden=false;document.documentElement.style.overflow='hidden';
+ function close(){O.classList.add('out');document.documentElement.style.overflow='';document.body.classList.add('reveal');setTimeout(function(){O.hidden=true},950)}
+ document.getElementById('oskip').onclick=function(e){e.stopPropagation();window.ddcGesture&&window.ddcGesture();close()};
+ O.onclick=function(){window.ddcGesture&&window.ddcGesture();openDay(TDAY>=1?Math.min(TDAY,25):CUR,true);close()}}
+var dl=document.getElementById('dlg');document.getElementById('dnext').onclick=function(){dl.close()};
+dl.addEventListener('close',function(){if(dl.dataset.fromOpener){delete dl.dataset.fromOpener;var b=document.getElementById('board');window.scrollTo({top:Math.max(0,b.getBoundingClientRect().top+scrollY-90),behavior:'smooth'})}});
+document.getElementById('advlink').onclick=function(){document.getElementById('extras').open=true};
 /* ---------- leaderboard ---------- */
 function render(d){LB=d;var sample=d.mode==='SAMPLE',sb=document.getElementById('sample');sb.hidden=!sample;
  if(sample)sb.firstChild.textContent=(d.sample_note||'Sample data.')+' Names and numbers below are placeholders.';
@@ -425,12 +414,11 @@ function render(d){LB=d;var sample=d.mode==='SAMPLE',sb=document.getElementById(
  var r=d.rows||[],p='';[1,0,2].forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><img class="orn" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' points</div><div class="meta">'+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appointments</div></div>'});
  document.getElementById('podium').innerHTML=p||'<p style="text-align:center;color:var(--muted)">No calls logged yet.</p>';
  document.getElementById('rows').innerHTML=r.map(function(a){var pc=Math.min(100,Math.round((a.pct_called||0)*100));
-  return '<tr><td class="rk">'+(a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="n hide-sm">'+(a.yesterday_points?'<span class="up">+'+fmt(a.yesterday_points)+'</span>':'&middot;')+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i><b></b></div><small>'+fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%</small></td><td class="n hide-sm">'+(a.tagged==null?'&middot;':fmt(a.tagged))+'</td><td class="n tix">'+(a.raffle?'Ticket':pc+'%')+'</td></tr>'}).join('');
+  return '<tr><td class="rk">'+(a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i><b></b></div><small>'+fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%</small></td><td class="n tix">'+(a.raffle?'Ticket':pc+'%')+'</td></tr>'}).join('');
  document.getElementById('nice').innerHTML=(d.roster||[]).map(function(a){return '<div><span class="mini" style="display:block">'+av(a)+'</span>'+esc(a.name)+'</div>'}).join('');
  var t=d.team||{},tg=t.tags||{};document.getElementById('tCalls').textContent=fmt(t.calls);document.getElementById('tAppts').textContent=fmt(t.appointments);document.getElementById('tTix').textContent=fmt(t.raffle_tickets);
- ['2027-Yes','2027-Maybe','2027-No'].forEach(function(k,i){document.getElementById(['tgY','tgM','tgN'][i]).textContent=tg[k]==null?'\u00b7':fmt(tg[k])});
- document.getElementById('fine').textContent='Scoring: 2 points per outgoing call and 10 per appointment logged in Follow Up Boss, Dec 7 12:00 AM to Dec 20 11:59 PM HST. Appointments need a date and time and count once per lead. Calls placed by an assistant on an agent\u2019s line during their calling hours are left out. Database called = unique people called (by FUB contact), divided by the database count locked at kickoff. Tagged = people in your database carrying a 2027 tag.';
- if(!useFallback)document.getElementById('credit').textContent='Music: one official YouTube upload per advent day, played in the YouTube player. Villain portraits are original artwork.';
+ document.getElementById('fine').textContent='Scoring: 2 points per outgoing call and 10 per appointment logged in Follow Up Boss, Dec 7 12:00 AM to Dec 20 11:59 PM HST. Appointments need a date and time and count once per lead. Calls placed by an assistant on an agent\u2019s line during their calling hours are left out. Database called = unique people called (by FUB contact), divided by the database count locked at kickoff.';
+ if(!useFallback)document.getElementById('credit').textContent='Music: one official YouTube upload per advent day, played in the YouTube player. Character clips are official studio or rights-holder YouTube uploads, played in the YouTube player. Quotes are affectionate parodies.';
 }
 function load(){fetch(DATA+(DATA.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(render).catch(function(){})}
 load();setInterval(load,60000);

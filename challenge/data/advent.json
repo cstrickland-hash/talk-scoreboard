@@ -8,17 +8,22 @@
    "title": "Know your number",
    "body": "The challenge starts Monday, Dec 7. Today, open FUB, filter People by Assigned To = you (leave out Trash), and write down the total. 80% of that number is your raffle target.",
    "extra": "",
-   "villain": {
-    "name": "The Rogue Elf",
-    "quote": "Gift-wrapped referrals? I re-gift them to your competitors.",
-    "img": "img/villains/villain-13.jpg"
-   },
    "song": {
     "title": "Canon Rock",
     "artist": "Sungha Jung",
     "youtube": "VO3ZF92I-_I",
     "note": "Christopher's pick: rock Canon in D (Pachelbel).",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Buddy the Elf",
+    "from": "Elf",
+    "line": "I just like to call. Calling's my favorite!",
+    "clip": {
+     "youtube": "14o38xfHlXc",
+     "title": "Elf, official trailer",
+     "channel": "Warner Bros. Entertainment"
+    }
    }
   },
   {
@@ -28,22 +33,22 @@
    "title": "The 2027 question",
    "body": "\"Hi [Name], it's [Agent] with Talk Realty. Quick holiday check-in: are you thinking about any real estate moves in 2027? Yes, maybe, or not this year?\" Then tag them 2027-Yes, 2027-Maybe or 2027-No.",
    "extra": "",
-   "villain": {
-    "name": "Stripe the Gremlin",
-    "quote": "Never feed your leads after midnight. Actually, never feed them at all.",
-    "img": "img/villains/villain-12.jpg",
-    "clip": {
-     "youtube": "gd20j2Hb-0Y",
-     "title": "Gremlins, official trailer",
-     "channel": "Warner Bros. Entertainment"
-    }
-   },
    "song": {
     "title": "Carol of the Bells",
     "artist": "Lindsey Stirling",
     "youtube": "EKkzbbLYPuI",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Clark Griswold",
+    "from": "National Lampoon's Christmas Vacation",
+    "line": "Nobody's leaving. Nobody's walking out on this fun, old-fashioned family database call.",
+    "clip": {
+     "youtube": "207sc3h7Mg8",
+     "title": "Christmas Vacation, Cousin Eddie arrives",
+     "channel": "Warner Bros."
+    }
    }
   },
   {
@@ -53,22 +58,22 @@
    "title": "Mele Kalikimaka trivia",
    "body": "Q: In what year did Bing Crosby and the Andrews Sisters record \"Mele Kalikimaka\"?",
    "extra": "A: 1950.",
-   "villain": {
-    "name": "Ebenezer Scrooge",
-    "quote": "Bah, humbug! Every call you skip is a commission in MY vault.",
-    "img": "img/villains/villain-03.jpg",
-    "clip": {
-     "youtube": "_fYOIO84eV4",
-     "title": "Disney's A Christmas Carol, official trailer",
-     "channel": "Disney UK"
-    }
-   },
    "song": {
     "title": "Christmas Eve / Sarajevo 12/24",
     "artist": "Trans-Siberian Orchestra",
     "youtube": "2LbmhneqBnE",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Kevin McCallister",
+    "from": "Home Alone",
+    "line": "This is it. Don't get scared now. Hit dial.",
+    "clip": {
+     "youtube": "S7OWoc-j8qQ",
+     "title": "Home Alone, \"Thirsty for more?\"",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -78,22 +83,22 @@
    "title": "Market stat of the day",
    "body": "Oahu median single-family sales price, November 2026: [FILL IN from the Honolulu Board of REALTORS monthly report]. Use it as an opener: \"Did you see where prices landed this month?\"",
    "extra": "",
-   "villain": {
-    "name": "Krampus",
-    "quote": "Naughty list: agents who let their leads go cold.",
-    "img": "img/villains/villain-04.jpg",
-    "clip": {
-     "youtube": "dpG4UfhgR1Y",
-     "title": "Krampus, official trailer",
-     "channel": "Universal Pictures"
-    }
-   },
    "song": {
     "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
     "artist": "Mariah Carey",
     "youtube": "aAkMkVFwAoo",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "The Grinch",
+    "from": "How the Grinch Stole Christmas",
+    "line": "Maybe Christmas, he thought, doesn't come from a store. Maybe it comes from thirty calls before four.",
+    "clip": {
+     "youtube": "vjnqABgxfO0",
+     "title": "The Grinch, official trailer",
+     "channel": "Illumination"
+    }
    }
   },
   {
@@ -103,22 +108,22 @@
    "title": "Block your power hours",
    "body": "Put two calling blocks on your calendar for every weekday, Dec 7 to 20. Same time each day. Phone on, inbox off.",
    "extra": "",
-   "villain": {
-    "name": "Jack Frost",
-    "quote": "I don't freeze pipes. I freeze pipelines.",
-    "img": "img/villains/villain-05.jpg",
-    "clip": {
-     "youtube": "fYVAGoTb8w4",
-     "title": "Rise of the Guardians, the origin of Jack Frost",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "Jingle Bell Rock",
     "artist": "Bobby Helms",
     "youtube": "ZnDmmiiFSUU",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Rudolph",
+    "from": "Rudolph the Red-Nosed Reindeer",
+    "line": "Had a very shiny pipeline. And if you ever saw it, you would even say it glows.",
+    "clip": {
+     "youtube": "V87fsP5B05k",
+     "title": "Rudolph the Red-Nosed Reindeer",
+     "channel": "CBS"
+    }
    }
   },
   {
@@ -128,22 +133,22 @@
    "title": "Early-bird mini-prize",
    "body": "[FILL IN: mini-prize and rule, for example the first 5 agents to RSVP get a coffee card. Confirm with David or Devin before announcing.]",
    "extra": "",
-   "villain": {
-    "name": "Hans Gruber",
-    "quote": "Now I have your leads. Ho, ho, ho.",
-    "img": "img/villains/villain-06.jpg",
-    "clip": {
-     "youtube": "L0CL__Tvp-o",
-     "title": "Die Hard, the 'Ho Ho Ho' scene",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "Rockin' Around the Christmas Tree",
     "artist": "Brenda Lee",
     "youtube": "TFsZy9t-qDc",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Santa Claus",
+    "from": "Santa Claus Is Comin' to Town",
+    "line": "I'm making a list, calling it twice, gonna find out who's buying this spring.",
+    "clip": {
+     "youtube": "0ZgURwN2YZQ",
+     "title": "Santa Claus Is Comin' to Town, title song",
+     "channel": "WaterTower Music"
+    }
    }
   },
   {
@@ -153,22 +158,22 @@
    "title": "Kickoff day",
    "body": "The board is live. Proposed bonus: first appointment set today earns a shout-out in tomorrow's email. [Confirm any point bonus with Devin before announcing; the scoreboard does not add bonus points automatically.]",
    "extra": "",
-   "villain": {
-    "name": "The Bumble",
-    "quote": "RAAAWR. (Translation: I ghost my leads too.)",
-    "img": "img/villains/villain-07.jpg",
-    "clip": {
-     "youtube": "V87fsP5B05k",
-     "title": "Rudolph the Red-Nosed Reindeer, official promo",
-     "channel": "CBS"
-    }
-   },
    "song": {
     "title": "It's Beginning to Look a Lot Like Christmas",
     "artist": "Michael Bublé",
     "youtube": "QJ5DOWPGxwg",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Ralphie Parker",
+    "from": "A Christmas Story",
+    "line": "Only I didn't say \"Fudge.\" I said \"Follow up.\"",
+    "clip": {
+     "youtube": "AbFP0ay5vME",
+     "title": "A Christmas Story, the bully scene",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -178,22 +183,22 @@
    "title": "The 20-second voicemail",
    "body": "\"Hi [Name], it's [Agent] from Talk Realty. No agenda, just checking in before the holidays and sharing a quick market update. Call or text me back at [number]. Mele Kalikimaka!\"",
    "extra": "",
-   "villain": {
-    "name": "Mr. Potter",
-    "quote": "Your sphere of influence? I'll gladly take it off your hands.",
-    "img": "img/villains/villain-08.jpg",
-    "clip": {
-     "youtube": "iLR3gZrU2Xo",
-     "title": "It's a Wonderful Life, official trailer",
-     "channel": "Paramount Movies"
-    }
-   },
    "song": {
     "title": "Last Christmas",
     "artist": "Wham!",
     "youtube": "E8gmARGvPlI",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "George Bailey",
+    "from": "It's a Wonderful Life",
+    "line": "Every time a phone rings, an agent gets their wings.",
+    "clip": {
+     "youtube": "iLR3gZrU2Xo",
+     "title": "It's a Wonderful Life, trailer",
+     "channel": "Paramount Movies"
+    }
    }
   },
   {
@@ -203,22 +208,22 @@
    "title": "Agent spotlight",
    "body": "Today's spotlight goes to the current #1 on the leaderboard. [FILL IN: a one-line shout-out from David.]",
    "extra": "leader",
-   "villain": {
-    "name": "Cousin Eddie",
-    "quote": "Don't mind me. I'll just park the RV on your leads till New Year's.",
-    "img": "img/villains/villain-09.jpg",
-    "clip": {
-     "youtube": "207sc3h7Mg8",
-     "title": "Christmas Vacation, Cousin Eddie arrives",
-     "channel": "Warner Bros. Entertainment"
-    }
-   },
    "song": {
     "title": "Feliz Navidad",
     "artist": "José Feliciano",
     "youtube": "N8NcQzMQN_U",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Cousin Eddie",
+    "from": "National Lampoon's Christmas Vacation",
+    "line": "I'm not looking for a handout, Clark. Just a callback.",
+    "clip": {
+     "youtube": "fKncYRJQRC8",
+     "title": "Christmas Vacation, Cousin Eddie and Snot",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -228,22 +233,22 @@
    "title": "Tree trivia",
    "body": "Q: Which country is credited with starting the Christmas tree tradition?",
    "extra": "A: Germany.",
-   "villain": {
-    "name": "Burgermeister Meisterburger",
-    "quote": "By royal decree: no phone calls until January!",
-    "img": "img/villains/villain-10.jpg",
-    "clip": {
-     "youtube": "0ZgURwN2YZQ",
-     "title": "Santa Claus Is Comin' to Town (Rankin/Bass special), title song",
-     "channel": "WaterTower Music"
-    }
-   },
    "song": {
     "title": "Mele Kalikimaka",
     "artist": "Bing Crosby & The Andrews Sisters",
     "youtube": "FezVApPddqU",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Ebenezer Scrooge",
+    "from": "A Christmas Carol",
+    "line": "Bah, humbug! ...Fine. One more call.",
+    "clip": {
+     "youtube": "_fYOIO84eV4",
+     "title": "Disney's A Christmas Carol, trailer",
+     "channel": "Disney UK"
+    }
    }
   },
   {
@@ -253,22 +258,22 @@
    "title": "Fifty by five",
    "body": "Proposed: log 50 outgoing calls in FUB before 5 PM HST today for an extra raffle entry. [Confirm with Devin before announcing.]",
    "extra": "",
-   "villain": {
-    "name": "Scut Farkus",
-    "quote": "Skip those follow-ups, kid. You'll shoot your pipeline out.",
-    "img": "img/villains/villain-11.jpg",
-    "clip": {
-     "youtube": "AbFP0ay5vME",
-     "title": "A Christmas Story, Ralphie vs. the bully",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "Linus and Lucy (A Charlie Brown Christmas)",
     "artist": "Vince Guaraldi Trio",
     "youtube": "x6zypc_LhnM",
     "note": "Holiday movie theme",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Hermey the Elf",
+    "from": "Rudolph the Red-Nosed Reindeer",
+    "line": "I don't want to make toys. I want to be a listing agent!",
+    "clip": {
+     "youtube": "V87fsP5B05k",
+     "title": "Rudolph the Red-Nosed Reindeer",
+     "channel": "CBS"
+    }
    }
   },
   {
@@ -278,22 +283,22 @@
    "title": "Rates check",
    "body": "30-year fixed mortgage rate this week: [FILL IN from Freddie Mac PMMS, published Thursdays]. Opener: \"Rates moved this week. Want me to run what that means for you?\"",
    "extra": "",
-   "villain": {
-    "name": "The Wet Bandits (Harry & Marv)",
-    "quote": "Nobody's home? Good, then nobody's calling them either.",
-    "img": "img/villains/villain-02.jpg",
-    "clip": {
-     "youtube": "S7OWoc-j8qQ",
-     "title": "Home Alone, Harry and Marv: 'Thirsty for more?'",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "Somewhere in My Memory (Home Alone main title)",
     "artist": "John Williams",
     "youtube": "rQ0r-R0M0ZA",
     "note": "Holiday movie theme",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "John McClane",
+    "from": "Die Hard",
+    "line": "Now I have a pipeline. Ho-ho-ho.",
+    "clip": {
+     "youtube": "L0CL__Tvp-o",
+     "title": "Die Hard, \"Ho ho ho\"",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -303,22 +308,22 @@
    "title": "The soft no",
    "body": "When they say \"not right now\": \"Totally fair. Would it be okay if I checked back in the spring? I'll send you a quick note if anything changes in your neighborhood.\" Then tag 2027-Maybe and set a task.",
    "extra": "",
-   "villain": {
-    "name": "The Grinch",
-    "quote": "Calling your whole database? All that noise, noise, NOISE.",
-    "img": "img/villains/villain-01.jpg",
-    "clip": {
-     "youtube": "vjnqABgxfO0",
-     "title": "The Grinch, official trailer",
-     "channel": "Illumination"
-    }
-   },
    "song": {
     "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
     "artist": "Tyler, The Creator",
     "youtube": "GAs67cRfmQI",
     "note": "Holiday movie theme",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Olaf",
+    "from": "Frozen",
+    "line": "Some leads are worth melting for.",
+    "clip": {
+     "youtube": "hb8WDATVB6A",
+     "title": "Olaf's Frozen Adventure, official trailer",
+     "channel": "Walt Disney Animation Studios"
+    }
    }
   },
   {
@@ -328,22 +333,22 @@
    "title": "Halfway check",
    "body": "Week two starts today. Check your bar on the leaderboard: unique contacts called divided by your database. 80% earns a raffle ticket.",
    "extra": "",
-   "villain": {
-    "name": "The Ghost of Christmas Yet to Come",
-    "quote": "Behold your January: zero appointments, unless you dial today.",
-    "img": "img/villains/villain-14.jpg",
-    "clip": {
-     "youtube": "_94P2P7osKY",
-     "title": "Disney's A Christmas Carol, official trailer 2",
-     "channel": "Disney UK"
-    }
-   },
    "song": {
     "title": "Merry Christmas, Happy Holidays",
     "artist": "*NSYNC",
     "youtube": "wKj92352UAE",
     "note": "Christopher's pick. The link he sent (WiLzuBkjMTA) is actually a fan upload of Nick Jonas, Joy to the World, so this is *NSYNC's official upload of the song he named.",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Jack Skellington",
+    "from": "The Nightmare Before Christmas",
+    "line": "What's this? What's this? There's appointments everywhere!",
+    "clip": {
+     "youtube": "o36k8upu3Ks",
+     "title": "\"What's This?\" (official audio)",
+     "channel": "DisneyMusicVEVO"
+    }
    }
   },
   {
@@ -353,22 +358,17 @@
    "title": "Twelve Days trivia",
    "body": "Q: Add up every gift in all twelve verses of \"The Twelve Days of Christmas.\" How many?",
    "extra": "A: 364.",
-   "villain": {
-    "name": "The Mouse King",
-    "quote": "One crown, zero follow-ups. Be like me.",
-    "img": "img/villains/villain-15.jpg",
-    "clip": {
-     "youtube": "d7sAnI5By5Q",
-     "title": "The Nutcracker and the Four Realms, trailer",
-     "channel": "Disney UK"
-    }
-   },
    "song": {
     "title": "Sleigh Ride",
     "artist": "The Ronettes",
     "youtube": "DkXIJe8CaIc",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Linus van Pelt",
+    "from": "A Charlie Brown Christmas",
+    "line": "And that's what Christmas is all about, Charlie Brown: calling your sphere."
    }
   },
   {
@@ -378,17 +378,17 @@
    "title": "Mid-week mini-prize",
    "body": "[FILL IN: mini-prize, for example lunch on David for today's most appointments set.]",
    "extra": "",
-   "villain": {
-    "name": "The White Witch",
-    "quote": "Always winter, never closing.",
-    "img": "img/villains/villain-16.jpg"
-   },
    "song": {
     "title": "Let It Snow! Let It Snow! Let It Snow!",
     "artist": "Dean Martin",
     "youtube": "Rnil5LyK_B0",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Frosty the Snowman",
+    "from": "Frosty the Snowman",
+    "line": "Happy Closing Day!"
    }
   },
   {
@@ -398,22 +398,22 @@
    "title": "The referral ask",
    "body": "\"Before I let you go, is there anyone in your circle thinking about buying or selling next year? I'd take great care of them.\"",
    "extra": "",
-   "villain": {
-    "name": "Bad Santa",
-    "quote": "Sit on my lap and tell me why you haven't called them back.",
-    "img": "img/villains/villain-17.jpg",
-    "clip": {
-     "youtube": "cvXyEiIoH2c",
-     "title": "Bad Santa, official trailer",
-     "channel": "Miramax"
-    }
-   },
    "song": {
     "title": "A Holly Jolly Christmas",
     "artist": "Burl Ives",
     "youtube": "e_AMTbO50vU",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "The Conductor",
+    "from": "The Polar Express",
+    "line": "It doesn't matter where the call goes. What matters is deciding to dial.",
+    "clip": {
+     "youtube": "f0oyHtZiJJs",
+     "title": "The Polar Express, trailer",
+     "channel": "Warner Bros. Entertainment"
+    }
    }
   },
   {
@@ -423,22 +423,17 @@
    "title": "Appointment spotlight",
    "body": "Today's spotlight: the agent with the most appointments set so far.",
    "extra": "appts",
-   "villain": {
-    "name": "Jacob Marley's Ghost",
-    "quote": "I wear the chains of every voicemail I never returned.",
-    "img": "img/villains/villain-18.jpg",
-    "clip": {
-     "youtube": "_fYOIO84eV4",
-     "title": "Disney's A Christmas Carol, official trailer",
-     "channel": "Disney UK"
-    }
-   },
    "song": {
     "title": "Santa Tell Me",
     "artist": "Ariana Grande",
     "youtube": "nlR0MkrRklg",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Cindy Lou Who",
+    "from": "How the Grinch Stole Christmas",
+    "line": "Santy Claus, why? Why haven't you called your database?"
    }
   },
   {
@@ -448,17 +443,22 @@
    "title": "Inventory check",
    "body": "Active Oahu listings and median days on market, November 2026: [FILL IN from the HBR report].",
    "extra": "",
-   "villain": {
-    "name": "The Evil Snowman",
-    "quote": "Cold calls? I prefer frozen ones.",
-    "img": "img/villains/villain-19.jpg"
-   },
    "song": {
     "title": "Mistletoe",
     "artist": "Justin Bieber",
     "youtube": "LUjn3RpkcKY",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Gingy",
+    "from": "Shrek",
+    "line": "Not my pipeline! Anything but my pipeline!",
+    "clip": {
+     "youtube": "FpBJih02aYU",
+     "title": "Shrek, interrogating Gingy",
+     "channel": "Shrek (official)"
+    }
    }
   },
   {
@@ -468,17 +468,22 @@
    "title": "Last call",
    "body": "Final day. The board closes at 11:59 PM HST tonight. Every unique contact counts toward your 80%.",
    "extra": "",
-   "villain": {
-    "name": "The Coal Collector",
-    "quote": "Skip a call, get a lump. I deliver.",
-    "img": "img/villains/villain-20.jpg"
-   },
    "song": {
     "title": "Wizards in Winter",
     "artist": "Trans-Siberian Orchestra",
     "youtube": "pWBjl-jPcVM",
     "note": "Final challenge day",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Buddy the Elf",
+    "from": "Elf",
+    "line": "Son of a nutcracker! You haven't called your sphere yet?",
+    "clip": {
+     "youtube": "44woSCKuu5E",
+     "title": "Elf, the funniest scenes",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -488,22 +493,22 @@
    "title": "Winners announced",
    "body": "Winners are announced at 9 AM HST. 1st: one night at the Hilton Waikiki. 2nd: a sunset cruise for two. 3rd: free printing for 3 months. Raffle drawing for everyone who hit 80%.",
    "extra": "",
-   "villain": {
-    "name": "The Gingerbread Rebel",
-    "quote": "Not my gumdrop buttons! And not my database either.",
-    "img": "img/villains/villain-21.jpg",
-    "clip": {
-     "youtube": "mFl8nzZuExE",
-     "title": "Shrek, 'Do you know the Muffin Man?'",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "Believe (The Polar Express)",
     "artist": "Josh Groban",
     "youtube": "3Avycrez66o",
     "note": "Holiday movie theme",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Kevin McCallister",
+    "from": "Home Alone 2",
+    "line": "Keep the change, ya filthy closer.",
+    "clip": {
+     "youtube": "S7OWoc-j8qQ",
+     "title": "Home Alone, \"Thirsty for more?\"",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -513,22 +518,22 @@
    "title": "Turn yeses into tasks",
    "body": "Filter FUB by tag 2027-Yes and make sure every one of them has a follow-up task or action plan before the year ends.",
    "extra": "",
-   "villain": {
-    "name": "The Elf on the Shelf",
-    "quote": "I'm watching. And I see you skipped row 47.",
-    "img": "img/villains/villain-22.jpg",
-    "clip": {
-     "youtube": "wK1Ke7G2CSo",
-     "title": "The Elf on the Shelf, official music video",
-     "channel": "The Elf on the Shelf"
-    }
-   },
    "song": {
     "title": "Hallelujah",
     "artist": "Pentatonix",
     "youtube": "LRP8d7hhpoQ",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Clark Griswold",
+    "from": "National Lampoon's Christmas Vacation",
+    "line": "The hap-hap-happiest Christmas since Bing Crosby tap-danced with Danny Kaye. Right after these thirty calls.",
+    "clip": {
+     "youtube": "207sc3h7Mg8",
+     "title": "Christmas Vacation, Cousin Eddie arrives",
+     "channel": "Warner Bros."
+    }
    }
   },
   {
@@ -538,17 +543,22 @@
    "title": "Grinch trivia",
    "body": "Q: In the classic story, how many sizes did the Grinch's heart grow?",
    "extra": "A: Three.",
-   "villain": {
-    "name": "The Fruitcake",
-    "quote": "Nobody wants me either. Call anyway.",
-    "img": "img/villains/villain-23.jpg"
-   },
    "song": {
     "title": "The Christmas Song",
     "artist": "Nat King Cole",
     "youtube": "wKhRnZZ0cJI",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Jack Frost",
+    "from": "Rise of the Guardians",
+    "line": "A snow day is just a call day with a better view.",
+    "clip": {
+     "youtube": "fYVAGoTb8w4",
+     "title": "Rise of the Guardians, origin of Jack Frost",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -558,22 +568,22 @@
    "title": "Mele Kalikimaka",
    "body": "Thank you for picking up the phone this month. From David, Devin, Amelia and Christopher: have a beautiful Christmas Eve.",
    "extra": "",
-   "villain": {
-    "name": "The Grinch, Christmas Eve",
-    "quote": "Maybe Christmas doesn't come from a store. Maybe it comes from a follow-up call.",
-    "img": "img/villains/villain-24.jpg",
-    "clip": {
-     "youtube": "p8J-YmVs1j0",
-     "title": "How the Grinch Stole Christmas, his heart grows three sizes",
-     "channel": "Movieclips (studio-licensed)"
-    }
-   },
    "song": {
     "title": "White Christmas",
     "artist": "Bing Crosby",
     "youtube": "v5ryZdpEHqM",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "The Grinch",
+    "from": "How the Grinch Stole Christmas",
+    "line": "And the Grinch's call count grew three sizes that day.",
+    "clip": {
+     "youtube": "p8J-YmVs1j0",
+     "title": "The Grinch's heart grows three sizes",
+     "channel": "Movieclips"
+    }
    }
   },
   {
@@ -583,22 +593,22 @@
    "title": "Merry Christmas",
    "body": "Team totals for the December Databank Challenge are on the board below. Rest up. 2027 is going to be a great year.",
    "extra": "team",
-   "villain": {
-    "name": "Scrooge, Reformed",
-    "quote": "God bless us, every one. Especially everyone who called.",
-    "img": "img/villains/villain-25.jpg",
-    "clip": {
-     "youtube": "_94P2P7osKY",
-     "title": "Disney's A Christmas Carol, official trailer 2",
-     "channel": "Disney UK"
-    }
-   },
    "song": {
     "title": "O Holy Night",
     "artist": "HomeTown",
     "youtube": "pUh7xDO-8bE",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   },
+   "quote": {
+    "character": "Buddy the Elf",
+    "from": "Elf",
+    "line": "The best way to spread Christmas cheer is calling loud for all to hear.",
+    "clip": {
+     "youtube": "14o38xfHlXc",
+     "title": "Elf, official trailer",
+     "channel": "Warner Bros. Entertainment"
+    }
    }
   }
  ],

@@ -72,14 +72,13 @@ if sample:
               f'{"PRACTICE EMAIL · " if PRACTICE else ""}Sample data: fictional names and numbers. Live Follow Up Boss numbers start Monday, Dec 7.</td></tr>')
 villain = ""
 if adv:
-    v = adv["villain"]; s_ = adv["song"]
-    villain = (f'<tr><td style="background:{EM};padding:26px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
-               f'<td width="150" valign="top"><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding:6px;background:{GOLD}"><img src="{PAGE}{e(v["img"])}" width="132" height="176" alt="{e(v["name"])}" style="display:block;width:132px;height:176px;object-fit:cover"></td></tr></table></td>'
-               f'<td valign="middle" style="padding-left:20px"><div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">VILLAIN OF THE DAY · DEC {dnum}</div>'
-               f'<div style="{F}font-size:26px;color:#FBF3E0;margin-top:6px;line-height:1.1">{e(v["name"])}</div>'
-               f'<div style="{F}font-size:19px;font-style:italic;color:{GOLD2};margin-top:12px;line-height:1.3;border-left:2px solid {GOLD};padding-left:12px">“{e(v["quote"])}”</div>'
-               f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:14px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div></td>'
-               f'</tr></table></td></tr>')
+    v = adv["quote"]; s_ = adv["song"]
+    villain = (f'<tr><td style="background:{EM};padding:30px 30px;text-align:center">'
+               f'<div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">CHRISTMAS QUOTE OF THE DAY · DEC {dnum}</div>'
+               f'<div style="{F}font-size:26px;font-style:italic;color:#FBF3E0;margin-top:14px;line-height:1.25">“{e(v["line"])}”</div>'
+               f'<div style="{S}font-size:12px;letter-spacing:1.6px;color:{GOLD2};margin-top:12px">— {e(v["character"]).upper()}, <i>{e(v["from"])}</i> (sort of)</div>'
+               f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:14px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div>'
+               f'</td></tr>')
     body = e(adv["body"]); extra = adv.get("extra") or ""
     if extra == "leader" and rows: body += f' Right now that is <b>{e(rows[0]["name"])}</b>.'
     if extra.startswith("A:"): body += f'<br><span style="color:{MUTED};font-size:12px">Answer on the live page.</span>'
