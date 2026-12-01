@@ -1,18 +1,6 @@
 {
  "events": [
   {
-   "start": "2026-11-30T09:30:00-10:00",
-   "end": "2026-11-30T10:00:00-10:00",
-   "title": "Elite Coaching",
-   "loc": "Zoom"
-  },
-  {
-   "start": "2026-11-30T10:00:00-10:00",
-   "end": "2026-11-30T10:45:00-10:00",
-   "title": "Monday Mastery Meeting",
-   "loc": "Zoom"
-  },
-  {
    "start": "2026-12-01T09:15:00-10:00",
    "end": "2026-12-01T11:15:00-10:00",
    "title": "Lead Gen Workshop [David Hwang - Sellers]",
@@ -21,8 +9,8 @@
   {
    "start": "2026-12-03T16:00:00-10:00",
    "end": "2026-12-03T18:00:00-10:00",
-   "title": "Lead Gen Workshop [Chris Strickland - Buyers]",
-   "loc": "Zoom"
+   "title": "in office Lead Gen Workshop [Chris Strickland - Buyers]",
+   "loc": "2752 Woodlawn Dr, Honolulu, HI 96822, USA"
   },
   {
    "start": "2026-12-07T09:30:00-10:00",
@@ -160,6 +148,12 @@
    "start": "2026-12-29T09:15:00-10:00",
    "end": "2026-12-29T11:15:00-10:00",
    "title": "Lead Gen Workshop [David Hwang - Sellers]",
+   "loc": "Zoom"
+  },
+  {
+   "start": "2026-12-31T16:00:00-10:00",
+   "end": "2026-12-31T18:00:00-10:00",
+   "title": "Lead Gen Workshop [Chris Strickland - Buyers]",
    "loc": "Zoom"
   }
  ]
