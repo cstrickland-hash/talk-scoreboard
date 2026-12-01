@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "0 18-23,0-6 * * *"
   workflow_dispatch:
+    inputs:
+      test_live_at:
+        description: "Test only: run the live FUB path as if it were this HST time (e.g. 2026-12-08T09:00:00-10:00). Prints totals, commits nothing."
+        required: false
+        default: ""
 permissions: { contents: write, actions: write }
 concurrency: { group: challenge-refresh, cancel-in-progress: false }
 jobs:
@@ -18,11 +23,21 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Test the live Follow Up Boss path (manual test only, nothing is committed)
+        if: github.event.inputs.test_live_at != ''
+        env:
+          FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
+        run: |
+          python3 ci/challenge.py --now "${{ github.event.inputs.test_live_at }}"
+          python3 -c "import json;d=json.load(open('challenge/data/challenge.json'));r=d['rows'];print('TEST mode',d['mode'],'agents',len(r),'calls',sum(x['calls'] for x in r),'appts',sum(x['appointments'] for x in r),'db_locked_for',len((d.get('db_lock') or {}).get('counts',{})),'agents_with_db>0',sum(1 for x in r if x.get('db_count')))"
+          git checkout -- . && git clean -fdq ci challenge
       - name: Compute leaderboard from Follow Up Boss
+        if: github.event.inputs.test_live_at == ''
         env:
           FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
         run: python3 ci/challenge.py && python3 ci/challenge_email.py --out challenge/email
       - name: Commit data if it changed
+        if: github.event.inputs.test_live_at == ''
         id: commit
         run: |
           git config user.name "challenge-refresh[bot]"
@@ -33,6 +48,7 @@ jobs:
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Publish to GitHub Pages
+        if: github.event.inputs.test_live_at == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run refresh.yml --ref main
