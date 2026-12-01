@@ -11,13 +11,10 @@
    "extra": "",
    "quote": {
     "character": "Buddy the Elf",
-    "from": "Elf",
-    "line": "I just like to call. Calling's my favorite!",
-    "clip": {
-     "youtube": "14o38xfHlXc",
-     "title": "Elf, official trailer",
-     "channel": "Warner Bros. Entertainment"
-    }
+    "line": "Buyer: \"We just want to see one more.\" Me, 47 showings later: son of a nutcracker.",
+    "cast": "elf",
+    "move": "run",
+    "gag": "New lead!!"
    },
    "song": {
     "title": "Canon Rock",
@@ -36,14 +33,11 @@
    "body": "\"Hi [Name], it's [Agent] with Talk Realty. Quick holiday check-in: are you thinking about any real estate moves in 2027? Yes, maybe, or not this year?\" Then tag them 2027-Yes, 2027-Maybe or 2027-No.",
    "extra": "",
    "quote": {
-    "character": "George Bailey",
-    "from": "It's a Wonderful Life",
-    "line": "Every time a phone rings, an agent gets their wings.",
-    "clip": {
-     "youtube": "iLR3gZrU2Xo",
-     "title": "It's a Wonderful Life, trailer",
-     "channel": "Paramount Movies"
-    }
+    "character": "The Grinch",
+    "line": "Open house tip: hide the cookies. Half your \"buyers\" are me.",
+    "cast": "grump",
+    "move": "sneak",
+    "gag": "Open house, you say?"
    },
    "song": {
     "title": "Carol of the Bells",
@@ -62,14 +56,11 @@
    "body": "Today's spotlight goes to the current #1 on the leaderboard. [FILL IN: a one-line shout-out from David.]",
    "extra": "leader",
    "quote": {
-    "character": "Kevin McCallister",
-    "from": "Home Alone",
-    "line": "This is it. Don't get scared now. Hit dial.",
-    "clip": {
-     "youtube": "S7OWoc-j8qQ",
-     "title": "Home Alone, \"Thirsty for more?\"",
-     "channel": "Movieclips"
-    }
+    "character": "Frosty",
+    "line": "\"We're thinking of waiting till spring.\" Cool. I'm thinking of melting.",
+    "cast": "snowman",
+    "move": "sled",
+    "gag": "Wheee!"
    },
    "song": {
     "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
@@ -88,14 +79,11 @@
    "body": "\"Hi [Name], it's [Agent] from Talk Realty. No agenda, just checking in before the holidays and sharing a quick market update. Call or text me back at [number]. Mele Kalikimaka!\"",
    "extra": "",
    "quote": {
-    "character": "Clark Griswold",
-    "from": "National Lampoon's Christmas Vacation",
-    "line": "Nobody's leaving. Nobody's walking out on this fun, old-fashioned family database call.",
-    "clip": {
-     "youtube": "207sc3h7Mg8",
-     "title": "Christmas Vacation, Cousin Eddie arrives",
-     "channel": "Warner Bros."
-    }
+    "character": "Santa",
+    "line": "Naughty list, page one: the lender who said \"clear to close\" and then went dark for six days.",
+    "cast": "santa",
+    "move": "walk",
+    "gag": "Hmm. Checking it twice."
    },
    "song": {
     "title": "Last Christmas",
@@ -114,14 +102,11 @@
    "body": "Proposed: log 50 outgoing calls in FUB before 5 PM HST today for an extra raffle entry. [Confirm with Devin before announcing.]",
    "extra": "",
    "quote": {
-    "character": "Hermey the Elf",
-    "from": "Rudolph the Red-Nosed Reindeer",
-    "line": "I don't want to make toys. I want to be a listing agent!",
-    "clip": {
-     "youtube": "V87fsP5B05k",
-     "title": "Rudolph the Red-Nosed Reindeer",
-     "channel": "CBS"
-    }
+    "character": "Harry & Marv",
+    "line": "We've hit 112 open houses. Took the cookies, took the water. Never once signed in.",
+    "cast": "burglars",
+    "move": "sneak",
+    "gag": "Shh. Sign in? Never."
    },
    "song": {
     "title": "Christmas Eve / Sarajevo 12/24",
@@ -141,13 +126,10 @@
    "extra": "A: 1950.",
    "quote": {
     "character": "Rudolph",
-    "from": "Rudolph the Red-Nosed Reindeer",
-    "line": "Had a very shiny pipeline. And if you ever saw it, you would even say it glows.",
-    "clip": {
-     "youtube": "V87fsP5B05k",
-     "title": "Rudolph the Red-Nosed Reindeer",
-     "channel": "CBS"
-    }
+    "line": "\"My cousin's an agent.\" Great. Is your cousin answering at 9 PM on Christmas Eve? Didn't think so.",
+    "cast": "reindeer",
+    "move": "gallop",
+    "gag": "Coming through!"
    },
    "song": {
     "title": "Mele Kalikimaka",
@@ -167,13 +149,10 @@
    "extra": "",
    "quote": {
     "character": "The Grinch",
-    "from": "How the Grinch Stole Christmas",
-    "line": "Maybe Christmas, he thought, doesn't come from a store. Maybe it comes from thirty calls before four.",
-    "clip": {
-     "youtube": "vjnqABgxfO0",
-     "title": "The Grinch, official trailer",
-     "channel": "Illumination"
-    }
+    "line": "Seller: \"Zillow says it's worth $1.4 million.\" Zillow also says it has a pool. It has a puddle.",
+    "cast": "grump",
+    "move": "sneak",
+    "gag": "Zestimate, schmestimate."
    },
    "song": {
     "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
@@ -192,14 +171,11 @@
    "body": "Day 8 of 13, and week two starts today. Check your bar on the leaderboard: unique contacts called divided by your database. 80% earns a raffle ticket.",
    "extra": "",
    "quote": {
-    "character": "Olaf",
-    "from": "Frozen",
-    "line": "Some leads are worth melting for.",
-    "clip": {
-     "youtube": "hb8WDATVB6A",
-     "title": "Olaf's Frozen Adventure, official trailer",
-     "channel": "Walt Disney Animation Studios"
-    }
+    "character": "Buddy the Elf",
+    "line": "Appraisal came in $40K low. I'm not crying. It's just snowing on my face.",
+    "cast": "elf",
+    "move": "tumble",
+    "gag": "Whoa, whoa, WHOA!"
    },
    "song": {
     "title": "Merry Christmas, Happy Holidays",
@@ -218,14 +194,11 @@
    "body": "Oahu median single-family price for November: [FILL IN from the Honolulu Board of REALTORS report]. 30-year fixed this week: [FILL IN from Freddie Mac PMMS, published Thursdays]. Opener: \"Prices and rates both moved this month. Want me to run what that means for you?\"",
    "extra": "",
    "quote": {
-    "character": "Cousin Eddie",
-    "from": "National Lampoon's Christmas Vacation",
-    "line": "I'm not looking for a handout, Clark. Just a callback.",
-    "clip": {
-     "youtube": "fKncYRJQRC8",
-     "title": "Christmas Vacation, Cousin Eddie and Snot",
-     "channel": "Movieclips"
-    }
+    "character": "Frosty",
+    "line": "Buyer ghosted me for three weeks, then texted \"u busy?\" at 11 PM. Bro, I'm literally frozen.",
+    "cast": "snowman",
+    "move": "sled",
+    "gag": "Brrr-b-b-busy?"
    },
    "song": {
     "title": "Jingle Bell Rock",
@@ -244,14 +217,11 @@
    "body": "[FILL IN: mini-prize, for example lunch on David for today's most appointments set.]",
    "extra": "",
    "quote": {
-    "character": "Santa Claus",
-    "from": "Santa Claus Is Comin' to Town",
-    "line": "I'm making a list, calling it twice, gonna find out who's buying this spring.",
-    "clip": {
-     "youtube": "0ZgURwN2YZQ",
-     "title": "Santa Claus Is Comin' to Town, title song",
-     "channel": "WaterTower Music"
-    }
+    "character": "Santa",
+    "line": "I deliver to every house on Earth in one night, and someone still asked me to cut my commission.",
+    "cast": "santa",
+    "move": "walk",
+    "gag": "One night a year, people."
    },
    "song": {
     "title": "Rockin' Around the Christmas Tree",
@@ -270,14 +240,11 @@
    "body": "\"Before I let you go, is there anyone in your circle thinking about buying or selling next year? I'd take great care of them.\"",
    "extra": "",
    "quote": {
-    "character": "Jack Skellington",
-    "from": "The Nightmare Before Christmas",
-    "line": "What's this? What's this? There's appointments everywhere!",
-    "clip": {
-     "youtube": "o36k8upu3Ks",
-     "title": "\"What's This?\" (official audio)",
-     "channel": "DisneyMusicVEVO"
-    }
+    "character": "Harry & Marv",
+    "line": "We broke in through the doggy door. Still faster than getting the listing agent to call back.",
+    "cast": "burglars",
+    "move": "sneak",
+    "gag": "Doggy door. Classic."
    },
    "song": {
     "title": "Mistletoe",
@@ -296,14 +263,11 @@
    "body": "Today's spotlight: the agent with the most appointments set so far.",
    "extra": "appts",
    "quote": {
-    "character": "Kevin McCallister",
-    "from": "Home Alone 2",
-    "line": "Keep the change, ya filthy closer.",
-    "clip": {
-     "youtube": "S7OWoc-j8qQ",
-     "title": "Home Alone, \"Thirsty for more?\"",
-     "channel": "Movieclips"
-    }
+    "character": "Rudolph",
+    "line": "\"We're pre-approved!\" By who? Your uncle and a Venmo screenshot?",
+    "cast": "reindeer",
+    "move": "gallop",
+    "gag": "Pre-approved? Prove it."
    },
    "song": {
     "title": "Hallelujah",
@@ -322,9 +286,11 @@
    "body": "Q: Add up every gift in all twelve verses of \"The Twelve Days of Christmas.\" How many? (We went one better with thirteen.)",
    "extra": "A: 364.",
    "quote": {
-    "character": "Linus van Pelt",
-    "from": "A Charlie Brown Christmas",
-    "line": "And that's what Christmas is all about, Charlie Brown: calling your sphere."
+    "character": "The Grinch",
+    "line": "87-page inspection report. Buyer's request: \"Seller fixes everything.\" Even I'm not that mean.",
+    "cast": "grump",
+    "move": "sneak",
+    "gag": "87 pages. Lovely."
    },
    "song": {
     "title": "Linus and Lucy (A Charlie Brown Christmas)",
@@ -343,14 +309,11 @@
    "body": "Final day. The board closes at 11:59 PM HST tonight and every unique contact counts toward your 80%. Winners are announced tomorrow at 9 AM HST: 1st, a night at the Hilton Waikiki; 2nd, a sunset cruise for two; 3rd, three months of free printing; plus the raffle for everyone who hit 80%.",
    "extra": "team",
    "quote": {
-    "character": "The Grinch",
-    "from": "How the Grinch Stole Christmas",
-    "line": "And the Grinch's call count grew three sizes that day.",
-    "clip": {
-     "youtube": "p8J-YmVs1j0",
-     "title": "The Grinch's heart grows three sizes",
-     "channel": "Movieclips"
-    }
+    "character": "Buddy the Elf",
+    "line": "Last day! Call your database! Tag everyone! Then put the phone down. ...Kidding. A buyer just texted \"quick question.\"",
+    "cast": "elf",
+    "move": "run",
+    "gag": "LAST DAY!!"
    },
    "song": {
     "title": "O Holy Night",
@@ -361,25 +324,15 @@
    }
   }
  ],
- "intro_clip": {
-  "youtube": "hb8WDATVB6A",
-  "title": "Olaf's Frozen Adventure, official trailer",
-  "channel": "Walt Disney Animation Studios",
-  "start": 3,
-  "seconds": 22
- },
  "teaser": {
   "title": "The 13 Days of Christmas",
   "body": "Thirteen boxes, one a day, Dec 7 to 19, plus a Finale on Dec 20. Homework before Day 1: open FUB, filter People by Assigned To = you, and write down your total. 80% of it is your raffle target.",
   "quote": {
-   "character": "Buddy the Elf",
-   "from": "Elf",
-   "line": "Santa's coming? I know him! I know him! ...and I'm calling my whole database.",
-   "clip": {
-    "youtube": "14o38xfHlXc",
-    "title": "Elf, official trailer",
-    "channel": "Warner Bros. Entertainment"
-   }
+   "character": "Santa",
+   "line": "I've got a list of every buyer who said \"we're just looking.\" It's longer than this scroll.",
+   "cast": "santa",
+   "move": "walk",
+   "gag": "Checking it twice..."
   },
   "song": {
    "title": "Canon Rock",
