@@ -377,12 +377,19 @@ function setBtn(on){window.ddcAudio.state=on?'playing':(ended?'ended':'paused')}
 function playing(){if(useFallback)return !fb.paused;return yt&&yt.getPlayerState&&yt.getPlayerState()===1}
 function fadeTo(target,ms,done){clearInterval(fadeTimer);var steps=Math.max(1,ms/80),i=0,from=useFallback?fb.volume*100:(yt.getVolume?yt.getVolume():0);
  fadeTimer=setInterval(function(){i++;var v=from+(target-from)*Math.min(1,i/steps);if(useFallback)fb.volume=Math.max(0,Math.min(1,v/100));else yt.setVolume(v);if(i>=steps){clearInterval(fadeTimer);done&&done()}},80)}
+var VOL=80,guardT=null;
+function audible(){if(useFallback)return !fb.paused&&!fb.muted&&fb.volume>0;return ytOK&&playing()&&!yt.isMuted()&&yt.getVolume()>0}
+function guard(){clearInterval(guardT);var n=0;guardT=setInterval(function(){n++;if(!ytOK||useFallback){clearInterval(guardT);return}
+  if(yt.isMuted())yt.unMute();if(yt.getVolume()<VOL)yt.setVolume(VOL);if(yt.getPlayerState()!==1&&yt.getPlayerState()!==3)yt.playVideo();
+  if(n>=24)clearInterval(guardT)},250)} // keep it unmuted and audible for the first 6 s (buffering can take a while)
+// Called synchronously inside the user's click/tap: unmute, set an audible volume, play. No muted start, no fade-in from 0.
 function startSound(){ended=false;wantPlay=true;
- if(useFallback){fb.volume=0;fb.play().then(function(){started=true;fadeTo(55,1500);setBtn(true)}).catch(function(){});return}
- if(!ytOK)return;yt.unMute();yt.setVolume(0);yt.playVideo();setTimeout(function(){if(playing()){started=true;fadeTo(80,1800);setBtn(true)}},600)}
+ if(useFallback){fb.muted=false;fb.volume=.55;fb.play().then(function(){started=true;setBtn(true)}).catch(function(){});return}
+ if(!ytOK)return; // onReady runs startSound() as soon as the player exists
+ clearInterval(fadeTimer);yt.unMute();yt.setVolume(VOL);yt.playVideo();started=true;setBtn(true);guard()}
 function stopSound(byUser){if(useFallback){fadeTo(0,600,function(){fb.pause()})}else if(ytOK){fadeTo(0,600,function(){yt.pauseVideo()})}setBtn(false)}
 window.ddcGesture=function(){gesture()};
-function gesture(){if(started&&playing()){removeG();return}window.ddcAudio.via='gesture';startSound();setTimeout(function(){if(playing())removeG()},1200)}
+function gesture(){if(audible()){removeG();return}window.ddcAudio.via='gesture';startSound();setTimeout(function(){if(audible())removeG()},1500)}
 var GEV=['pointerdown','keydown','touchstart'];
 function addG(){GEV.forEach(function(e){document.addEventListener(e,gesture,{passive:true,capture:true})})}
 function removeG(){GEV.forEach(function(e){document.removeEventListener(e,gesture,{capture:true})})}
@@ -390,15 +397,17 @@ addG(); // the first tap anywhere (normally See the Scoreboard) starts the song 
 function showSong(d){var s=d.song;curSong=d;document.getElementById('npday').textContent=(d.day===CUR&&TDAY?'Today\u2019s song':'Song for')+' \u00b7 '+dlab(d);document.getElementById('nptitle').textContent=s.title;document.getElementById('npartist').textContent=s.artist;
  document.getElementById('npnote').textContent=(s.note?s.note+' ':'')+(useFallback?'YouTube could not load here, so a Creative Commons track is playing instead.':'Official YouTube upload.')}
 function loadDay(n,play){var d=ADVD[n-1];if(!d)return;showSong(d);ended=false;
- if(ytOK&&!useFallback){if(play){yt.loadVideoById(d.song.youtube);yt.unMute();yt.setVolume(0);setTimeout(function(){if(playing()){started=true;fadeTo(80,1500);setBtn(true)}},900)}else yt.cueVideoById(d.song.youtube)}
+ if(ytOK&&!useFallback){if(play){yt.loadVideoById(d.song.youtube);yt.unMute();yt.setVolume(VOL);started=true;setBtn(true);guard()}else yt.cueVideoById(d.song.youtube)}
  else if(play)startSound()}
 function goFallback(){useFallback=true;fb.preload='auto';if(curSong)showSong(curSong);document.getElementById('credit').innerHTML='Fallback music: &ldquo;Carol of the Bells (Rock Version)&rdquo; by Alexander Nakarada, CC BY 4.0.'}
 var YTH=[];window.ddcOnYT=function(f){if(window.YT&&YT.Player&&YT.loaded)f();else YTH.push(f)};
 window.onYouTubeIframeAPIReady=function(){setTimeout(function(){YTH.splice(0).forEach(function(f){try{f()}catch(_){}})},0);var d=ADVD[CUR-1];
- yt=new YT.Player('yt',{width:200,height:200,videoId:d?d.song.youtube:'VO3ZF92I-_I',playerVars:{autoplay:1,playsinline:1,rel:0,controls:1,fs:0},
-  events:{onReady:function(){ytOK=true;if(wantPlay){startSound();return}yt.setVolume(0);yt.unMute();yt.playVideo();
-     var tries=0,chk=setInterval(function(){tries++;if(wantPlay){clearInterval(chk);return}if(playing()&&!yt.isMuted()){clearInterval(chk);started=true;window.ddcAudio.via='autoplay';window.ddcAudio.autoplay='allowed';fadeTo(80,1800);setBtn(true);removeG()}else if(tries>=10){clearInterval(chk);yt.pauseVideo();setBtn(false);window.ddcAudio.autoplay='blocked'}},500)},
-   onStateChange:function(e){if(e.data===0){ended=true;started=false;setBtn(false)}else if(e.data===1)setBtn(!yt.isMuted())},
+ yt=new YT.Player('yt',{width:200,height:200,videoId:d?d.song.youtube:'VO3ZF92I-_I',playerVars:{autoplay:0,mute:0,playsinline:1,rel:0,controls:1,fs:0},
+  events:{onReady:function(){ytOK=true;window.ddcAudio.ready=true;if(wantPlay){startSound();return}
+     // on-load attempt: unmuted only. If the browser refuses (or mutes it), stop and wait for the first tap.
+     yt.unMute();yt.setVolume(VOL);yt.playVideo();
+     var tries=0,chk=setInterval(function(){tries++;if(wantPlay){clearInterval(chk);return}if(audible()){clearInterval(chk);started=true;window.ddcAudio.via='autoplay';window.ddcAudio.autoplay='allowed';setBtn(true);removeG()}else if(tries>=8||(playing()&&yt.isMuted())){clearInterval(chk);yt.pauseVideo();setBtn(false);window.ddcAudio.autoplay='blocked'}},500)},
+   onStateChange:function(e){if(e.data===0){ended=true;started=false;setBtn(false)}else if(e.data===1){if(wantPlay&&yt.isMuted())yt.unMute();setBtn(!yt.isMuted())}},
    onError:function(){goFallback();setBtn(false);addG()}}});
  // fade out over the last 6 seconds of each track
  setInterval(function(){if(!ytOK||useFallback||!playing())return;var dur=yt.getDuration(),t=yt.getCurrentTime(),left=dur-t;if(dur>0&&left<6.2&&left>0){yt.setVolume(Math.max(0,80*(left-.2)/6))}},200)};
