@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""December Databank Challenge (Dec 7 to 20 2026) leaderboard data.
+Writes challenge/data/challenge.json. Names, counts and points only, no lead data.
+Before kickoff (Dec 7 00:00 HST) it writes clearly labeled SAMPLE data and makes no FUB calls.
+From kickoff it reads Follow Up Boss (GET only, key from env FUB_API_KEY):
+  * 2 pts per outgoing call logged in FUB by a participant inside the challenge window
+  * 10 pts per appointment the participant created in FUB with a start date/time, once per lead
+  * Calls (and appointments) logged on a VA seat during the VA's calling window are excluded (ci/challenge_config.json va_exclusions)
+  * Database count locks at kickoff (people assigned to the agent, minus Trash). Raffle % = unique contacts called / locked count.
+If anything fails, the last deployed copy is kept so the live board never falls back to sample data.
+Usage: python3 ci/challenge.py [--sample] [--now 2026-12-10T08:00:00-10:00]"""
+import base64, json, os, random, sys, tempfile, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = json.load(open(os.path.join(ROOT, "ci", "challenge_config.json")))
+OUT = os.path.join(ROOT, "challenge", "data", "challenge.json")
+LOCK_FILE = os.path.join(ROOT, "ci", "challenge_db_lock.json")
+DEPLOYED = "https://cstrickland-hash.github.io/talk-scoreboard/challenge/data/challenge.json"
+UTC = timezone.utc; TZ = ZoneInfo(CFG["timezone"])
+# CHALLENGE_TEST_START/END/OUT: dry runs against past weeks only (never set in CI)
+START = datetime.fromisoformat(os.environ.get("CHALLENGE_TEST_START") or CFG["start"]); END = datetime.fromisoformat(os.environ.get("CHALLENGE_TEST_END") or CFG["end"])
+if os.environ.get("CHALLENGE_TEST_OUT"): OUT = os.environ["CHALLENGE_TEST_OUT"]; LOCK_FILE = "/nonexistent"; DEPLOYED = "http://127.0.0.1:9/none"
+PTS = CFG["points"]
+iso = lambda d: d.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+parse = lambda s: datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
+args = sys.argv[1:]
+NOW = datetime.now(UTC)
+if "--now" in args: NOW = datetime.fromisoformat(args[args.index("--now") + 1]).astimezone(UTC)
+try: PHOTOS = json.load(open(os.path.join(ROOT, "assets", "agents", "photos.json")))["photos"]
+except Exception: PHOTOS = {}
+DISPLAY = {"Harold Daniel Perea": "Daniel Perea"}
+
+def write_json(obj):
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(OUT), suffix=".tmp")
+    with os.fdopen(fd, "w") as fh: json.dump(obj, fh, indent=1)
+    os.chmod(tmp, 0o644); os.replace(tmp, OUT)
+
+def initials(n):
+    p = [w for w in n.split() if w.lower().strip(".") not in ("jr", "sr", "ii", "iii")]
+    return (p[0][0] + (p[-1][0] if len(p) > 1 else "")).upper()
+
+def rank(rows):
+    rows.sort(key=lambda r: (-r["points"], -r["appointments"], -r["calls"], r["name"]))
+    for i, r in enumerate(rows):
+        prev = rows[i - 1] if i else None
+        r["rank"] = prev["rank"] if prev and (prev["points"], prev["appointments"]) == (r["points"], r["appointments"]) else i + 1
+    return rows
+
+def phase(now):
+    if now < START: return "pre"
+    if now <= END: return "live"
+    return "final"
+
+def base_doc(mode, rows, extra=None):
+    d = {"generated_at": iso(NOW), "mode": mode, "phase": phase(NOW),
+         "challenge": {k: CFG[k] for k in ("name", "tagline", "start", "end", "winners", "points", "raffle_threshold")},
+         "rules_notes": {"excluded": CFG["excluded_note"],
+                         "va_windows_hst": [{"windows_hst": v["windows_hst"], "verified": v["verified"]} for v in CFG["va_exclusions"]]},
+         "rows": rank(rows)}
+    if extra: d.update(extra)
+    return d
+
+def sample():
+    """Fictional elves so no real agent is shown with made-up numbers."""
+    names = ["Holly Kalani", "Noel Makana", "Kris Kringle", "Ivy Pualani", "Rudy Nakoa", "Jolly Leilani", "Tinsel Kai",
+             "Merry Akana", "Snow Keola", "Candy Kahale", "Jingle Mahoe", "Starla Nohea"]
+    rng = random.Random(1207); rows = []
+    for n in names:
+        db = rng.randint(180, 900); uniq = rng.randint(int(db * .25), int(db * .95)); calls = uniq + rng.randint(5, 90)
+        ap = rng.randint(0, 9); y_calls = rng.randint(0, 45); y_ap = rng.randint(0, 2)
+        rows.append({"name": n, "initials": initials(n), "photo": None, "calls": calls, "appointments": ap,
+                     "points": calls * PTS["call"] + ap * PTS["appointment"],
+                     "yesterday_points": y_calls * PTS["call"] + y_ap * PTS["appointment"],
+                     "yesterday_calls": y_calls, "yesterday_appointments": y_ap,
+                     "unique_called": uniq, "db_count": db, "pct_called": round(uniq / db, 4), "raffle": uniq / db >= CFG["raffle_threshold"],
+                     "excluded_va_calls": 0})
+    tags = {"2027-Yes": 143, "2027-Maybe": 388, "2027-No": 512}
+    return base_doc("SAMPLE", rows, {"sample_note": "SAMPLE DATA. Fictional elves, not real agents. Live Follow Up Boss numbers start Mon Dec 7 2026.",
+                                      "team": {"calls": sum(r["calls"] for r in rows), "appointments": sum(r["appointments"] for r in rows), "tags": tags,
+                                               "raffle_tickets": sum(r["raffle"] for r in rows)}})
+
+# ---------------- live ----------------
+def get(path, **params):
+    key = os.environ.get("FUB_API_KEY") or sys.exit("FUB_API_KEY missing")
+    auth = "Basic " + base64.b64encode((key + ":").encode()).decode()
+    url = "https://api.followupboss.com/v1/" + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    for attempt in range(6):
+        req = urllib.request.Request(url, headers={"Authorization": auth, "X-System": "TheDraw", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r: return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or e.code >= 500: time.sleep(3 + attempt * 3); continue
+            raise
+        except (urllib.error.URLError, TimeoutError): time.sleep(3 + attempt * 3)
+    raise RuntimeError("FUB unavailable for " + path)
+
+def page_back(path, key, since, max_pages):
+    params = dict(limit=100, sort="-created"); out = []; nxt = None
+    for _ in range(max_pages):
+        if nxt: params["next"] = nxt
+        d = get(path, **params); rows = d.get(key, [])
+        if not rows: break
+        stop = False
+        for r in rows:
+            if r["created"] < since: stop = True; continue
+            out.append(r)
+        nxt = d.get("_metadata", {}).get("next")
+        if stop or not nxt: break
+    return out
+
+def total(**params):
+    return int(get("people", limit=1, fields="id", **params).get("_metadata", {}).get("total", 0))
+
+def in_va_window(uid, ts):
+    loc = ts.astimezone(TZ); hm = loc.strftime("%H:%M")
+    for v in CFG["va_exclusions"]:
+        if v["user_id"] != uid: continue
+        for w in v["windows_hst"]:
+            if loc.weekday() in w["days"] and w["start"] <= hm < w["end"]: return v
+    return None
+
+def deployed_copy():
+    try:
+        with urllib.request.urlopen(DEPLOYED + "?t=" + str(int(time.time())), timeout=30) as r: return json.load(r)
+    except Exception: return None
+
+def live():
+    ids = {p["fub_user_id"]: p["name"] for p in CFG["participants"] if p["fub_user_id"] not in CFG["excluded_user_ids"]}
+    if CFG["rsvp_user_ids"]: ids = {k: v for k, v in ids.items() if k in set(CFG["rsvp_user_ids"])}
+    active = {u["id"] for u in get("users", limit=200).get("users", []) if u.get("status") == "Active"}
+    ids = {k: v for k, v in ids.items() if k in active}
+    # database count lock: committed file wins, then the deployed copy's lock, then count now (first run after kickoff)
+    lock = None
+    if os.path.exists(LOCK_FILE): lock = json.load(open(LOCK_FILE))
+    if not lock:
+        dep = deployed_copy()
+        if dep and dep.get("mode") == "LIVE" and dep.get("db_lock"): lock = dep["db_lock"]
+    if not lock: lock = {"locked_at": iso(NOW), "counts": {}}
+    for uid in ids:
+        if str(uid) not in lock["counts"]:
+            lock["counts"][str(uid)] = max(0, total(assignedUserId=uid) - total(assignedUserId=uid, stage="Trash"))
+    upto = min(NOW, END.astimezone(UTC))
+    calls = [c for c in page_back("calls", "calls", iso(START), 600) if parse(c["created"]) <= upto]
+    appts = [a for a in page_back("appointments", "appointments", iso(START), 200) if parse(a["created"]) <= upto]
+    today0 = NOW.astimezone(TZ).replace(hour=0, minute=0, second=0, microsecond=0); y0 = today0 - timedelta(days=1)
+    S = {uid: dict(calls=0, appts=0, ycalls=0, yappts=0, uniq=set(), va=0) for uid in ids}
+    for c in calls:
+        uid = c.get("userId")
+        if uid not in S or (c.get("isIncoming") and not CFG["count_incoming_calls"]): continue
+        ts = parse(c["created"])
+        if in_va_window(uid, ts): S[uid]["va"] += 1; continue
+        S[uid]["calls"] += 1
+        if c.get("personId"): S[uid]["uniq"].add(c["personId"])
+        if y0 <= ts.astimezone(TZ) < today0: S[uid]["ycalls"] += 1
+    seen = set()
+    for a in sorted(appts, key=lambda a: a["created"]):
+        uid = a.get("createdById")
+        if uid not in S or not a.get("start"): continue
+        ts = parse(a["created"]); v = in_va_window(uid, ts)
+        if v and v.get("also_exclude_appointments"): continue
+        lead = next((i.get("personId") for i in (a.get("invitees") or []) if i.get("personId")), None)
+        if lead is None or (uid, lead) in seen: continue
+        seen.add((uid, lead)); S[uid]["appts"] += 1
+        if y0 <= ts.astimezone(TZ) < today0: S[uid]["yappts"] += 1
+    rows = []
+    for uid, s in S.items():
+        n = DISPLAY.get(ids[uid], ids[uid]); db = lock["counts"].get(str(uid), 0); u = len(s["uniq"])
+        rows.append({"name": n, "initials": initials(n), "photo": PHOTOS.get(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
+                     "points": s["calls"] * PTS["call"] + s["appts"] * PTS["appointment"],
+                     "yesterday_points": s["ycalls"] * PTS["call"] + s["yappts"] * PTS["appointment"],
+                     "yesterday_calls": s["ycalls"], "yesterday_appointments": s["yappts"],
+                     "unique_called": u, "db_count": db, "pct_called": round(u / db, 4) if db else 0,
+                     "raffle": bool(db) and u / db >= CFG["raffle_threshold"], "excluded_va_calls": s["va"]})
+    tags = {}
+    for t in CFG["tags"]:
+        try: tags[t] = total(tags=t)
+        except Exception: tags[t] = None
+    return base_doc("LIVE", rows, {"db_lock": lock, "team": {"calls": sum(r["calls"] for r in rows), "appointments": sum(r["appointments"] for r in rows),
+                                                             "tags": tags, "raffle_tickets": sum(r["raffle"] for r in rows)}})
+
+if __name__ == "__main__":
+    if "--sample" in args or phase(NOW) == "pre":
+        write_json(sample()); print("challenge: SAMPLE data written"); sys.exit(0)
+    try:
+        doc = live(); write_json(doc); print("challenge: LIVE rows", len(doc["rows"]))
+    except Exception as e:
+        dep = deployed_copy()
+        if dep and dep.get("mode") == "LIVE": write_json(dep); print("challenge: FUB failed, kept deployed copy:", type(e).__name__)
+        else: print("challenge: FUB failed, nothing new written:", type(e).__name__)
+        sys.exit(0)

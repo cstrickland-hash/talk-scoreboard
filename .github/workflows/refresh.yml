@@ -29,6 +29,11 @@ jobs:
         env:
           FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
         run: python3 ci/refresh.py
+      - name: December Databank Challenge data (sample until Dec 7 HST)
+        continue-on-error: true
+        env:
+          FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
+        run: python3 ci/challenge.py
       - name: Decide whether to deploy
         id: gate
         run: |
@@ -60,7 +65,7 @@ jobs:
           if event == "schedule":
               deploy = False
               reason = "unchanged"
-              for path in ("data/leaderboard.json", "data/activity.json"):
+              for path in ("data/leaderboard.json", "data/activity.json", "challenge/data/challenge.json"):
                   old, new = load_head(path), load_work(path)
                   if old is None or norm(old) != norm(new):
                       deploy = True
@@ -74,7 +79,7 @@ jobs:
         if: steps.gate.outputs.deploy == 'true'
         run: |
           mkdir _site
-          cp -r index.html app.js style.css brand.css workshops.js .nojekyll fonts cards assets data _site/
+          cp -r index.html app.js style.css brand.css workshops.js .nojekyll fonts cards assets data challenge _site/
       - uses: actions/configure-pages@v5
         if: steps.gate.outputs.deploy == 'true'
       - uses: actions/upload-pages-artifact@v3
