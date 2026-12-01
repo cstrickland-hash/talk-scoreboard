@@ -54,6 +54,15 @@ for k, r in enumerate(rows):
             f'<td align="right" style="padding:9px 6px;{S}color:#2a7a4f;font-size:13px">{("+" + fmt(r["yesterday_points"])) if r.get("yesterday_points") else "·"}</td>'
             f'<td align="right" style="padding:9px 6px;{S}color:#8a6d12;font-size:13px;font-weight:bold">{"🎟️" if r.get("raffle") else str(pc) + "%"}</td></tr>')
 mover = max(rows, key=lambda r: r.get("yesterday_points") or 0) if rows else None
+ros = [r for r in d.get("roster", [])]
+cells = ""
+for k, r in enumerate(ros):
+    if k and k % 8 == 0: cells += "</tr><tr>"
+    cells += (f'<td width="12.5%" align="center" valign="top" style="padding:6px 2px">{avatar(r, 52, k)}'
+              f'<div style="{S}font-size:10px;line-height:1.2;color:{PINE};margin-top:4px">{e(r["name"].split()[0])}</div></td>')
+nice = (f'<tr><td style="padding:18px 18px 0"><div style="{F}font-size:22px;font-weight:bold;color:{PINE}">On the Nice List this year</div>'
+        f'<div style="{S}font-size:12px;color:{MUTED}">Everyone in the challenge, Santa hats on 🎅</div>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:6px"><tr>{cells}</tr></table></td></tr>') if ros else ""
 movertxt = (f'<b>{e(mover["name"])}</b> led yesterday with <b>+{fmt(mover["yesterday_points"])} pts</b> '
             f'({fmt(mover["yesterday_calls"])} calls, {fmt(mover["yesterday_appointments"])} appts).') if mover and mover.get("yesterday_points") else "Fresh board. Every dial counts from here."
 ribbon = ""
@@ -97,6 +106,7 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
  <td width="33%" align="center" style="background:#FBF3DA;border:2px solid {GOLD};border-radius:12px;padding:10px"><div style="{F}font-size:24px;font-weight:bold;color:#7d6312">{fmt(tags.get("2027-Maybe"))}</div><div style="{S}font-size:12px;color:#7d6312">2027-Maybe</div></td>
  <td width="33%" align="center" style="background:#F8E4E4;border:2px solid {RED};border-radius:12px;padding:10px"><div style="{F}font-size:24px;font-weight:bold;color:#8E1C23">{fmt(tags.get("2027-No"))}</div><div style="{S}font-size:12px;color:#8E1C23">2027-No</div></td>
 </tr></table><div style="{S}font-size:13px;color:{MUTED};text-align:center;margin-top:6px">Brokerage total: {fmt(team.get("calls"))} calls · {fmt(team.get("appointments"))} appointments · {fmt(team.get("raffle_tickets"))} raffle tickets</div></td></tr>
+{nice}
 <tr><td style="padding:16px 18px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
  <td valign="middle" style="padding-right:10px"><div style="background:#fff;border:2px solid #4b6b1f;border-radius:14px;padding:10px 12px;{F}font-style:italic;font-weight:bold;font-size:15px;color:#3b5216">The Holiday Grump says: “Bah! Nobody calls their WHOLE database in two weeks.” Prove him wrong today. 📞</div></td>
  <td width="96" valign="middle"><img src="{PAGE}img/grump.png" width="96" alt="The Holiday Grump" style="display:block;width:96px;height:auto"></td>
