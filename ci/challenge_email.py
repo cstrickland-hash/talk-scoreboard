@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the daily December Databank Challenge leaderboard email (HTML + plain text) from challenge/data/challenge.json.
+"""Builds the daily 13 Days of Christmas (December 7-20 challenge) leaderboard email (HTML + plain text) from challenge/data/challenge.json.
 Usage: python3 ci/challenge_email.py [--json path] [--out dir] [--practice]
 Writes <out>/latest.html, <out>/latest.txt, <out>/latest-subject.txt. Sends nothing."""
 import html, json, os, sys
@@ -35,10 +35,18 @@ def avatar(r, size):
                 f'style="width:{inner}px;height:{inner}px;border-radius:50%;background:{EM};color:{GOLD2};border:2px solid #fff;{F}font-size:{inner//3}px">{e(r["initials"])}</td></tr></table>')
     return (f'<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="padding:2px;border-radius:50%;background:{GOLD}">{core}</td></tr></table>')
 # advent day for the email date
-try: ADV = json.load(open(os.path.join(ROOT, "challenge", "data", "advent.json")))["days"]
-except Exception: ADV = []
-dnum = min(25, max(1, today.day)) if today.month == 12 else (1 if today.month == 11 else 25)
-adv = ADV[dnum - 1] if ADV else None
+# The 13 Days of Christmas: Day 1 = Dec 7 ... Day 13 = Dec 19, Finale = Dec 20; before Dec 7 the teaser
+try: ADVJ = json.load(open(os.path.join(ROOT, "challenge", "data", "advent.json"))); ADV = ADVJ["days"]
+except Exception: ADVJ, ADV = {}, []
+_iso = today.isoformat() if hasattr(today, "isoformat") else str(today)
+if _iso < "2026-12-07" and ADVJ.get("teaser"):
+    t_ = ADVJ["teaser"]; adv = {"type": "Sneak peek", "title": t_["title"], "body": t_["body"], "quote": t_["quote"], "song": t_["song"], "label": "Sneak peek", "date": "2026-12-07"}
+    dlabel, dbig = "STARTS DEC 7", "7"
+else:
+    bn = 14 if _iso > "2026-12-20" else max(1, today.day - 6)
+    adv = ADV[bn - 1] if ADV else None
+    dlabel, dbig = ("BONUS", "Finale") if bn > 13 else ("DAY", str(bn))
+dnum = (adv or {}).get("label", "")
 pod = ""
 for i in (1, 0, 2):
     if i >= len(rows): continue
@@ -74,7 +82,7 @@ villain = ""
 if adv:
     v = adv["quote"]; s_ = adv["song"]
     villain = (f'<tr><td style="background:{EM};padding:30px 30px;text-align:center">'
-               f'<div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">CHRISTMAS QUOTE OF THE DAY · DEC {dnum}</div>'
+               f'<div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">CHRISTMAS QUOTE OF THE DAY · {e(dnum.upper())}</div>'
                f'<div style="{F}font-size:26px;font-style:italic;color:#FBF3E0;margin-top:14px;line-height:1.25">“{e(v["line"])}”</div>'
                f'<div style="{S}font-size:12px;letter-spacing:1.6px;color:{GOLD2};margin-top:12px">— {e(v["character"]).upper()}, <i>{e(v["from"])}</i> (sort of)</div>'
                f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:14px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div>'
@@ -83,22 +91,22 @@ if adv:
     if extra == "leader" and rows: body += f' Right now that is <b>{e(rows[0]["name"])}</b>.'
     if extra.startswith("A:"): body += f'<br><span style="color:{MUTED};font-size:12px">Answer on the live page.</span>'
     advtile = (f'<tr><td style="padding:26px 26px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {LINE};background:#fff"><tr>'
-               f'<td width="86" align="center" valign="middle" style="background:{PAPER};border-right:1px solid {LINE};padding:16px 6px"><div style="{S}font-size:9px;letter-spacing:2px;color:{GOLD}">DEC</div><div style="{F}font-size:40px;color:{EM};line-height:1">{dnum}</div></td>'
-               f'<td valign="middle" style="padding:16px 18px"><div style="{S}font-size:9.5px;letter-spacing:2.2px;color:{GOLD}">ADVENT · {e(adv["type"].upper())}</div>'
+               f'<td width="86" align="center" valign="middle" style="background:{PAPER};border-right:1px solid {LINE};padding:16px 6px"><div style="{S}font-size:9px;letter-spacing:2px;color:{GOLD}">{dlabel}</div><div style="{F}font-size:{26 if len(dbig)>2 else 40}px;color:{EM};line-height:1">{e(dbig)}</div></td>'
+               f'<td valign="middle" style="padding:16px 18px"><div style="{S}font-size:9.5px;letter-spacing:2.2px;color:{GOLD}">TODAY&#8217;S BOX · {e(adv["type"].upper())}</div>'
                f'<div style="{F}font-size:21px;color:{EM};margin-top:4px">{e(adv["title"])}</div><div style="{S}font-size:13px;color:{INK};margin-top:6px;line-height:1.5">{body}</div></td></tr></table></td></tr>')
 else:
     advtile = ""
 prz = "".join(f'<td width="33%" valign="top" style="padding:0 5px"><img src="{PAGE}img/prizes/{f}" width="180" alt="" style="display:block;width:100%;max-width:180px;height:auto;border:1px solid {LINE}"><div style="{S}font-size:9px;letter-spacing:2px;color:{GOLD};margin-top:8px">{p}</div><div style="{F}font-size:16px;color:{EM};line-height:1.15;margin-top:2px">{t}</div></td>'
               for f, p, t in [("hilton.jpg", "FIRST", "A night at the Hilton Waikiki"), ("sunset-sail.jpg", "SECOND", "Sunset cruise for two"), ("printing.jpg", "THIRD", "Three months of free printing")])
-html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>December Databank Challenge</title></head>
+html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The 13 Days of Christmas</title></head>
 <body style="margin:0;padding:0;background:{IVORY}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{IVORY}"><tr><td align="center" style="padding:20px 8px">
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#fff;border:1px solid {LINE}">
 <tr><td style="background:{EM};padding:0;text-align:center"><img src="{PAGE}img/garland-email.jpg" width="640" alt="" style="display:block;width:100%;height:auto"></td></tr>
 <tr><td style="background:{EM};text-align:center;padding:4px 24px 30px">
  <div style="{S}font-size:10.5px;letter-spacing:3.2px;color:{GOLD2}">TALK REALTY · {e(daytxt.upper())}</div>
- <div style="{F}font-size:40px;line-height:1.05;color:#FBF3E0;margin-top:12px">The December <i style="color:{GOLD2}">Databank</i> Challenge</div>
- <div style="{S}font-size:11.5px;letter-spacing:2.4px;color:{GOLD2};margin-top:12px">DECEMBER 7 – 20, 2026 · DAILY LEADERBOARD</div>
+ <div style="{F}font-size:40px;line-height:1.05;color:#FBF3E0;margin-top:12px">The 13 Days of <i style="color:{GOLD2}">Christmas</i></div>
+ <div style="{S}font-size:11.5px;letter-spacing:2.4px;color:{GOLD2};margin-top:12px">DAY 1 DEC 7 · FINALE DEC 20, 2026 · DAILY LEADERBOARD</div>
 </td></tr>
 <tr><td style="background:{BUR};color:#FBF3E0;{S}font-size:13.5px;text-align:center;padding:12px 18px;border-top:1px solid {GOLD};border-bottom:1px solid {GOLD}"><span style="color:{GOLD2}">&#10022;</span> <b style="color:#F1E3C2">Good morning.</b> {e(reminder)}</td></tr>
 {ribbon}
@@ -127,10 +135,10 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 </td></tr>
 </table></td></tr></table></body></html>'''
 
-txt = [f"December Databank Challenge · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else ""), "Good morning. " + reminder, ""]
+txt = [f"The 13 Days of Christmas · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else ""), "Good morning. " + reminder, ""]
 for r in rows: txt.append(f'{r["rank"]}. {r["name"]}: {fmt(r["points"])} pts ({fmt(r["calls"])} calls, {fmt(r["appointments"])} appts){" · raffle ticket" if r.get("raffle") else ""}')
 txt += ["", "Live leaderboard: " + PAGE, "", "Know who's ready to move. Build stronger relationships. Happy dialing & Mele Kalikimaka!"]
-subj = ("PRACTICE - " if PRACTICE else "") + f"December Databank Challenge leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")
+subj = ("PRACTICE - " if PRACTICE else "") + f"The 13 Days of Christmas leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")
 os.makedirs(OUTD, exist_ok=True)
 open(os.path.join(OUTD, "latest.html"), "w").write(html_out)
 open(os.path.join(OUTD, "latest.txt"), "w").write("\n".join(txt))

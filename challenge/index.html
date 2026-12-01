@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The December Databank Challenge | Talk Realty</title>
+<title>The 13 Days of Christmas | Talk Realty</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="description" content="Talk Realty December Databank Challenge, Dec 7 to 20, 2026. Leaderboard, prizes and a 25-day advent calendar.">
+<meta name="description" content="Talk Realty: The 13 Days of Christmas, Dec 7 to 20, 2026. Leaderboard, prizes and a daily box.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -203,6 +203,9 @@ h1{font-size:clamp(40px,6vw,74px)}
 .qarch button{margin-top:8px;background:none;border:0;color:var(--gold2);font:500 11px Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;padding:0;text-decoration:underline}
 .qarch .lk{background:transparent;border:1px dashed var(--line);color:var(--muted);display:grid;place-items:center;min-height:90px;font:500 22px "Cormorant Garamond",serif}
 @media (max-width:640px){#opener .card{padding:48px 22px 34px}#opener .og{margin-top:-24px}}
+#opener .ocount{display:inline-flex;margin-top:20px;border:1px solid rgba(216,191,138,.45)}#opener .ocount div{padding:10px 18px;min-width:78px;border-right:1px solid rgba(216,191,138,.25)}#opener .ocount div:last-child{border-right:0}
+#opener .ocount b{display:block;font:500 34px/1 "Cormorant Garamond",serif;color:#FBF3E0}#opener .ocount span{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.tile .n small{display:block;font:600 9px Inter;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
 </style>
 </head>
 <body>
@@ -211,26 +214,26 @@ h1{font-size:clamp(40px,6vw,74px)}
  <div class="card">
   <img class="og" src="img/garland.webp" alt="" aria-hidden="true">
   <div class="eyebrow" id="oday">Christmas Quote of the Day</div>
-  <p class="line" id="oline"></p>
+  <div class="ocount" id="ocount" hidden></div><p class="line" id="oline"></p>
   <div class="who" id="owho"></div>
   <button class="go" type="button" id="ogo">&#9835;&nbsp; Open today's box</button>
   <div class="alt"><button type="button" id="oclip" hidden>Watch the scene</button><button type="button" id="oolaf" hidden>Olaf clip</button><button type="button" id="oskip">Straight to the scoreboard</button></div>
  </div>
- <div class="fine">The December Databank Challenge &middot; Talk Realty</div>
+ <div class="fine">The 13 Days of Christmas &middot; Talk Realty</div>
 </div>
 
 <nav><div class="wrap">
  <a class="logo" href="#top"><svg viewBox="0 0 120 100" fill="none" aria-hidden="true"><path d="M18 12h84a14 14 0 0 1 14 14v40a14 14 0 0 1-14 14H68l-12 16-4-16H18A14 14 0 0 1 4 66V26A14 14 0 0 1 18 12Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><text x="60" y="60" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-style="italic" fill="currentColor">talk.</text></svg>Talk Realty</a>
- <div class="navlinks"><a href="#prizes">Prizes</a><a href="#board">Leaderboard</a><a href="#extras" id="advlink">Advent calendar</a></div>
+ <div class="navlinks"><a href="#prizes">Prizes</a><a href="#board">Leaderboard</a><a href="#extras" id="advlink">All 13 boxes</a></div>
  <button id="music" type="button" aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><span class="lbl" id="mlabel">Play music</span></button>
 </div></nav>
 <header id="top">
  <img class="garland" src="img/garland.webp" alt="" aria-hidden="true">
  <div class="wrap">
   <div class="eyebrow">Talk Realty presents</div>
-  <h1>The December<br><em>Databank</em> Challenge</h1>
+  <h1>The 13 Days<br>of <em>Christmas</em></h1>
   <div class="rule"><i></i></div>
-  <div class="dates">December 7 &ndash; 20, 2026 &nbsp;&middot;&nbsp; Mele Kalikimaka</div>
+  <div class="dates">Day 1 is December 7 &nbsp;&middot;&nbsp; Finale December 20, 2026</div>
   <div class="count" aria-live="polite"><div><b id="cd">0</b><span>Days</span></div><div><b id="ch">00</b><span>Hours</span></div><div><b id="cm">00</b><span>Minutes</span></div><div><b id="cs">00</b><span>Seconds</span></div></div>
   <div class="countlabel" id="countlabel"></div>
  </div>
@@ -258,9 +261,9 @@ h1{font-size:clamp(40px,6vw,74px)}
  <div class="updated" id="updated"></div>
 </div></section>
 
-<details class="extras" id="extras"><summary><span>+</span>&nbsp; Advent calendar, quote archive &amp; the nice list</summary>
+<details class="extras" id="extras"><summary><span>+</span>&nbsp; All 13 boxes + the Finale, quote archive &amp; the nice list</summary>
 <section id="advent"><div class="wrap">
- <div class="sec-head"><div class="eyebrow">25 days of Christmas</div><h2>The Advent Calendar</h2><div class="rule"><i></i></div><p>A new door opens every day at midnight HST: bonus challenges, call scripts, market notes, mini-prizes, spotlights and trivia, each with its own song.</p></div>
+ <div class="sec-head"><div class="eyebrow">Dec 7 &ndash; 20</div><h2>The 13 Boxes</h2><div class="rule"><i></i></div><p>One box opens every day at midnight HST, Day 1 on December 7 through Day 13 on December 19, plus the Finale on December 20. Each has a surprise, a quote and a song.</p></div>
  <div class="advent" id="cal"></div>
  <div class="player">
   <div class="yt"><div id="yt"></div></div>
@@ -302,8 +305,9 @@ var qs=new URLSearchParams(location.search);if(qs.get('data'))DATA=qs.get('data'
 var START=new Date('2026-12-07T00:00:00-10:00'),END=new Date('2026-12-20T23:59:59-10:00');
 function hstDate(d){return d.toLocaleDateString('en-CA',{timeZone:'Pacific/Honolulu'})}
 var TODAY=qs.get('today')||hstDate(new Date()); // ?today=2026-12-13 previews a date
-var tparts=TODAY.split('-'),TDAY=(tparts[0]==='2026'&&tparts[1]==='12')?+tparts[2]:(TODAY<'2026-12-01'?0:99);
-var CUR=Math.min(25,Math.max(1,TDAY));
+var NB=14,TDAY=TODAY<'2026-12-07'?0:(TODAY>'2026-12-20'?NB:(+TODAY.slice(8)-6)); // box number open today: Day 1 = Dec 7 ... 14 = Finale Dec 20
+var CUR=Math.min(NB,Math.max(1,TDAY));
+function dlab(d){return d.label+' \u00b7 Dec '+(+d.date.slice(8))}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
 function fmt(n){return (n||0).toLocaleString('en-US')}
 function pad(n){return n<10?'0'+n:n}
@@ -344,7 +348,7 @@ function removeG(){GEV.forEach(function(e){removeEventListener(e,gesture,{captur
 mb.addEventListener('click',function(e){e.stopPropagation();if(playing()){muted=true;try{localStorage.setItem('ddcMute','1')}catch(_){}stopSound(true)}else{muted=false;try{localStorage.removeItem('ddcMute')}catch(_){}if(ended&&!useFallback&&ytOK)yt.seekTo(0,true);startSound()}});
 document.getElementById('npbtn').addEventListener('click',function(e){e.stopPropagation();mb.click()});
 document.getElementById('nptoday').addEventListener('click',function(e){e.stopPropagation();loadDay(CUR,true)});
-function showSong(d){var s=d.song;curSong=d;document.getElementById('npday').textContent=(d.day===CUR?'Today\u2019s song':'Song for')+' \u00b7 December '+d.day;document.getElementById('nptitle').textContent=s.title;document.getElementById('npartist').textContent=s.artist;
+function showSong(d){var s=d.song;curSong=d;document.getElementById('npday').textContent=(d.day===CUR&&TDAY?'Today\u2019s song':'Song for')+' \u00b7 '+dlab(d);document.getElementById('nptitle').textContent=s.title;document.getElementById('npartist').textContent=s.artist;
  document.getElementById('npnote').textContent=(s.note?s.note+' ':'')+(useFallback?'YouTube could not load here, so a Creative Commons track is playing instead.':'Official YouTube upload.');document.getElementById('nptoday').hidden=d.day===CUR}
 function loadDay(n,play){var d=ADVD[n-1];if(!d)return;showSong(d);ended=false;
  if(ytOK&&!useFallback){if(play&&!muted){yt.loadVideoById(d.song.youtube);yt.unMute();yt.setVolume(0);setTimeout(function(){if(playing()){started=true;fadeTo(80,1500);setBtn(true)}},900)}else yt.cueVideoById(d.song.youtube)}
@@ -367,14 +371,14 @@ var LB={rows:[],team:{}};
 function dyn(d){if(d.extra==='leader'&&LB.rows[0])return ' Right now that is <b>'+esc(LB.rows[0].name)+'</b> with '+fmt(LB.rows[0].points)+' points.';
  if(d.extra==='appts'&&LB.rows.length){var m=LB.rows.slice().sort(function(a,b){return b.appointments-a.appointments})[0];return ' Right now that is <b>'+esc(m.name)+'</b> with '+fmt(m.appointments)+' appointments.'}
  if(d.extra==='team')return ' The team logged <b>'+fmt(LB.team.calls)+'</b> calls and <b>'+fmt(LB.team.appointments)+'</b> appointments.';return ''}
-function openDay(n,fromOpener){var d=ADVD[n-1];if(!d||n>Math.max(TDAY,CUR))return;var g=document.getElementById('dlg');if(fromOpener)g.dataset.fromOpener='1';document.getElementById('dnext').textContent=fromOpener?'On to the scoreboard':'Close';
- document.getElementById('dty').textContent='December '+n+' \u00b7 '+d.type;document.getElementById('dtt').textContent=d.title;document.getElementById('dbody').innerHTML=esc(d.body)+dyn(d);
+function openDay(n,fromOpener){var d=ADVD[n-1];if(!d||n>TDAY)return;var g=document.getElementById('dlg');if(fromOpener)g.dataset.fromOpener='1';document.getElementById('dnext').textContent=fromOpener?'On to the scoreboard':'Close';
+ document.getElementById('dty').textContent=dlab(d)+' \u00b7 '+d.type;document.getElementById('dtt').textContent=d.title;document.getElementById('dbody').innerHTML=esc(d.body)+dyn(d);
  var a=document.getElementById('dans'),r=document.getElementById('drev'),isA=/^A:/.test(d.extra||'');a.hidden=true;r.hidden=!isA;a.textContent=isA?d.extra:'';r.onclick=function(){a.hidden=false;r.hidden=true};
  document.getElementById('dsg').innerHTML='Song of the day: <b>'+esc(d.song.title)+'</b>, '+esc(d.song.artist)+'<button type="button" id="dplay">Play</button>';
  document.getElementById('dplay').onclick=function(){muted=false;try{localStorage.removeItem('ddcMute')}catch(_){}loadDay(n,true)};
  g.showModal?g.showModal():g.setAttribute('open','')}
-function renderQuotes(){document.getElementById('qarch').innerHTML=ADVD.map(function(d){if(d.day>TDAY)return '<div class="lk" title="Opens Dec '+d.day+'">'+d.day+'</div>';var q=d.quote;
- return '<div><q>'+esc(q.line)+'</q><small>Dec '+d.day+' \u00b7 '+esc(q.character)+'</small>'+(q.clip?'<button type="button" data-d="'+d.day+'">Watch the scene</button>':'')+'</div>'}).join('');
+function renderQuotes(){document.getElementById('qarch').innerHTML=ADVD.map(function(d){if(d.day>TDAY)return '<div class="lk" title="Opens '+esc(dlab(d))+'">'+(d.day>13?'F':d.day)+'</div>';var q=d.quote;
+ return '<div><q>'+esc(q.line)+'</q><small>'+esc(dlab(d))+' \u00b7 '+esc(q.character)+'</small>'+(q.clip?'<button type="button" data-d="'+d.day+'">Watch the scene</button>':'')+'</div>'}).join('');
  document.getElementById('qarch').onclick=function(e){var t=e.target.closest('button');if(t)openScene(ADVD[+t.dataset.d-1].quote.clip)}}
 var scP=null,scResume=false;
 function openScene(cl){if(!cl)return;var g=document.getElementById('scene');scResume=window.ddcMusic&&ddcMusic.playing();if(scResume)ddcMusic.pause();
@@ -383,17 +387,19 @@ function openScene(cl){if(!cl)return;var g=document.getElementById('scene');scRe
 document.getElementById('sclose').onclick=function(){document.getElementById('scene').close()};
 document.getElementById('scene').addEventListener('close',function(){try{scP&&scP.stopVideo&&scP.stopVideo()}catch(_){}if(scResume&&window.ddcMusic)setTimeout(function(){ddcMusic.resume()},300)});
 function renderAdvent(){var h='';ADVD.forEach(function(d){var open=d.day<=TDAY,today=d.day===TDAY;
-  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+(open&&d.type==='Bonus challenge'?' ch':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open?esc(d.type):'')+'</span><span class="n">'+d.day+'</span><span class="tt">'+(open?esc(d.title):'Opens Dec '+d.day)+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';});
+  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+(open&&d.type==='Bonus challenge'?' ch':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open?esc(d.type):'')+'</span><span class="n"><small>'+(d.day>13?'Bonus':'Day')+'</small>'+(d.day>13?'Finale':d.day)+'</span><span class="tt">'+(open?esc(d.title):'Opens Dec '+(+d.date.slice(8)))+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';});
  var cal=document.getElementById('cal');cal.innerHTML=h;cal.onclick=function(e){var t=e.target.closest('.tile');if(t)openDay(+t.dataset.d)};
  renderQuotes();showSong(ADVD[CUR-1]);opener()}
-fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(a){ADVD=a.days;introClip=a.intro_clip;renderAdvent();if(qs.get('noyt'))return;
+fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(a){ADVD=a.days;introClip=a.intro_clip;TEASER=a.teaser;renderAdvent();if(qs.get('noyt'))return;
  var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=function(){goFallback();addG()};document.head.appendChild(s)}).catch(function(){});
 
 /* ---------- opener: quote of the day -> click (music) -> today's box -> scoreboard ---------- */
-var OPENED=false,introClip=null;
+var OPENED=false,introClip=null,TEASER=null;
 function opener(){var O=document.getElementById('opener'),f=qs.get('intro');if(OPENED)return;OPENED=true;if(f==='0')return;
- var d=ADVD[CUR-1],q=d.quote;
- document.getElementById('oday').textContent='Christmas Quote of the Day \u00b7 December '+CUR;
+ var tz=!TDAY&&TEASER,d=ADVD[CUR-1],q=tz?TEASER.quote:d.quote;
+ document.getElementById('oday').textContent=tz?'The 13 Days of Christmas \u00b7 Day 1 opens in':'Christmas Quote of the Day \u00b7 '+dlab(d);
+ if(tz){var oc_=document.getElementById('ocount');oc_.hidden=false;var tick=function(){var ms=Math.max(0,START-new Date()),D=Math.floor(ms/864e5),H=Math.floor(ms/36e5)%24,M=Math.floor(ms/6e4)%60,S=Math.floor(ms/1e3)%60;oc_.innerHTML='<div><b>'+D+'</b><span>Days</span></div><div><b>'+('0'+H).slice(-2)+'</b><span>Hours</span></div><div><b>'+('0'+M).slice(-2)+'</b><span>Min</span></div><div><b>'+('0'+S).slice(-2)+'</b><span>Sec</span></div>'};tick();setInterval(tick,1000);document.getElementById('ogo').innerHTML='&#9835;&nbsp; Open the sneak peek'}
+ else document.getElementById('ogo').innerHTML=d.day>13?'&#9835;&nbsp; Open the Finale box':'&#9835;&nbsp; Open Day '+d.day+'\u2019s box';
  document.getElementById('oline').textContent=q.line;
  document.getElementById('owho').innerHTML='\u2014 '+esc(q.character)+' &nbsp;<i>'+esc(q.from)+' (sort of)</i>';
  var oc=document.getElementById('oclip');oc.hidden=!q.clip;oc.onclick=function(e){e.stopPropagation();openScene(q.clip)};
@@ -401,7 +407,9 @@ function opener(){var O=document.getElementById('opener'),f=qs.get('intro');if(O
  O.hidden=false;document.documentElement.style.overflow='hidden';
  function close(){O.classList.add('out');document.documentElement.style.overflow='';document.body.classList.add('reveal');setTimeout(function(){O.hidden=true},950)}
  document.getElementById('oskip').onclick=function(e){e.stopPropagation();window.ddcGesture&&window.ddcGesture();close()};
- O.onclick=function(){window.ddcGesture&&window.ddcGesture();openDay(TDAY>=1?Math.min(TDAY,25):CUR,true);close()}}
+ O.onclick=function(){window.ddcGesture&&window.ddcGesture();if(tz)openTeaser();else openDay(TDAY,true);close()}}
+function openTeaser(){var g=document.getElementById('dlg');g.dataset.fromOpener='1';document.getElementById('dnext').textContent='On to the scoreboard';document.getElementById('dty').textContent='Sneak peek \u00b7 starts Monday, Dec 7';document.getElementById('dtt').textContent=TEASER.title;document.getElementById('dbody').textContent=TEASER.body;document.getElementById('dans').hidden=true;document.getElementById('drev').hidden=true;
+ document.getElementById('dsg').innerHTML='Song of the day: <b>'+esc(TEASER.song.title)+'</b>, '+esc(TEASER.song.artist);g.showModal?g.showModal():g.setAttribute('open','')}
 var dl=document.getElementById('dlg');document.getElementById('dnext').onclick=function(){dl.close()};
 dl.addEventListener('close',function(){if(dl.dataset.fromOpener){delete dl.dataset.fromOpener;var b=document.getElementById('board');window.scrollTo({top:Math.max(0,b.getBoundingClientRect().top+scrollY-90),behavior:'smooth'})}});
 document.getElementById('advlink').onclick=function(){document.getElementById('extras').open=true};
@@ -409,7 +417,7 @@ document.getElementById('advlink').onclick=function(){document.getElementById('e
 function render(d){LB=d;var sample=d.mode==='SAMPLE',sb=document.getElementById('sample');sb.hidden=!sample;
  if(sample)sb.firstChild.textContent=(d.sample_note||'Sample data.')+' Names and numbers below are placeholders.';
  var rm=document.getElementById('remind'),txt=d.reminder||'';rm.hidden=!txt;
- rm.innerHTML='<span class="tagicon">&#10022;</span>'+(TDAY>=8&&TDAY<=21?'<b>Good morning.</b> ':'<b>Every morning from Dec 8:</b> ')+esc(txt.replace(/^Morning reminder:\s*/i,'').replace(/^./,function(m){return m.toUpperCase()}));
+ rm.innerHTML='<span class="tagicon">&#10022;</span>'+(TODAY>='2026-12-08'&&TODAY<='2026-12-21'?'<b>Good morning.</b> ':'<b>Every morning from Dec 8:</b> ')+esc(txt.replace(/^Morning reminder:\s*/i,'').replace(/^./,function(m){return m.toUpperCase()}));
  var g=new Date(d.generated_at);document.getElementById('updated').textContent=(sample?'Sample data \u00b7 ':'')+'Updated '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
  var r=d.rows||[],p='';[1,0,2].forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><img class="orn" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' points</div><div class="meta">'+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appointments</div></div>'});
  document.getElementById('podium').innerHTML=p||'<p style="text-align:center;color:var(--muted)">No calls logged yet.</p>';
@@ -418,7 +426,7 @@ function render(d){LB=d;var sample=d.mode==='SAMPLE',sb=document.getElementById(
  document.getElementById('nice').innerHTML=(d.roster||[]).map(function(a){return '<div><span class="mini" style="display:block">'+av(a)+'</span>'+esc(a.name)+'</div>'}).join('');
  var t=d.team||{},tg=t.tags||{};document.getElementById('tCalls').textContent=fmt(t.calls);document.getElementById('tAppts').textContent=fmt(t.appointments);document.getElementById('tTix').textContent=fmt(t.raffle_tickets);
  document.getElementById('fine').textContent='Scoring: 2 points per outgoing call and 10 per appointment logged in Follow Up Boss, Dec 7 12:00 AM to Dec 20 11:59 PM HST. Appointments need a date and time and count once per lead. Calls placed by an assistant on an agent\u2019s line during their calling hours are left out. Database called = unique people called (by FUB contact), divided by the database count locked at kickoff.';
- if(!useFallback)document.getElementById('credit').textContent='Music: one official YouTube upload per advent day, played in the YouTube player. Character clips are official studio or rights-holder YouTube uploads, played in the YouTube player. Quotes are affectionate parodies.';
+ if(!useFallback)document.getElementById('credit').textContent='Music: one official YouTube upload per box, played in the YouTube player. Character clips are official studio or rights-holder YouTube uploads, played in the YouTube player. Quotes are affectionate parodies.';
 }
 function load(){fetch(DATA+(DATA.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(render).catch(function(){})}
 load();setInterval(load,60000);

@@ -1,20 +1,14 @@
 {
- "note": "Edit freely. [FILL IN] marks content that still needs a verified source or a decision. Tiles unlock at 12:00 AM HST on their date.",
+ "note": "The 13 Days of Christmas: Day 1 = Dec 7 through Day 13 = Dec 19, plus the Finale box on Dec 20. Edit freely. [FILL IN] marks content that still needs a verified source or a decision. Boxes unlock at 12:00 AM HST on their date.",
  "days": [
   {
    "day": 1,
-   "date": "2026-12-01",
-   "type": "Game plan",
-   "title": "Know your number",
-   "body": "The challenge starts Monday, Dec 7. Today, open FUB, filter People by Assigned To = you (leave out Trash), and write down the total. 80% of that number is your raffle target.",
+   "date": "2026-12-07",
+   "label": "Day 1",
+   "type": "Kickoff",
+   "title": "Kickoff day",
+   "body": "The board is live. Your raffle target is 80% of your database: open FUB, filter People by Assigned To = you (leave out Trash), and take 80% of that total. Proposed bonus: the first appointment set today earns a shout-out in tomorrow's email. [Confirm any point bonus with Devin before announcing; the scoreboard does not add bonus points automatically.]",
    "extra": "",
-   "song": {
-    "title": "Canon Rock",
-    "artist": "Sungha Jung",
-    "youtube": "VO3ZF92I-_I",
-    "note": "Christopher's pick: rock Canon in D (Pachelbel).",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
    "quote": {
     "character": "Buddy the Elf",
     "from": "Elf",
@@ -24,172 +18,23 @@
      "title": "Elf, official trailer",
      "channel": "Warner Bros. Entertainment"
     }
+   },
+   "song": {
+    "title": "Canon Rock",
+    "artist": "Sungha Jung",
+    "youtube": "VO3ZF92I-_I",
+    "note": "Christopher's pick: rock Canon in D (Pachelbel).",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   },
   {
    "day": 2,
-   "date": "2026-12-02",
+   "date": "2026-12-08",
+   "label": "Day 2",
    "type": "Script tip",
    "title": "The 2027 question",
    "body": "\"Hi [Name], it's [Agent] with Talk Realty. Quick holiday check-in: are you thinking about any real estate moves in 2027? Yes, maybe, or not this year?\" Then tag them 2027-Yes, 2027-Maybe or 2027-No.",
    "extra": "",
-   "song": {
-    "title": "Carol of the Bells",
-    "artist": "Lindsey Stirling",
-    "youtube": "EKkzbbLYPuI",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Clark Griswold",
-    "from": "National Lampoon's Christmas Vacation",
-    "line": "Nobody's leaving. Nobody's walking out on this fun, old-fashioned family database call.",
-    "clip": {
-     "youtube": "207sc3h7Mg8",
-     "title": "Christmas Vacation, Cousin Eddie arrives",
-     "channel": "Warner Bros."
-    }
-   }
-  },
-  {
-   "day": 3,
-   "date": "2026-12-03",
-   "type": "Trivia",
-   "title": "Mele Kalikimaka trivia",
-   "body": "Q: In what year did Bing Crosby and the Andrews Sisters record \"Mele Kalikimaka\"?",
-   "extra": "A: 1950.",
-   "song": {
-    "title": "Christmas Eve / Sarajevo 12/24",
-    "artist": "Trans-Siberian Orchestra",
-    "youtube": "2LbmhneqBnE",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Kevin McCallister",
-    "from": "Home Alone",
-    "line": "This is it. Don't get scared now. Hit dial.",
-    "clip": {
-     "youtube": "S7OWoc-j8qQ",
-     "title": "Home Alone, \"Thirsty for more?\"",
-     "channel": "Movieclips"
-    }
-   }
-  },
-  {
-   "day": 4,
-   "date": "2026-12-04",
-   "type": "Market stat",
-   "title": "Market stat of the day",
-   "body": "Oahu median single-family sales price, November 2026: [FILL IN from the Honolulu Board of REALTORS monthly report]. Use it as an opener: \"Did you see where prices landed this month?\"",
-   "extra": "",
-   "song": {
-    "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
-    "artist": "Mariah Carey",
-    "youtube": "aAkMkVFwAoo",
-    "note": "Christopher's pick",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "The Grinch",
-    "from": "How the Grinch Stole Christmas",
-    "line": "Maybe Christmas, he thought, doesn't come from a store. Maybe it comes from thirty calls before four.",
-    "clip": {
-     "youtube": "vjnqABgxfO0",
-     "title": "The Grinch, official trailer",
-     "channel": "Illumination"
-    }
-   }
-  },
-  {
-   "day": 5,
-   "date": "2026-12-05",
-   "type": "Game plan",
-   "title": "Block your power hours",
-   "body": "Put two calling blocks on your calendar for every weekday, Dec 7 to 20. Same time each day. Phone on, inbox off.",
-   "extra": "",
-   "song": {
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "youtube": "ZnDmmiiFSUU",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Rudolph",
-    "from": "Rudolph the Red-Nosed Reindeer",
-    "line": "Had a very shiny pipeline. And if you ever saw it, you would even say it glows.",
-    "clip": {
-     "youtube": "V87fsP5B05k",
-     "title": "Rudolph the Red-Nosed Reindeer",
-     "channel": "CBS"
-    }
-   }
-  },
-  {
-   "day": 6,
-   "date": "2026-12-06",
-   "type": "Mini-prize",
-   "title": "Early-bird mini-prize",
-   "body": "[FILL IN: mini-prize and rule, for example the first 5 agents to RSVP get a coffee card. Confirm with David or Devin before announcing.]",
-   "extra": "",
-   "song": {
-    "title": "Rockin' Around the Christmas Tree",
-    "artist": "Brenda Lee",
-    "youtube": "TFsZy9t-qDc",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Santa Claus",
-    "from": "Santa Claus Is Comin' to Town",
-    "line": "I'm making a list, calling it twice, gonna find out who's buying this spring.",
-    "clip": {
-     "youtube": "0ZgURwN2YZQ",
-     "title": "Santa Claus Is Comin' to Town, title song",
-     "channel": "WaterTower Music"
-    }
-   }
-  },
-  {
-   "day": 7,
-   "date": "2026-12-07",
-   "type": "Bonus challenge",
-   "title": "Kickoff day",
-   "body": "The board is live. Proposed bonus: first appointment set today earns a shout-out in tomorrow's email. [Confirm any point bonus with Devin before announcing; the scoreboard does not add bonus points automatically.]",
-   "extra": "",
-   "song": {
-    "title": "It's Beginning to Look a Lot Like Christmas",
-    "artist": "Michael Bublé",
-    "youtube": "QJ5DOWPGxwg",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Ralphie Parker",
-    "from": "A Christmas Story",
-    "line": "Only I didn't say \"Fudge.\" I said \"Follow up.\"",
-    "clip": {
-     "youtube": "AbFP0ay5vME",
-     "title": "A Christmas Story, the bully scene",
-     "channel": "Movieclips"
-    }
-   }
-  },
-  {
-   "day": 8,
-   "date": "2026-12-08",
-   "type": "Script tip",
-   "title": "The 20-second voicemail",
-   "body": "\"Hi [Name], it's [Agent] from Talk Realty. No agenda, just checking in before the holidays and sharing a quick market update. Call or text me back at [number]. Mele Kalikimaka!\"",
-   "extra": "",
-   "song": {
-    "title": "Last Christmas",
-    "artist": "Wham!",
-    "youtube": "E8gmARGvPlI",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
    "quote": {
     "character": "George Bailey",
     "from": "It's a Wonderful Life",
@@ -199,72 +44,75 @@
      "title": "It's a Wonderful Life, trailer",
      "channel": "Paramount Movies"
     }
+   },
+   "song": {
+    "title": "Carol of the Bells",
+    "artist": "Lindsey Stirling",
+    "youtube": "EKkzbbLYPuI",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   },
   {
-   "day": 9,
+   "day": 3,
    "date": "2026-12-09",
+   "label": "Day 3",
    "type": "Agent spotlight",
    "title": "Agent spotlight",
    "body": "Today's spotlight goes to the current #1 on the leaderboard. [FILL IN: a one-line shout-out from David.]",
    "extra": "leader",
-   "song": {
-    "title": "Feliz Navidad",
-    "artist": "José Feliciano",
-    "youtube": "N8NcQzMQN_U",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
    "quote": {
-    "character": "Cousin Eddie",
-    "from": "National Lampoon's Christmas Vacation",
-    "line": "I'm not looking for a handout, Clark. Just a callback.",
+    "character": "Kevin McCallister",
+    "from": "Home Alone",
+    "line": "This is it. Don't get scared now. Hit dial.",
     "clip": {
-     "youtube": "fKncYRJQRC8",
-     "title": "Christmas Vacation, Cousin Eddie and Snot",
+     "youtube": "S7OWoc-j8qQ",
+     "title": "Home Alone, \"Thirsty for more?\"",
      "channel": "Movieclips"
     }
+   },
+   "song": {
+    "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
+    "artist": "Mariah Carey",
+    "youtube": "aAkMkVFwAoo",
+    "note": "Christopher's pick",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   },
   {
-   "day": 10,
+   "day": 4,
    "date": "2026-12-10",
-   "type": "Trivia",
-   "title": "Tree trivia",
-   "body": "Q: Which country is credited with starting the Christmas tree tradition?",
-   "extra": "A: Germany.",
+   "label": "Day 4",
+   "type": "Script tip",
+   "title": "The 20-second voicemail",
+   "body": "\"Hi [Name], it's [Agent] from Talk Realty. No agenda, just checking in before the holidays and sharing a quick market update. Call or text me back at [number]. Mele Kalikimaka!\"",
+   "extra": "",
+   "quote": {
+    "character": "Clark Griswold",
+    "from": "National Lampoon's Christmas Vacation",
+    "line": "Nobody's leaving. Nobody's walking out on this fun, old-fashioned family database call.",
+    "clip": {
+     "youtube": "207sc3h7Mg8",
+     "title": "Christmas Vacation, Cousin Eddie arrives",
+     "channel": "Warner Bros."
+    }
+   },
    "song": {
-    "title": "Mele Kalikimaka",
-    "artist": "Bing Crosby & The Andrews Sisters",
-    "youtube": "FezVApPddqU",
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "youtube": "E8gmARGvPlI",
     "note": "",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Ebenezer Scrooge",
-    "from": "A Christmas Carol",
-    "line": "Bah, humbug! ...Fine. One more call.",
-    "clip": {
-     "youtube": "_fYOIO84eV4",
-     "title": "Disney's A Christmas Carol, trailer",
-     "channel": "Disney UK"
-    }
    }
   },
   {
-   "day": 11,
+   "day": 5,
    "date": "2026-12-11",
+   "label": "Day 5",
    "type": "Bonus challenge",
    "title": "Fifty by five",
    "body": "Proposed: log 50 outgoing calls in FUB before 5 PM HST today for an extra raffle entry. [Confirm with Devin before announcing.]",
    "extra": "",
-   "song": {
-    "title": "Linus and Lucy (A Charlie Brown Christmas)",
-    "artist": "Vince Guaraldi Trio",
-    "youtube": "x6zypc_LhnM",
-    "note": "Holiday movie theme",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
    "quote": {
     "character": "Hermey the Elf",
     "from": "Rudolph the Red-Nosed Reindeer",
@@ -274,47 +122,75 @@
      "title": "Rudolph the Red-Nosed Reindeer",
      "channel": "CBS"
     }
-   }
-  },
-  {
-   "day": 12,
-   "date": "2026-12-12",
-   "type": "Market stat",
-   "title": "Rates check",
-   "body": "30-year fixed mortgage rate this week: [FILL IN from Freddie Mac PMMS, published Thursdays]. Opener: \"Rates moved this week. Want me to run what that means for you?\"",
-   "extra": "",
-   "song": {
-    "title": "Somewhere in My Memory (Home Alone main title)",
-    "artist": "John Williams",
-    "youtube": "rQ0r-R0M0ZA",
-    "note": "Holiday movie theme",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    },
-   "quote": {
-    "character": "John McClane",
-    "from": "Die Hard",
-    "line": "Now I have a pipeline. Ho-ho-ho.",
-    "clip": {
-     "youtube": "L0CL__Tvp-o",
-     "title": "Die Hard, \"Ho ho ho\"",
-     "channel": "Movieclips"
-    }
+   "song": {
+    "title": "Christmas Eve / Sarajevo 12/24",
+    "artist": "Trans-Siberian Orchestra",
+    "youtube": "2LbmhneqBnE",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   },
   {
-   "day": 13,
+   "day": 6,
+   "date": "2026-12-12",
+   "label": "Day 6",
+   "type": "Trivia",
+   "title": "Mele Kalikimaka trivia",
+   "body": "Q: In what year did Bing Crosby and the Andrews Sisters record \"Mele Kalikimaka\"?",
+   "extra": "A: 1950.",
+   "quote": {
+    "character": "Rudolph",
+    "from": "Rudolph the Red-Nosed Reindeer",
+    "line": "Had a very shiny pipeline. And if you ever saw it, you would even say it glows.",
+    "clip": {
+     "youtube": "V87fsP5B05k",
+     "title": "Rudolph the Red-Nosed Reindeer",
+     "channel": "CBS"
+    }
+   },
+   "song": {
+    "title": "Mele Kalikimaka",
+    "artist": "Bing Crosby & The Andrews Sisters",
+    "youtube": "FezVApPddqU",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 7,
    "date": "2026-12-13",
+   "label": "Day 7",
    "type": "Script tip",
    "title": "The soft no",
    "body": "When they say \"not right now\": \"Totally fair. Would it be okay if I checked back in the spring? I'll send you a quick note if anything changes in your neighborhood.\" Then tag 2027-Maybe and set a task.",
    "extra": "",
+   "quote": {
+    "character": "The Grinch",
+    "from": "How the Grinch Stole Christmas",
+    "line": "Maybe Christmas, he thought, doesn't come from a store. Maybe it comes from thirty calls before four.",
+    "clip": {
+     "youtube": "vjnqABgxfO0",
+     "title": "The Grinch, official trailer",
+     "channel": "Illumination"
+    }
+   },
    "song": {
     "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
     "artist": "Tyler, The Creator",
     "youtube": "GAs67cRfmQI",
     "note": "Holiday movie theme",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
+   }
+  },
+  {
+   "day": 8,
+   "date": "2026-12-14",
+   "label": "Day 8",
+   "type": "Game plan",
+   "title": "Halfway check",
+   "body": "Day 8 of 13, and week two starts today. Check your bar on the leaderboard: unique contacts called divided by your database. 80% earns a raffle ticket.",
+   "extra": "",
    "quote": {
     "character": "Olaf",
     "from": "Frozen",
@@ -324,22 +200,75 @@
      "title": "Olaf's Frozen Adventure, official trailer",
      "channel": "Walt Disney Animation Studios"
     }
-   }
-  },
-  {
-   "day": 14,
-   "date": "2026-12-14",
-   "type": "Game plan",
-   "title": "Halfway check",
-   "body": "Week two starts today. Check your bar on the leaderboard: unique contacts called divided by your database. 80% earns a raffle ticket.",
-   "extra": "",
+   },
    "song": {
     "title": "Merry Christmas, Happy Holidays",
     "artist": "*NSYNC",
     "youtube": "wKj92352UAE",
     "note": "Christopher's pick. The link he sent (WiLzuBkjMTA) is actually a fan upload of Nick Jonas, Joy to the World, so this is *NSYNC's official upload of the song he named.",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 9,
+   "date": "2026-12-15",
+   "label": "Day 9",
+   "type": "Market stat",
+   "title": "Market check",
+   "body": "Oahu median single-family price for November: [FILL IN from the Honolulu Board of REALTORS report]. 30-year fixed this week: [FILL IN from Freddie Mac PMMS, published Thursdays]. Opener: \"Prices and rates both moved this month. Want me to run what that means for you?\"",
+   "extra": "",
+   "quote": {
+    "character": "Cousin Eddie",
+    "from": "National Lampoon's Christmas Vacation",
+    "line": "I'm not looking for a handout, Clark. Just a callback.",
+    "clip": {
+     "youtube": "fKncYRJQRC8",
+     "title": "Christmas Vacation, Cousin Eddie and Snot",
+     "channel": "Movieclips"
+    }
    },
+   "song": {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "youtube": "ZnDmmiiFSUU",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 10,
+   "date": "2026-12-16",
+   "label": "Day 10",
+   "type": "Mini-prize",
+   "title": "Mid-week mini-prize",
+   "body": "[FILL IN: mini-prize, for example lunch on David for today's most appointments set.]",
+   "extra": "",
+   "quote": {
+    "character": "Santa Claus",
+    "from": "Santa Claus Is Comin' to Town",
+    "line": "I'm making a list, calling it twice, gonna find out who's buying this spring.",
+    "clip": {
+     "youtube": "0ZgURwN2YZQ",
+     "title": "Santa Claus Is Comin' to Town, title song",
+     "channel": "WaterTower Music"
+    }
+   },
+   "song": {
+    "title": "Rockin' Around the Christmas Tree",
+    "artist": "Brenda Lee",
+    "youtube": "TFsZy9t-qDc",
+    "note": "",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+   }
+  },
+  {
+   "day": 11,
+   "date": "2026-12-17",
+   "label": "Day 11",
+   "type": "Script tip",
+   "title": "The referral ask",
+   "body": "\"Before I let you go, is there anyone in your circle thinking about buying or selling next year? I'd take great care of them.\"",
+   "extra": "",
    "quote": {
     "character": "Jack Skellington",
     "from": "The Nightmare Before Christmas",
@@ -349,157 +278,23 @@
      "title": "\"What's This?\" (official audio)",
      "channel": "DisneyMusicVEVO"
     }
-   }
-  },
-  {
-   "day": 15,
-   "date": "2026-12-15",
-   "type": "Trivia",
-   "title": "Twelve Days trivia",
-   "body": "Q: Add up every gift in all twelve verses of \"The Twelve Days of Christmas.\" How many?",
-   "extra": "A: 364.",
-   "song": {
-    "title": "Sleigh Ride",
-    "artist": "The Ronettes",
-    "youtube": "DkXIJe8CaIc",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    },
-   "quote": {
-    "character": "Linus van Pelt",
-    "from": "A Charlie Brown Christmas",
-    "line": "And that's what Christmas is all about, Charlie Brown: calling your sphere."
-   }
-  },
-  {
-   "day": 16,
-   "date": "2026-12-16",
-   "type": "Mini-prize",
-   "title": "Mid-week mini-prize",
-   "body": "[FILL IN: mini-prize, for example lunch on David for today's most appointments set.]",
-   "extra": "",
-   "song": {
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "Dean Martin",
-    "youtube": "Rnil5LyK_B0",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Frosty the Snowman",
-    "from": "Frosty the Snowman",
-    "line": "Happy Closing Day!"
-   }
-  },
-  {
-   "day": 17,
-   "date": "2026-12-17",
-   "type": "Script tip",
-   "title": "The referral ask",
-   "body": "\"Before I let you go, is there anyone in your circle thinking about buying or selling next year? I'd take great care of them.\"",
-   "extra": "",
-   "song": {
-    "title": "A Holly Jolly Christmas",
-    "artist": "Burl Ives",
-    "youtube": "e_AMTbO50vU",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "The Conductor",
-    "from": "The Polar Express",
-    "line": "It doesn't matter where the call goes. What matters is deciding to dial.",
-    "clip": {
-     "youtube": "f0oyHtZiJJs",
-     "title": "The Polar Express, trailer",
-     "channel": "Warner Bros. Entertainment"
-    }
-   }
-  },
-  {
-   "day": 18,
-   "date": "2026-12-18",
-   "type": "Agent spotlight",
-   "title": "Appointment spotlight",
-   "body": "Today's spotlight: the agent with the most appointments set so far.",
-   "extra": "appts",
-   "song": {
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
-    "youtube": "nlR0MkrRklg",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Cindy Lou Who",
-    "from": "How the Grinch Stole Christmas",
-    "line": "Santy Claus, why? Why haven't you called your database?"
-   }
-  },
-  {
-   "day": 19,
-   "date": "2026-12-19",
-   "type": "Market stat",
-   "title": "Inventory check",
-   "body": "Active Oahu listings and median days on market, November 2026: [FILL IN from the HBR report].",
-   "extra": "",
    "song": {
     "title": "Mistletoe",
     "artist": "Justin Bieber",
     "youtube": "LUjn3RpkcKY",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Gingy",
-    "from": "Shrek",
-    "line": "Not my pipeline! Anything but my pipeline!",
-    "clip": {
-     "youtube": "FpBJih02aYU",
-     "title": "Shrek, interrogating Gingy",
-     "channel": "Shrek (official)"
-    }
    }
   },
   {
-   "day": 20,
-   "date": "2026-12-20",
-   "type": "Bonus challenge",
-   "title": "Last call",
-   "body": "Final day. The board closes at 11:59 PM HST tonight. Every unique contact counts toward your 80%.",
-   "extra": "",
-   "song": {
-    "title": "Wizards in Winter",
-    "artist": "Trans-Siberian Orchestra",
-    "youtube": "pWBjl-jPcVM",
-    "note": "Final challenge day",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Buddy the Elf",
-    "from": "Elf",
-    "line": "Son of a nutcracker! You haven't called your sphere yet?",
-    "clip": {
-     "youtube": "44woSCKuu5E",
-     "title": "Elf, the funniest scenes",
-     "channel": "Movieclips"
-    }
-   }
-  },
-  {
-   "day": 21,
-   "date": "2026-12-21",
-   "type": "Holiday note",
-   "title": "Winners announced",
-   "body": "Winners are announced at 9 AM HST. 1st: one night at the Hilton Waikiki. 2nd: a sunset cruise for two. 3rd: free printing for 3 months. Raffle drawing for everyone who hit 80%.",
-   "extra": "",
-   "song": {
-    "title": "Believe (The Polar Express)",
-    "artist": "Josh Groban",
-    "youtube": "3Avycrez66o",
-    "note": "Holiday movie theme",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
+   "day": 12,
+   "date": "2026-12-18",
+   "label": "Day 12",
+   "type": "Agent spotlight",
+   "title": "Appointment spotlight",
+   "body": "Today's spotlight: the agent with the most appointments set so far.",
+   "extra": "appts",
    "quote": {
     "character": "Kevin McCallister",
     "from": "Home Alone 2",
@@ -509,72 +304,44 @@
      "title": "Home Alone, \"Thirsty for more?\"",
      "channel": "Movieclips"
     }
-   }
-  },
-  {
-   "day": 22,
-   "date": "2026-12-22",
-   "type": "Game plan",
-   "title": "Turn yeses into tasks",
-   "body": "Filter FUB by tag 2027-Yes and make sure every one of them has a follow-up task or action plan before the year ends.",
-   "extra": "",
+   },
    "song": {
     "title": "Hallelujah",
     "artist": "Pentatonix",
     "youtube": "LRP8d7hhpoQ",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Clark Griswold",
-    "from": "National Lampoon's Christmas Vacation",
-    "line": "The hap-hap-happiest Christmas since Bing Crosby tap-danced with Danny Kaye. Right after these thirty calls.",
-    "clip": {
-     "youtube": "207sc3h7Mg8",
-     "title": "Christmas Vacation, Cousin Eddie arrives",
-     "channel": "Warner Bros."
-    }
    }
   },
   {
-   "day": 23,
-   "date": "2026-12-23",
+   "day": 13,
+   "date": "2026-12-19",
+   "label": "Day 13",
    "type": "Trivia",
-   "title": "Grinch trivia",
-   "body": "Q: In the classic story, how many sizes did the Grinch's heart grow?",
-   "extra": "A: Three.",
-   "song": {
-    "title": "The Christmas Song",
-    "artist": "Nat King Cole",
-    "youtube": "wKhRnZZ0cJI",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
+   "title": "Twelve Days trivia",
+   "body": "Q: Add up every gift in all twelve verses of \"The Twelve Days of Christmas.\" How many? (We went one better with thirteen.)",
+   "extra": "A: 364.",
    "quote": {
-    "character": "Jack Frost",
-    "from": "Rise of the Guardians",
-    "line": "A snow day is just a call day with a better view.",
-    "clip": {
-     "youtube": "fYVAGoTb8w4",
-     "title": "Rise of the Guardians, origin of Jack Frost",
-     "channel": "Movieclips"
-    }
+    "character": "Linus van Pelt",
+    "from": "A Charlie Brown Christmas",
+    "line": "And that's what Christmas is all about, Charlie Brown: calling your sphere."
+   },
+   "song": {
+    "title": "Linus and Lucy (A Charlie Brown Christmas)",
+    "artist": "Vince Guaraldi Trio",
+    "youtube": "x6zypc_LhnM",
+    "note": "Holiday movie theme",
+    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   },
   {
-   "day": 24,
-   "date": "2026-12-24",
-   "type": "Holiday note",
-   "title": "Mele Kalikimaka",
-   "body": "Thank you for picking up the phone this month. From David, Devin, Amelia and Christopher: have a beautiful Christmas Eve.",
-   "extra": "",
-   "song": {
-    "title": "White Christmas",
-    "artist": "Bing Crosby",
-    "youtube": "v5ryZdpEHqM",
-    "note": "",
-    "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
+   "day": 14,
+   "date": "2026-12-20",
+   "label": "Finale",
+   "type": "Bonus box",
+   "title": "Last call",
+   "body": "Final day. The board closes at 11:59 PM HST tonight and every unique contact counts toward your 80%. Winners are announced tomorrow at 9 AM HST: 1st, a night at the Hilton Waikiki; 2nd, a sunset cruise for two; 3rd, three months of free printing; plus the raffle for everyone who hit 80%.",
+   "extra": "team",
    "quote": {
     "character": "The Grinch",
     "from": "How the Grinch Stole Christmas",
@@ -584,31 +351,13 @@
      "title": "The Grinch's heart grows three sizes",
      "channel": "Movieclips"
     }
-   }
-  },
-  {
-   "day": 25,
-   "date": "2026-12-25",
-   "type": "Holiday note",
-   "title": "Merry Christmas",
-   "body": "Team totals for the December Databank Challenge are on the board below. Rest up. 2027 is going to be a great year.",
-   "extra": "team",
+   },
    "song": {
     "title": "O Holy Night",
     "artist": "HomeTown",
     "youtube": "pUh7xDO-8bE",
     "note": "Christopher's pick",
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
-   },
-   "quote": {
-    "character": "Buddy the Elf",
-    "from": "Elf",
-    "line": "The best way to spread Christmas cheer is calling loud for all to hear.",
-    "clip": {
-     "youtube": "14o38xfHlXc",
-     "title": "Elf, official trailer",
-     "channel": "Warner Bros. Entertainment"
-    }
    }
   }
  ],
@@ -618,5 +367,26 @@
   "channel": "Walt Disney Animation Studios",
   "start": 3,
   "seconds": 22
+ },
+ "teaser": {
+  "title": "The 13 Days of Christmas",
+  "body": "Thirteen boxes, one a day, Dec 7 to 19, plus a Finale on Dec 20. Homework before Day 1: open FUB, filter People by Assigned To = you, and write down your total. 80% of it is your raffle target.",
+  "quote": {
+   "character": "Buddy the Elf",
+   "from": "Elf",
+   "line": "Santa's coming? I know him! I know him! ...and I'm calling my whole database.",
+   "clip": {
+    "youtube": "14o38xfHlXc",
+    "title": "Elf, official trailer",
+    "channel": "Warner Bros. Entertainment"
+   }
+  },
+  "song": {
+   "title": "Canon Rock",
+   "artist": "Sungha Jung",
+   "youtube": "VO3ZF92I-_I",
+   "note": "Christopher's pick: rock Canon in D (Pachelbel).",
+   "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
+  }
  }
 }
