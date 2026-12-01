@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:58:41Z",
+ "generated_at": "2026-12-01T10:15:30Z",
  "mode": "SAMPLE",
  "phase": "pre",
  "challenge": {
@@ -253,5 +253,217 @@
    "2027-No": 512
   },
   "raffle_tickets": 1
- }
+ },
+ "roster": [
+  {
+   "name": "Amelia Nowell",
+   "initials": "AN",
+   "photo": "challenge/img/agents/amelia-nowell.jpg"
+  },
+  {
+   "name": "Andrea Inman",
+   "initials": "AI",
+   "photo": "challenge/img/agents/andrea-inman.jpg"
+  },
+  {
+   "name": "Angel Tadeo",
+   "initials": "AT",
+   "photo": "challenge/img/agents/angel-tadeo.jpg"
+  },
+  {
+   "name": "Annie Chen",
+   "initials": "AC",
+   "photo": "challenge/img/agents/annie-chen.jpg"
+  },
+  {
+   "name": "Bonnie Walker",
+   "initials": "BW",
+   "photo": "challenge/img/agents/bonnie-walker.jpg"
+  },
+  {
+   "name": "Bruce Potter",
+   "initials": "BP",
+   "photo": "challenge/img/agents/bruce-potter.jpg"
+  },
+  {
+   "name": "Caixin Zhang",
+   "initials": "CZ",
+   "photo": "challenge/img/agents/cai-zhang.jpg"
+  },
+  {
+   "name": "Chad Snater",
+   "initials": "CS",
+   "photo": "challenge/img/agents/chad-snater.jpg"
+  },
+  {
+   "name": "Chris Finateri",
+   "initials": "CF",
+   "photo": "challenge/img/agents/chris-finateri.jpg"
+  },
+  {
+   "name": "Daniel Perea",
+   "initials": "HP",
+   "photo": "challenge/img/agents/daniel-perea.jpg"
+  },
+  {
+   "name": "Danielle Butler",
+   "initials": "DB",
+   "photo": "challenge/img/agents/danielle-butler.jpg"
+  },
+  {
+   "name": "David Hwang",
+   "initials": "DH",
+   "photo": "challenge/img/agents/david-hwang.jpg"
+  },
+  {
+   "name": "Denia Oingerang",
+   "initials": "DO",
+   "photo": "challenge/img/agents/denia-oingerang.jpg"
+  },
+  {
+   "name": "Devan Fenumiai",
+   "initials": "DF",
+   "photo": "challenge/img/agents/devan-ibias-fenumiai.jpg"
+  },
+  {
+   "name": "Devin Tryan",
+   "initials": "DT",
+   "photo": "challenge/img/agents/devin-tryan.jpg"
+  },
+  {
+   "name": "Dustin Kyle Dyer",
+   "initials": "DD",
+   "photo": "challenge/img/agents/dustin-dyer.jpg"
+  },
+  {
+   "name": "Ethan Hollandsworth",
+   "initials": "EH",
+   "photo": "challenge/img/agents/ethan-hollandsworth.jpg"
+  },
+  {
+   "name": "Florencia Ezcurra",
+   "initials": "FE",
+   "photo": "challenge/img/agents/florencia-ezcurra.jpg"
+  },
+  {
+   "name": "Jasmin Davis",
+   "initials": "JD",
+   "photo": "challenge/img/agents/jasmin-maria-davis.jpg"
+  },
+  {
+   "name": "Jeffrey Trimble",
+   "initials": "JT",
+   "photo": "challenge/img/agents/jeffrey-trimble.jpg"
+  },
+  {
+   "name": "Jennifer Brancieri",
+   "initials": "JB",
+   "photo": "challenge/img/agents/jennifer-ann-brancieri.jpg"
+  },
+  {
+   "name": "Joey Carter Jr.",
+   "initials": "JC",
+   "photo": "challenge/img/agents/joey-carter.jpg"
+  },
+  {
+   "name": "Kristina Lin",
+   "initials": "KL",
+   "photo": "challenge/img/agents/kristina-lin.jpg"
+  },
+  {
+   "name": "Liz Baird",
+   "initials": "LB",
+   "photo": "challenge/img/agents/liz-baird.jpg"
+  },
+  {
+   "name": "Matthew (Mateo) Ramirez",
+   "initials": "MR",
+   "photo": "challenge/img/agents/mateo-ramirez.jpg"
+  },
+  {
+   "name": "Molly Amai",
+   "initials": "MA",
+   "photo": "challenge/img/agents/molly-amai.jpg"
+  },
+  {
+   "name": "Montana Martinez",
+   "initials": "MM",
+   "photo": "challenge/img/agents/montana-martinez.jpg"
+  },
+  {
+   "name": "Preston Varley",
+   "initials": "PV",
+   "photo": "challenge/img/agents/preston-varley.jpg"
+  },
+  {
+   "name": "Sadie Leavitt",
+   "initials": "SL",
+   "photo": "challenge/img/agents/sadie-leavitt.jpg"
+  },
+  {
+   "name": "Shilo Garner",
+   "initials": "SG",
+   "photo": "challenge/img/agents/shilo-garner.jpg"
+  },
+  {
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "challenge/img/agents/sophia-cretu.jpg"
+  },
+  {
+   "name": "Tiffany Kekumu",
+   "initials": "TK",
+   "photo": "challenge/img/agents/tiffany-kekumu.jpg"
+  },
+  {
+   "name": "Tom Van",
+   "initials": "TV",
+   "photo": "challenge/img/agents/tom-van.jpg"
+  },
+  {
+   "name": "Tori Palmer",
+   "initials": "TP",
+   "photo": "challenge/img/agents/tori-palmer.jpg"
+  },
+  {
+   "name": "Tory Eborn",
+   "initials": "TE",
+   "photo": "challenge/img/agents/tory-eborn.jpg"
+  },
+  {
+   "name": "William Thompson",
+   "initials": "WT",
+   "photo": "challenge/img/agents/will-thompson.jpg"
+  },
+  {
+   "name": "Yanina Soto",
+   "initials": "YS",
+   "photo": "challenge/img/agents/yanina-soto.jpg"
+  },
+  {
+   "name": "Zain Zahid",
+   "initials": "ZZ",
+   "photo": "challenge/img/agents/zain-zahid.jpg"
+  },
+  {
+   "name": "Audrey Alessi",
+   "initials": "AA",
+   "photo": null
+  },
+  {
+   "name": "Faye Falcon",
+   "initials": "FF",
+   "photo": null
+  },
+  {
+   "name": "Kylah Gruspe",
+   "initials": "KG",
+   "photo": null
+  },
+  {
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": null
+  }
+ ]
 }

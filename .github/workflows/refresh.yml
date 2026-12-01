@@ -33,7 +33,7 @@ jobs:
         continue-on-error: true
         env:
           FUB_API_KEY: ${{ secrets.FUB_API_KEY }}
-        run: python3 ci/challenge.py
+        run: python3 ci/challenge.py && python3 ci/challenge_email.py --out challenge/email
       - name: Decide whether to deploy
         id: gate
         run: |

@@ -101,14 +101,61 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
 .fine{font-size:12px;color:var(--muted);line-height:1.5}
 footer{background:var(--pine);color:var(--cream);text-align:center;padding:30px 16px 40px;border-top:6px solid var(--gold)}
 footer .serif{font-size:22px;color:var(--gold2)}
-@media (max-width:760px){header{padding-top:64px}.orn{scale:.6}.cast{grid-template-columns:1fr 1fr 1fr;gap:8px}.who h3{font-size:15px}.who p{font-size:11px}.chip{font-size:9px;padding:2px 6px}.who.santa{grid-column:1/-1;max-width:300px;margin:0 auto}.prizes,.tl{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:10px 6px}.stat b{font-size:24px}.stat span{font-size:9px}.hide-sm{display:none}.pod .av{width:70px;height:70px;font-size:22px}.pod.p1 .av{width:88px;height:88px}.count div{min-width:60px;padding:8px}td,th{padding:7px 3px}table{font-size:13px}th{font-size:9px;letter-spacing:.04em}.mini{display:none}.person{font-size:13px}}
+
+.lights{position:absolute;left:0;right:0;bottom:16px;height:30px;display:flex;justify-content:space-around;pointer-events:none}
+.lights:before{content:"";position:absolute;left:0;right:0;top:4px;height:2px;background:#2b2b2b;border-radius:2px}
+.lights i{width:11px;height:18px;border-radius:50% 50% 45% 45%;margin-top:8px;position:relative;animation:twinkle 1.6s infinite}
+.lights i:before{content:"";position:absolute;top:-4px;left:2px;width:7px;height:5px;background:#444;border-radius:2px}
+.lights i:nth-child(4n+1){background:#ff4b4b;box-shadow:0 0 12px 3px rgba(255,75,75,.8)}
+.lights i:nth-child(4n+2){background:#ffd75e;box-shadow:0 0 12px 3px rgba(255,215,94,.8);animation-delay:.4s}
+.lights i:nth-child(4n+3){background:#36d07a;box-shadow:0 0 12px 3px rgba(54,208,122,.8);animation-delay:.8s}
+.lights i:nth-child(4n){background:#5eb8ff;box-shadow:0 0 12px 3px rgba(94,184,255,.8);animation-delay:1.2s}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+.who .pic{box-shadow:0 0 0 4px #fffdf6,0 0 0 8px var(--red)}
+.who:nth-child(odd) .pic{box-shadow:0 0 0 4px #fffdf6,0 0 0 8px #1d6b47}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hang{display:flex;flex-direction:column;align-items:center}
+.hang .str{width:2px;background:linear-gradient(var(--gold2),var(--gold))}
+.hang img.orn3d{display:block;transform-origin:50% 0;animation:swing 4s ease-in-out infinite;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25))}
+.p1 img.orn3d{width:150px}.p2 img.orn3d,.p3 img.orn3d{width:118px}
+.p2 img.orn3d{animation-delay:-1.3s}.p3 img.orn3d{animation-delay:-2.6s}
+.pod .av{border:0;box-shadow:0 0 0 4px #fffdf6,0 0 0 8px var(--gold);margin-top:14px}
+.p2 .av{box-shadow:0 0 0 4px #fffdf6,0 0 0 8px var(--red)}.p3 .av{box-shadow:0 0 0 4px #fffdf6,0 0 0 8px #1d6b47}
+.ball{position:relative;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-family:"Playfair Display",serif;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75) 0 6%,rgba(255,255,255,0) 18%),radial-gradient(circle at 50% 60%,#d63b42,#7d1218 75%)}
+.ball.g{background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75) 0 6%,rgba(255,255,255,0) 18%),radial-gradient(circle at 50% 60%,#2f9a63,#0b3d26 75%)}
+.ball.y{background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.8) 0 6%,rgba(255,255,255,0) 18%),radial-gradient(circle at 50% 60%,#f0cf5a,#94700f 75%)}
+.ball:before{content:"";position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:30%;height:16%;min-height:5px;background:linear-gradient(#f5dc85,#a8861f);border-radius:2px}
+.pod .av{background:none}.pod .av .ball{width:100%;height:100%;font-size:inherit}.pod .av .ball:before{display:none}.mini{background:none;overflow:visible}.mini img{border-radius:50%;box-shadow:0 0 0 2px #fffdf6,0 0 0 4px var(--red)}
+tr:nth-child(odd) .mini img{box-shadow:0 0 0 2px #fffdf6,0 0 0 4px #1d6b47}
+.mini .ball{width:34px;height:34px;font-size:12px}
+.rk img{width:30px;display:block}
+.nice{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:16px 10px;margin-top:8px}
+.nice div{text-align:center;font-size:12px;font-weight:600;color:var(--pine)}
+.nice img,.nice .ball{width:78px;height:78px;border-radius:50%;margin:0 auto 6px;display:block;object-fit:cover;box-shadow:0 0 0 3px #fffdf6,0 0 0 6px var(--red)}
+.nice div:nth-child(3n+2) img{box-shadow:0 0 0 3px #fffdf6,0 0 0 6px #1d6b47}.nice div:nth-child(3n) img{box-shadow:0 0 0 3px #fffdf6,0 0 0 6px var(--gold)}
+.nice .ball{font-size:24px;box-shadow:none}
+.grump{position:absolute;right:-16px;bottom:-6px;width:170px;transform:translateX(70%);animation:peek 14s ease-in-out infinite;z-index:3;pointer-events:none}
+.grump img{width:100%;display:block}
+.grump .gb{position:absolute;right:100%;top:6px;width:200px;background:#fff;border:2px solid #4b6b1f;border-radius:14px;padding:8px 10px;font:600 italic 14px/1.3 "Playfair Display",serif;color:#3b5216;opacity:0;animation:gbub 14s ease-in-out infinite}
+@keyframes peek{0%,12%{transform:translateX(75%)}22%,62%{transform:translateX(0)}72%,100%{transform:translateX(75%)}}
+@keyframes gbub{0%,24%{opacity:0}30%,58%{opacity:1}64%,100%{opacity:0}}
+.card.lb{overflow:hidden}
+.candy{height:10px;border-radius:99px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px);margin:4px 0 18px;opacity:.9}
+#music{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--red);color:#fff;border:2px solid var(--gold2);border-radius:999px;padding:11px 16px;font:700 14px "Inter Tight",sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#music.on{background:var(--pine)}
+#music .eq{display:inline-block;margin-right:6px}
+#music.on .eq{animation:bob 0.6s ease-in-out infinite}
+@media (max-width:760px){.hang .str{max-height:26px}.grump{width:110px}.grump .gb{width:150px;font-size:12px}.p1 img.orn3d{width:100px}.p2 img.orn3d,.p3 img.orn3d{width:80px}.nice{grid-template-columns:repeat(4,1fr)}.nice img,.nice .ball{width:62px;height:62px}header{padding-top:64px}.orn{scale:.6}.cast{grid-template-columns:1fr 1fr 1fr;gap:8px}.who h3{font-size:15px}.who p{font-size:11px}.chip{font-size:9px;padding:2px 6px}.who.santa{grid-column:1/-1;max-width:300px;margin:0 auto}.prizes,.tl{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:10px 6px}.stat b{font-size:24px}.stat span{font-size:9px}.hide-sm{display:none}.pod .av{width:70px;height:70px;font-size:22px}.pod.p1 .av{width:88px;height:88px}.count div{min-width:60px;padding:8px}td,th{padding:7px 3px}table{font-size:13px}th{font-size:9px;letter-spacing:.04em}.mini .ball,.mini img{width:28px;height:28px}.person{font-size:13px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}#snow{display:none}}
 </style>
 </head>
 <body>
 <canvas id="snow"></canvas>
+<audio id="bgm" src="audio/carol-of-the-bells-rock-alexander-nakarada.mp3" loop preload="none"></audio>
+<button id="music" type="button" aria-pressed="false"><span class="eq">🔔</span><span id="mlabel">Play Carol of the Bells</span></button>
 <header>
   <div class="ornaments" id="orns"></div>
+  <div class="lights" id="lights"></div>
   <svg class="sleigh" viewBox="0 0 340 90" aria-hidden="true">
     <g fill="#8B5A2B"><ellipse cx="40" cy="48" rx="20" ry="11"/><ellipse cx="100" cy="44" rx="20" ry="11"/></g>
     <g stroke="#8B5A2B" stroke-width="4" stroke-linecap="round"><path d="M28 56l-6 18M50 56l4 18M88 52l-6 18M110 52l4 18"/><path d="M58 40l8-14M118 36l8-14" stroke="#c9a227"/><path d="M60 26l-6-8M66 26l4-9M120 22l-6-8M126 22l4-9" stroke="#c9a227" stroke-width="3"/></g>
@@ -131,28 +178,36 @@ footer .serif{font-size:22px;color:var(--gold2)}
     <div class="cast">
       <div class="who santa">
         <div class="bubble">“Santa Claus wants you to have a great Christmas and a great business!”</div>
-        <div class="pic"><img src="img/david-santa.jpg" alt="Cartoon David as Santa"></div>
+        <div class="pic"><img src="img/david-santa-real.jpg" alt="David as Santa"></div>
         <h3>Santa David</h3><p>Head of the North Pole office</p>
       </div>
-      <div class="who"><div class="pic"><img src="img/devin-elf.jpg" alt="Cartoon Devin as an elf"></div><h3>Devin the Elf</h3><p>Challenge host · Dialing Department</p></div>
-      <div class="who"><div class="pic"><img src="img/amelia-elf.jpg" alt="Cartoon Amelia as an elf"></div><h3>Amelia the Elf</h3><p>Chief Gift Wrapper</p></div>
-      <div class="who"><div class="pic"><img src="img/christopher-reindeer.jpg" alt="Cartoon Christopher as a reindeer"></div><h3>Christopher</h3><p>Reindeer on duty</p><span class="chip">Cheering, not competing</span></div>
+      <div class="who"><div class="pic"><img src="img/devin-elf-real.jpg" alt="Devin as an elf"></div><h3>Devin the Elf</h3><p>Challenge host · Dialing Department</p></div>
+      <div class="who"><div class="pic"><img src="img/amelia-elf-real.jpg" alt="Amelia as an elf"></div><h3>Amelia the Elf</h3><p>Chief Gift Wrapper</p></div>
+      <div class="who"><div class="pic"><img src="img/christopher-reindeer-real.jpg" alt="Christopher as a reindeer"></div><h3>Christopher</h3><p>Reindeer on duty</p><span class="chip">Cheering, not competing</span></div>
     </div>
   </section>
 
   <section class="card">
     <h2>Top of the Nice List</h2>
     <p class="sub" id="updated">Updated every morning</p>
+    <div class="candy"></div>
     <div class="podium" id="podium"></div>
   </section>
 
-  <section class="card">
+  <section class="card lb">
+    <div class="grump"><div class="gb">“Bah! Nobody calls their WHOLE database in two weeks.” Prove me wrong.</div><img src="img/grump.png" alt="The Holiday Grump"></div>
     <h2>Full Leaderboard</h2>
     <p class="sub">2 pts per call logged in FUB · 10 pts per appointment set · Tiebreaker: most appointments</p>
     <div style="overflow-x:auto"><table>
       <thead><tr><th>#</th><th>Agent</th><th class="n">Calls</th><th class="n">Appts</th><th class="n">Points</th><th class="n hide-sm">Yesterday</th><th class="hide-sm">Database called</th><th class="n">Raffle</th></tr></thead>
       <tbody id="rows"></tbody>
     </table></div>
+  </section>
+
+  <section class="card">
+    <h2>On the Nice List this year</h2>
+    <p class="sub">Every agent in the challenge, Santa hats on. 🎅</p>
+    <div class="nice" id="nice"></div>
   </section>
 
   <section class="card">
@@ -196,17 +251,24 @@ footer .serif{font-size:22px;color:var(--gold2)}
   <div class="serif">Know who's ready to move. Build stronger relationships.</div>
   <div style="margin-top:6px">Happy dialing &amp; Mele Kalikimaka! 🎄</div>
   <div class="fine" style="color:#cfc6ad;margin-top:12px">Talk Realty · Numbers come from Follow Up Boss only</div>
+  <div class="fine" style="color:#cfc6ad;margin-top:6px">Music: Carol of the Bells (Rock Version) by Alexander Nakarada (<a style="color:#E6C766" href="https://creatorchords.com/music/carol-of-the-bells-rock-version/">creatorchords.com</a>), licensed under <a style="color:#E6C766" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
 </footer>
 <script>
 (function(){
 var BASE='https://cstrickland-hash.github.io/talk-scoreboard/';
 var DATA=(location.hostname.indexOf('github.io')>=0?'data/challenge.json':BASE+'challenge/data/challenge.json');
-var qs=new URLSearchParams(location.search);if(qs.get('data'))DATA=qs.get('data');
+var qs=new URLSearchParams(location.search);if(qs.get('data'))DATA=qs.get('data');if(qs.get('base'))BASE=qs.get('base');
 var START=new Date('2026-12-07T00:00:00-10:00'),END=new Date('2026-12-20T23:59:59-10:00');
 // ornaments
 var cols=['#B3262E','#C9A227','#E6C766','#2a6b52','#B3262E','#C9A227','#ffffff'],o=document.getElementById('orns'),h='';
 for(var i=0;i<11;i++){var x=4+i*9+Math.random()*3,l=20+Math.random()*60,s=18+Math.random()*16;h+='<div class="orn" style="left:'+x+'%;animation-delay:'+(-Math.random()*3)+'s"><i style="height:'+l+'px"></i><b style="width:'+s+'px;height:'+s+'px;background:'+cols[i%cols.length]+'"></b></div>'}
-o.innerHTML=h;
+o.innerHTML=h;var L='';for(var j=0;j<28;j++)L+='<i></i>';document.getElementById('lights').innerHTML=L;
+// music (CC BY 4.0, Alexander Nakarada). Browsers block sound until a click, so it starts on the first click unless muted.
+var au=document.getElementById('bgm'),mb=document.getElementById('music'),ml=document.getElementById('mlabel');au.volume=.45;
+function setM(on){mb.classList.toggle('on',on);mb.setAttribute('aria-pressed',on);ml.textContent=on?'Mute music':'Play Carol of the Bells'}
+function play(){au.play().then(function(){setM(true)}).catch(function(){})}
+mb.addEventListener('click',function(e){e.stopPropagation();if(au.paused){try{localStorage.removeItem('xmasMute')}catch(_){}play()}else{au.pause();setM(false);try{localStorage.setItem('xmasMute','1')}catch(_){}}});
+document.addEventListener('pointerdown',function f(){document.removeEventListener('pointerdown',f);var m;try{m=localStorage.getItem('xmasMute')}catch(_){}if(!m&&au.paused)play()},{once:true});
 // countdown
 function pad(n){return n<10?'0'+n:n}
 function tick(){var now=new Date(),t,lab;
@@ -222,17 +284,19 @@ for(var k=0;k<110;k++)fl.push({x:Math.random()*innerWidth,y:Math.random()*innerH
  fl.forEach(function(f){f.y+=f.v;f.w+=.01;f.x+=Math.sin(f.w)*.5;if(f.y>c.height){f.y=-5;f.x=Math.random()*c.width}x.beginPath();x.arc(f.x,f.y,f.r,0,6.28);x.fill()});requestAnimationFrame(loop)})();
 // data
 function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
-function av(r,cls){return r.photo?'<img src="'+BASE+esc(r.photo)+'" alt="">':esc(r.initials)}
+var BC=['','g','y'];function ball(r,i){return '<span class="ball '+BC[(i||0)%3]+'">'+esc(r.initials)+'</span>'}
+function av(r,i){return r.photo?'<img src="'+BASE+esc(r.photo)+'" alt="">':ball(r,i)}
 function fmt(n){return (n||0).toLocaleString('en-US')}
 function render(d){
  var sample=d.mode!=='LIVE';document.getElementById('sample').hidden=!sample;
  if(sample&&new Date()>=START){document.getElementById('sample').innerHTML='Live numbers are loading. This is still SAMPLE data.<small>Refresh in a few minutes.</small>'}
  var g=new Date(d.generated_at);document.getElementById('updated').textContent=(sample?'SAMPLE · ':'')+'Updated '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
  var r=d.rows||[],order=[1,0,2],hats=['🎅','🦌','🧝'],p='';
- order.forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><div class="hat">'+hats[i]+'</div><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' pts</div><div class="meta">'+fmt(a.calls)+' calls · '+fmt(a.appointments)+' appts</div><div class="step">'+(i+1)+'</div></div>'});
+ var strl=[70,30,10];order.forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod hang p'+(i+1)+'"><div class="str" style="height:'+strl[i]+'px"></div><img class="orn3d" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a,i)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' pts</div><div class="meta">'+fmt(a.calls)+' calls · '+fmt(a.appointments)+' appts</div></div>'});
  document.getElementById('podium').innerHTML=p||'<p class="sub">No calls logged yet. Be the first on the board!</p>';
  document.getElementById('rows').innerHTML=r.map(function(a){var pc=Math.min(100,Math.round((a.pct_called||0)*100));
-  return '<tr><td class="rk">'+a.rank+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="n hide-sm">'+(a.yesterday_points?'<span class="up">+'+fmt(a.yesterday_points)+'</span>':'·')+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i></div><small>'+pc+'% of '+fmt(a.db_count)+'</small></td><td class="n tix">'+(a.raffle?'🎟️':pc+'%')+'</td></tr>'}).join('');
+  return '<tr><td class="rk">'+(a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a,a.rank)+'</span>'+esc(a.name)+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="n hide-sm">'+(a.yesterday_points?'<span class="up">+'+fmt(a.yesterday_points)+'</span>':'·')+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i></div><small>'+pc+'% of '+fmt(a.db_count)+'</small></td><td class="n tix">'+(a.raffle?'🎟️':pc+'%')+'</td></tr>'}).join('');
+ document.getElementById('nice').innerHTML=(d.roster||[]).map(function(a,i){return '<div>'+(a.photo?'<img src="'+BASE+esc(a.photo)+'" alt="" loading="lazy">':ball(a,i))+esc(a.name)+'</div>'}).join('');
  var t=d.team||{},tg=t.tags||{};document.getElementById('tCalls').textContent=fmt(t.calls);document.getElementById('tAppts').textContent=fmt(t.appointments);document.getElementById('tTix').textContent=fmt(t.raffle_tickets);
  document.getElementById('tgY').textContent=tg['2027-Yes']==null?'·':fmt(tg['2027-Yes']);document.getElementById('tgM').textContent=tg['2027-Maybe']==null?'·':fmt(tg['2027-Maybe']);document.getElementById('tgN').textContent=tg['2027-No']==null?'·':fmt(tg['2027-No']);
  document.getElementById('fine').textContent='Scoring: outgoing calls and appointments logged in Follow Up Boss between Dec 7 12:00 AM and Dec 20 11:59 PM HST. Appointments need a date and time and count once per lead. Calls placed by a VA or assistant on an agent\'s line during their calling hours are left out. Database % uses the count locked at kickoff (contacts assigned in FUB, Trash excluded).'}

@@ -1,0 +1,66 @@
+# December Databank Challenge: daily leaderboard email (how to automate it)
+
+The leaderboard email is plain HTML with inline styles and table layout, so it works in Gmail, Outlook and phone mail apps. Every image is hosted on this site, so nothing needs to be attached.
+
+## Links
+- Example email (sample data): https://cstrickland-hash.github.io/talk-scoreboard/challenge/email-example.html
+- Today's email, rebuilt automatically every 30 minutes, 7 AM to 8 PM HST: https://cstrickland-hash.github.io/talk-scoreboard/challenge/email/latest.html
+- Today's subject line: https://cstrickland-hash.github.io/talk-scoreboard/challenge/email/latest-subject.txt
+- Plain text version: https://cstrickland-hash.github.io/talk-scoreboard/challenge/email/latest.txt
+- Raw numbers (JSON): https://cstrickland-hash.github.io/talk-scoreboard/challenge/data/challenge.json
+- Live page: https://cstrickland-hash.github.io/talk-scoreboard/challenge/
+
+Until Mon Dec 7 the numbers are SAMPLE data with fictional names, and the email says so in a red banner. From Dec 7 the same links carry live Follow Up Boss numbers.
+
+## Data fields (challenge.json)
+- `mode`: `SAMPLE` or `LIVE`. Only send when it says `LIVE`.
+- `generated_at`: when the numbers were pulled (UTC). Only send if it is from today.
+- `rows[]`: one per agent, already ranked. Each row has `rank`, `name`, `initials`, `photo` (path on this site, or null), `calls`, `appointments`, `points`, `yesterday_points`, `yesterday_calls`, `yesterday_appointments`, `unique_called`, `db_count` (locked Dec 7), `pct_called` (0 to 1), `raffle` (true at 80% or more).
+- `team`: `calls`, `appointments`, `raffle_tickets`, and `tags` with counts for `2027-Yes`, `2027-Maybe` and `2027-No`.
+- `roster[]`: everyone in the challenge, with `name` and holiday `photo`.
+
+If you build your own template, these are the spots to fill each day:
+- Day counter in the header (for example "Day 3 of 14")
+- "Updated" time
+- Top 3: ornament 1, 2 and 3 with name, points, calls and appointments
+- One table row per agent: rank, name, calls, appts, points, yesterday, raffle %
+- Tag totals and the brokerage totals line
+- "Led yesterday" line (the agent with the most `yesterday_points`)
+
+## Option A: Gmail with Google Apps Script (free, about 10 minutes)
+1. Go to script.google.com, signed in as the sender, and make a new project.
+2. Paste this in, putting the RSVP emails in BCC:
+
+```javascript
+function sendLeaderboard() {
+  var base = 'https://cstrickland-hash.github.io/talk-scoreboard/challenge/';
+  var t = '?t=' + Date.now();
+  var data = JSON.parse(UrlFetchApp.fetch(base + 'data/challenge.json' + t).getContentText());
+  if (data.mode !== 'LIVE') return;                         // never send sample numbers
+  var age = Date.now() - new Date(data.generated_at).getTime();
+  if (age > 3 * 3600 * 1000) return;                        // skip stale numbers
+  var html = UrlFetchApp.fetch(base + 'email/latest.html' + t).getContentText();
+  var subject = UrlFetchApp.fetch(base + 'email/latest-subject.txt' + t).getContentText();
+  GmailApp.sendEmail(Session.getActiveUser().getEmail(), subject,
+    'Open the live leaderboard: ' + base, {
+      htmlBody: html,
+      bcc: 'agent1@example.com, agent2@example.com'
+    });
+}
+```
+
+3. Under Triggers, add a time-driven trigger: Day timer, 7 AM to 8 AM. Set the project time zone to Pacific/Honolulu (Project Settings). The board refreshes at 7:00 AM HST.
+4. Run it once by hand to approve permissions. Remove the trigger after Dec 21.
+
+## Option B: Mailchimp
+1. Create an audience (or tag) of the RSVP'd agents.
+2. Create an email, choose Code your own, then Paste in code, and paste the HTML from `email/latest.html`.
+3. Send or schedule it. Each morning, replicate yesterday's campaign and paste the new HTML. To make it fully hands-off, use the Mailchimp Marketing API (`campaigns` plus `campaigns/{id}/content` with `html`) from a small daily script.
+
+## Option C: Follow Up Boss
+FUB email is built for leads, so Gmail or Mailchimp is usually easier for an agent list. If you still want FUB, open the leaderboard link in a browser, select all, copy, and paste it into a new FUB email. The layout may simplify, because FUB's editor does not keep every style.
+
+## Tips
+- Keep it under 100 KB so Gmail does not clip it. Today's file is about 25 KB.
+- Send one email a day, between 8 AM and 9 PM HST.
+- Use BCC for the agent list so addresses stay private.

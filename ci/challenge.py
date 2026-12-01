@@ -27,8 +27,20 @@ parse = lambda s: datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
 args = sys.argv[1:]
 NOW = datetime.now(UTC)
 if "--now" in args: NOW = datetime.fromisoformat(args[args.index("--now") + 1]).astimezone(UTC)
-try: PHOTOS = json.load(open(os.path.join(ROOT, "assets", "agents", "photos.json")))["photos"]
-except Exception: PHOTOS = {}
+try: _RAW = json.load(open(os.path.join(ROOT, "assets", "agents", "photos.json")))["photos"]
+except Exception: _RAW = {}
+def _holiday(rel):
+    base = os.path.basename(rel.split("?")[0]).rsplit(".", 1)[0]
+    h = "challenge/img/agents/" + base + ".jpg"
+    return h if os.path.exists(os.path.join(ROOT, h)) else rel
+PHOTOS = {n: _holiday(r) for n, r in _RAW.items()}  # holiday (Santa hat) versions of the real headshots
+def photo_for(n):
+    if n in PHOTOS: return PHOTOS[n]
+    p = [w.lower().strip(".()") for w in n.split() if w.lower().strip(".") not in ("jr", "sr")]
+    d = os.path.join(ROOT, "challenge", "img", "agents")
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.startswith(p[0] + "-") and f.rsplit(".", 1)[0].endswith("-" + p[-1]): return "challenge/img/agents/" + f
+    return None
 DISPLAY = {"Harold Daniel Perea": "Daniel Perea"}
 
 def write_json(obj):
@@ -60,7 +72,14 @@ def base_doc(mode, rows, extra=None):
                          "va_windows_hst": [{"windows_hst": v["windows_hst"], "verified": v["verified"]} for v in CFG["va_exclusions"]]},
          "rows": rank(rows)}
     if extra: d.update(extra)
+    d["roster"] = roster()
     return d
+
+def roster():
+    ids = {p["fub_user_id"]: p["name"] for p in CFG["participants"] if p["fub_user_id"] not in CFG["excluded_user_ids"]}
+    if CFG["rsvp_user_ids"]: ids = {k: v for k, v in ids.items() if k in set(CFG["rsvp_user_ids"])}
+    out = [{"name": DISPLAY.get(n, n), "initials": initials(n), "photo": photo_for(n)} for n in ids.values()]
+    return sorted(out, key=lambda r: (r["photo"] is None, r["name"]))
 
 def sample():
     """Fictional elves so no real agent is shown with made-up numbers."""
@@ -167,7 +186,7 @@ def live():
     rows = []
     for uid, s in S.items():
         n = DISPLAY.get(ids[uid], ids[uid]); db = lock["counts"].get(str(uid), 0); u = len(s["uniq"])
-        rows.append({"name": n, "initials": initials(n), "photo": PHOTOS.get(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
+        rows.append({"name": n, "initials": initials(n), "photo": photo_for(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
                      "points": s["calls"] * PTS["call"] + s["appts"] * PTS["appointment"],
                      "yesterday_points": s["ycalls"] * PTS["call"] + s["yappts"] * PTS["appointment"],
                      "yesterday_calls": s["ycalls"], "yesterday_appointments": s["yappts"],
