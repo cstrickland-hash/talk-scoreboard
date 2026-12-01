@@ -33,9 +33,11 @@ def _holiday(rel):
     base = os.path.basename(rel.split("?")[0]).rsplit(".", 1)[0]
     h = "challenge/img/agents/" + base + ".jpg"
     return h if os.path.exists(os.path.join(ROOT, h)) else rel
-PHOTOS = {n: _holiday(r) for n, r in _RAW.items()}  # holiday (Santa hat) versions of the real headshots
+PLACEHOLDER = {"shilo-garner"}  # grey silhouette, not a real photo: show an initials ornament instead
+PHOTOS = {n: (None if os.path.basename(r.split("?")[0]).rsplit(".", 1)[0] in PLACEHOLDER else _holiday(r)) for n, r in _RAW.items()}  # holiday (Santa hat) versions of the real headshots
 def photo_for(n):
     if n in PHOTOS: return PHOTOS[n]
+    if n.lower().replace(' ', '-') in PLACEHOLDER: return None
     p = [w.lower().strip(".()") for w in n.split() if w.lower().strip(".") not in ("jr", "sr")]
     d = os.path.join(ROOT, "challenge", "img", "agents")
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:

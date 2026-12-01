@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:15:30Z",
+ "generated_at": "2026-12-01T10:21:16Z",
  "mode": "SAMPLE",
  "phase": "pre",
  "challenge": {
@@ -401,11 +401,6 @@
    "photo": "challenge/img/agents/sadie-leavitt.jpg"
   },
   {
-   "name": "Shilo Garner",
-   "initials": "SG",
-   "photo": "challenge/img/agents/shilo-garner.jpg"
-  },
-  {
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "challenge/img/agents/sophia-cretu.jpg"
@@ -458,6 +453,11 @@
   {
    "name": "Kylah Gruspe",
    "initials": "KG",
+   "photo": null
+  },
+  {
+   "name": "Shilo Garner",
+   "initials": "SG",
    "photo": null
   },
   {
