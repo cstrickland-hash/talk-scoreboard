@@ -58,6 +58,7 @@ h1 em{font-style:italic;color:var(--gold2);font-weight:500}
 /* reminder */
 .remind{background:var(--bur);color:#FBF3E0;text-align:center;padding:13px 18px;font-size:14.5px;letter-spacing:.01em;border-bottom:1px solid var(--gold)}
 .remind b{font-weight:600;color:var(--gold3)}.remind .tagicon{display:inline-block;margin-right:8px;color:var(--gold2)}
+.sample.pre div{border-style:solid;color:var(--em);background:linear-gradient(180deg,#fff,var(--paper))}.startline{text-align:center;max-width:620px;margin:0 auto 34px;padding:22px;border:1px solid var(--gold);background:#fff;font:500 italic 22px/1.35 "Cormorant Garamond",serif;color:var(--em)}.startline b{font-style:normal;color:var(--bur)}
 .sample{max-width:1120px;margin:22px auto 0;padding:0 22px}.sample div{border:1px dashed var(--gold);background:#fff;padding:12px 16px;text-align:center;font-size:14px;color:var(--bur2)}
 /* prizes */
 .prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
@@ -461,15 +462,17 @@ function opener(){var O=document.getElementById('opener'),f=qs.get('intro');if(O
 var dl=document.getElementById('dlg');document.getElementById('dnext').onclick=function(){dl.close()};
 document.getElementById('advlink').onclick=function(){document.getElementById('extras').open=true};
 /* ---------- leaderboard ---------- */
-function render(d){LB=d;var sample=d.mode==='SAMPLE',sb=document.getElementById('sample');sb.hidden=!sample;
+function render(d){LB=d;var sample=d.mode==='SAMPLE',pre=d.mode==='PREVIEW',sb=document.getElementById('sample');sb.hidden=!(sample||pre);sb.classList.toggle('pre',pre);
  if(sample)sb.firstChild.textContent=(d.sample_note||'Sample data.')+' Names and numbers below are placeholders.';
+ if(pre)sb.firstChild.textContent=d.preview_note||'Official roster. Everyone starts at 0 on Dec 7.';
+ var zero=(d.rows||[]).every(function(a){return !a.points});
  var rm=document.getElementById('remind'),txt=d.reminder||'';rm.hidden=!txt;
  rm.innerHTML='<span class="tagicon">&#10022;</span>'+(TODAY>='2026-12-08'&&TODAY<='2026-12-21'?'<b>Good morning.</b> ':'<b>Every morning from Dec 8:</b> ')+esc(txt.replace(/^Morning reminder:\s*/i,'').replace(/^./,function(m){return m.toUpperCase()}));
  var g=new Date(d.generated_at);document.getElementById('updated').textContent=(sample?'Sample data \u00b7 ':'')+'Updated '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
- var r=d.rows||[],p='';[1,0,2].forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><img class="orn" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' points</div><div class="meta">'+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appointments</div></div>'});
- document.getElementById('podium').innerHTML=p||'<p style="text-align:center;color:var(--muted)">No calls logged yet.</p>';
+ var r=d.rows||[],p='';if(!zero)[1,0,2].forEach(function(i){var a=r[i];if(!a)return;p+='<div class="pod p'+(i+1)+'"><img class="orn" src="img/ornament-'+(i+1)+'.png" alt="'+(i+1)+'"><div class="av">'+av(a)+'</div><div class="nm">'+esc(a.name)+'</div><div class="pt">'+fmt(a.points)+' points</div><div class="meta">'+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appointments</div></div>'});
+ document.getElementById('podium').innerHTML=p||'<div class="startline"><b>'+r.length+' agents</b> on the starting line. Everyone is at 0 until Monday, Dec 7 at 12:00 AM HST.</div>';
  document.getElementById('rows').innerHTML=r.map(function(a){var pc=Math.min(100,Math.round((a.pct_called||0)*100));
-  return '<tr><td class="rk">'+(a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i><b></b></div><small>'+fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%</small></td><td class="n tix">'+(a.raffle?'Ticket':pc+'%')+'</td></tr>'}).join('');
+  return '<tr><td class="rk">'+(zero?'\u00b7':a.rank<=3?'<img src="img/ornament-'+a.rank+'.png" alt="'+a.rank+'">':a.rank)+'</td><td><div class="person"><span class="mini">'+av(a)+'</span>'+esc(a.name)+(a.no_fub?' <small title="No Follow Up Boss login found, so calls are not tracked yet">(not in FUB)</small>':'')+'</div></td><td class="n">'+fmt(a.calls)+'</td><td class="n">'+fmt(a.appointments)+'</td><td class="n pts">'+fmt(a.points)+'</td><td class="hide-sm"><div class="bar"><i style="width:'+pc+'%"></i><b></b></div><small>'+(pre?'Counts from Dec 7':fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%')+'</small></td><td class="n tix">'+(a.raffle?'Ticket':pre?'\u2013':pc+'%')+'</td></tr>'}).join('');
  document.getElementById('nice').innerHTML=(d.roster||[]).map(function(a){return '<div><span class="mini" style="display:block">'+av(a)+'</span>'+esc(a.name)+'</div>'}).join('');
  var t=d.team||{},tg=t.tags||{};document.getElementById('tCalls').textContent=fmt(t.calls);document.getElementById('tAppts').textContent=fmt(t.appointments);document.getElementById('tTix').textContent=fmt(t.raffle_tickets);
  document.getElementById('fine').textContent='Scoring: 2 points per outgoing call and 10 per appointment logged in Follow Up Boss, Dec 7 12:00 AM to Dec 20 11:59 PM HST. Appointments need a date and time and count once per lead. Calls placed by an assistant on an agent\u2019s line during their calling hours are left out. Database called = unique people called (by FUB contact), divided by the database count locked at kickoff.';

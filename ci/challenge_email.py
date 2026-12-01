@@ -14,7 +14,8 @@ BASE = "https://cstrickland-hash.github.io/talk-scoreboard/"
 PAGE = BASE + "challenge/"
 TZ = ZoneInfo("Pacific/Honolulu")
 d = json.load(open(J)); rows = d["rows"]; team = d.get("team", {}); tags = team.get("tags", {})
-sample = d["mode"] != "LIVE"
+sample = d["mode"] == "SAMPLE"; preview = d["mode"] == "PREVIEW"
+zero = all(not r.get("points") for r in d.get("rows", []))
 gen = datetime.fromisoformat(d["generated_at"].replace("Z", "+00:00")).astimezone(TZ)
 start = datetime.fromisoformat(d["challenge"]["start"]); end = datetime.fromisoformat(d["challenge"]["end"])
 today = gen.date()
@@ -48,7 +49,7 @@ else:
     dlabel, dbig = ("BONUS", "Finale") if bn > 13 else ("DAY", str(bn))
 dnum = (adv or {}).get("label", "")
 pod = ""
-for i in (1, 0, 2):
+for i in ((1, 0, 2) if not zero else ()):
     if i >= len(rows): continue
     r = rows[i]; size = 96 if i == 0 else 74; pad = 0 if i == 0 else 22
     pod += (f'<td width="33%" align="center" valign="top" style="padding:{pad}px 6px 0">'
@@ -60,7 +61,7 @@ TH = f'style="padding:10px 8px;border-bottom:1px solid {GOLD};{S}font-size:9.5px
 trs = ""
 for k, r in enumerate(rows):
     pc = round((r.get("pct_called") or 0) * 100)
-    rk = (f'<img src="{PAGE}img/ornament-{r["rank"]}.png" width="22" alt="{r["rank"]}" style="display:block;width:22px;height:auto">' if r["rank"] <= 3 else str(r["rank"]))
+    rk = (f'<img src="{PAGE}img/ornament-{r["rank"]}.png" width="22" alt="{r["rank"]}" style="display:block;width:22px;height:auto">' if r["rank"] <= 3 else str(r["rank"])) if not zero else "·"
     td = f'style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{S}font-size:13.5px;color:{INK}"'
     trs += (f'<tr><td style="padding:9px 8px;border-bottom:1px solid #EFE8DC;{F}font-size:18px;color:{EM}">{rk}</td>'
             f'<td {td}><table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="padding-right:9px">{avatar(r, 32)}</td><td style="{S}font-size:13.5px;color:{INK}">{e(r["name"])}</td></tr></table></td>'
@@ -78,6 +79,9 @@ ribbon = ""
 if sample:
     ribbon = (f'<tr><td style="background:#fff;border-bottom:1px dashed {GOLD};{S}font-size:12.5px;color:{BUR};text-align:center;padding:10px 14px">'
               f'{"PRACTICE EMAIL · " if PRACTICE else ""}Sample data: fictional names and numbers. Live Follow Up Boss numbers start Monday, Dec 7.</td></tr>')
+elif preview:
+    ribbon = (f'<tr><td style="background:#fff;border-bottom:1px solid {GOLD};{S}font-size:12.5px;color:{EM};text-align:center;padding:10px 14px">'
+              f'{"PRACTICE EMAIL · " if PRACTICE else ""}Official roster: {len(d.get("rows", []))} agents, everyone at 0. Live Follow Up Boss numbers start Monday, Dec 7 at 12:00 AM HST.</td></tr>')
 villain = ""
 if adv:
     v = adv["quote"]; s_ = adv["song"]

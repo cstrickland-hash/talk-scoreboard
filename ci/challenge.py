@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """December Databank Challenge (Dec 7 to 20 2026) leaderboard data.
 Writes challenge/data/challenge.json. Names, counts and points only, no lead data.
-Before kickoff (Dec 7 00:00 HST) it writes clearly labeled SAMPLE data and makes no FUB calls.
+Before kickoff (Dec 7 00:00 HST) it writes the official roster with everyone at 0 (mode PREVIEW) and makes no FUB calls (--sample writes the old fictional demo).
 From kickoff it reads Follow Up Boss (GET only, key from env FUB_API_KEY):
   * 2 pts per outgoing call logged in FUB by a participant inside the challenge window
   * 10 pts per appointment the participant created in FUB with a start date/time, once per lead
@@ -80,10 +80,26 @@ def base_doc(mode, rows, extra=None):
     d["roster"] = roster()
     return d
 
+def people():
+    """Board participants: (fub_user_id or None, name). Christopher and other excluded ids are left out."""
+    ps = [(p.get("fub_user_id"), p["name"]) for p in CFG["participants"] if p.get("fub_user_id") not in CFG["excluded_user_ids"]]
+    if CFG["rsvp_user_ids"]: ps = [x for x in ps if x[0] in set(CFG["rsvp_user_ids"])]
+    return ps
+
+def zero_row(n, no_fub=False):
+    d = DISPLAY.get(n, n)
+    return {"name": d, "initials": initials(d), "photo": photo_for(n), "calls": 0, "appointments": 0, "points": 0, "yesterday_points": 0,
+            "yesterday_calls": 0, "yesterday_appointments": 0, "unique_called": 0, "db_count": 0, "pct_called": 0, "raffle": False,
+            "excluded_va_calls": 0, "tagged": None, "tagged_and_called": None, "no_fub": no_fub}
+
+def preview():
+    """Before kickoff: the official roster, everyone at 0. No FUB calls."""
+    rows = [zero_row(n, i is None) for i, n in people()]
+    return base_doc("PREVIEW", rows, {"preview_note": "Official roster. Everyone starts at 0. Live Follow Up Boss numbers start Monday, Dec 7 at 12:00 AM HST.",
+                                       "team": {"calls": 0, "appointments": 0, "tags": {}, "raffle_tickets": 0}})
+
 def roster():
-    ids = {p["fub_user_id"]: p["name"] for p in CFG["participants"] if p["fub_user_id"] not in CFG["excluded_user_ids"]}
-    if CFG["rsvp_user_ids"]: ids = {k: v for k, v in ids.items() if k in set(CFG["rsvp_user_ids"])}
-    out = [{"name": DISPLAY.get(n, n), "initials": initials(n), "photo": photo_for(n)} for n in ids.values()]
+    out = [{"name": DISPLAY.get(n, n), "initials": initials(n), "photo": photo_for(n)} for i, n in people()]
     return sorted(out, key=lambda r: (r["photo"] is None, r["name"]))
 
 def sample():
@@ -152,8 +168,8 @@ def deployed_copy():
     except Exception: return None
 
 def live():
-    ids = {p["fub_user_id"]: p["name"] for p in CFG["participants"] if p["fub_user_id"] not in CFG["excluded_user_ids"]}
-    if CFG["rsvp_user_ids"]: ids = {k: v for k, v in ids.items() if k in set(CFG["rsvp_user_ids"])}
+    ids = {i: n for i, n in people() if i is not None}
+    no_fub = [n for i, n in people() if i is None]
     active = {u["id"] for u in get("users", limit=200).get("users", []) if u.get("status") == "Active"}
     ids = {k: v for k, v in ids.items() if k in active}
     # database count lock: committed file wins, then the deployed copy's lock, then count now (first run after kickoff)
@@ -212,6 +228,7 @@ def live():
                      "unique_called": u, "db_count": db, "pct_called": round(u / db, 4) if db else 0,
                      "raffle": bool(db) and u / db >= CFG["raffle_threshold"], "excluded_va_calls": s["va"],
                      "tagged": len(tg), "tagged_and_called": len(tg & s["uniq"])})
+    rows += [zero_row(n, True) for n in no_fub]
     tags = {}
     for t in CFG["tags"]:
         try: tags[t] = total(tags=t)
@@ -220,8 +237,10 @@ def live():
                                                              "tags": tags, "raffle_tickets": sum(r["raffle"] for r in rows)}})
 
 if __name__ == "__main__":
-    if "--sample" in args or phase(NOW) == "pre":
+    if "--sample" in args:
         write_json(sample()); print("challenge: SAMPLE data written"); sys.exit(0)
+    if phase(NOW) == "pre":
+        write_json(preview()); print("challenge: PREVIEW (official roster at 0) written"); sys.exit(0)
     try:
         doc = live(); write_json(doc); print("challenge: LIVE rows", len(doc["rows"]))
     except Exception as e:

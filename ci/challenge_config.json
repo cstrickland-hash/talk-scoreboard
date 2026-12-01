@@ -16,11 +16,11 @@
  ],
  "excluded_note": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u).",
  "rsvp_user_ids": [],
- "rsvp_note": "Empty list = every active agent below is on the board. Once RSVPs are in, list their FUB user ids here and only they show.",
+ "rsvp_note": "Empty list = every agent in participants is on the board. Once RSVPs are in, list their FUB user ids here and only they show.",
  "participants": [
   {
-   "name": "Amelia Nowell",
-   "fub_user_id": 98
+   "name": "Amy Marksberry",
+   "fub_user_id": 140
   },
   {
    "name": "Andrea Inman",
@@ -35,10 +35,6 @@
    "fub_user_id": 123
   },
   {
-   "name": "Audrey Alessi",
-   "fub_user_id": 104
-  },
-  {
    "name": "Bonnie Walker",
    "fub_user_id": 71
   },
@@ -51,12 +47,12 @@
    "fub_user_id": 129
   },
   {
-   "name": "Chad Snater",
-   "fub_user_id": 112
-  },
-  {
    "name": "Chris Finateri",
    "fub_user_id": 8
+  },
+  {
+   "name": "Christopher Strickland",
+   "fub_user_id": 60
   },
   {
    "name": "Danielle Butler",
@@ -75,12 +71,12 @@
    "fub_user_id": 78
   },
   {
-   "name": "Devin Tryan",
-   "fub_user_id": 1
-  },
-  {
    "name": "Dustin Kyle Dyer",
    "fub_user_id": 90
+  },
+  {
+   "name": "Liz Baird",
+   "fub_user_id": 120
   },
   {
    "name": "Ethan Hollandsworth",
@@ -89,10 +85,6 @@
   {
    "name": "Faye Falcon",
    "fub_user_id": 135
-  },
-  {
-   "name": "Florencia Ezcurra",
-   "fub_user_id": 73
   },
   {
    "name": "Harold Daniel Perea",
@@ -115,16 +107,16 @@
    "fub_user_id": 130
   },
   {
+   "name": "Kristi Shumaker",
+   "fub_user_id": 141
+  },
+  {
    "name": "Kristina Lin",
    "fub_user_id": 133
   },
   {
    "name": "Kylah Gruspe",
    "fub_user_id": 136
-  },
-  {
-   "name": "Liz Baird",
-   "fub_user_id": 120
   },
   {
    "name": "Matthew (Mateo) Ramirez",
@@ -139,16 +131,8 @@
    "fub_user_id": 117
   },
   {
-   "name": "Preston Varley",
-   "fub_user_id": 77
-  },
-  {
    "name": "Sadie Leavitt",
    "fub_user_id": 42
-  },
-  {
-   "name": "Shilo Garner",
-   "fub_user_id": 127
   },
   {
    "name": "Sophia Cretu",
@@ -179,12 +163,52 @@
    "fub_user_id": 124
   },
   {
-   "name": "Yanina Soto",
-   "fub_user_id": 121
-  },
-  {
    "name": "Zain Zahid",
    "fub_user_id": 132
+  },
+  {
+   "name": "Alan Koenig",
+   "fub_user_id": null
+  },
+  {
+   "name": "Anthony Cox",
+   "fub_user_id": 99
+  },
+  {
+   "name": "Ashley Ing",
+   "fub_user_id": 138
+  },
+  {
+   "name": "Audrey Alessi",
+   "fub_user_id": 104
+  },
+  {
+   "name": "Brittany Fee",
+   "fub_user_id": 97
+  },
+  {
+   "name": "Chad Snater",
+   "fub_user_id": 112
+  },
+  {
+   "name": "Hervick Fender",
+   "fub_user_id": 65
+  },
+  {
+   "name": "James Wong",
+   "fub_user_id": 96
+  },
+  {
+   "name": "Kyle Gephart",
+   "fub_user_id": null
+  },
+  {
+   "name": "Megan McDonnell",
+   "fub_user_id": 105
+  },
+  {
+   "name": "Oak Gjonaj",
+   "fub_user_id": 54
   }
  ],
  "va_exclusions": [
@@ -222,5 +246,6 @@
   "2027-Maybe",
   "2027-No"
  ],
- "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No)."
+ "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No).",
+ "participants_note": "Official roster = the agents on the 'Team Roster' tab of Christopher's Team/Vendor Roster sheet (Dec 1 2026, t6331u), matched to FUB users by email or name. Staff, VAs, vendors, offboarded and applicants are not included. fub_user_id null = no FUB login found, shown at 0 (calls not tracked)."
 }
