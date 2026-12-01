@@ -31,7 +31,12 @@
    "villain": {
     "name": "Stripe the Gremlin",
     "quote": "Never feed your leads after midnight. Actually, never feed them at all.",
-    "img": "img/villains/villain-12.jpg"
+    "img": "img/villains/villain-12.jpg",
+    "clip": {
+     "youtube": "gd20j2Hb-0Y",
+     "title": "Gremlins, official trailer",
+     "channel": "Warner Bros. Entertainment"
+    }
    },
    "song": {
     "title": "Carol of the Bells",
@@ -51,7 +56,12 @@
    "villain": {
     "name": "Ebenezer Scrooge",
     "quote": "Bah, humbug! Every call you skip is a commission in MY vault.",
-    "img": "img/villains/villain-03.jpg"
+    "img": "img/villains/villain-03.jpg",
+    "clip": {
+     "youtube": "_fYOIO84eV4",
+     "title": "Disney's A Christmas Carol, official trailer",
+     "channel": "Disney UK"
+    }
    },
    "song": {
     "title": "Christmas Eve / Sarajevo 12/24",
@@ -71,7 +81,12 @@
    "villain": {
     "name": "Krampus",
     "quote": "Naughty list: agents who let their leads go cold.",
-    "img": "img/villains/villain-04.jpg"
+    "img": "img/villains/villain-04.jpg",
+    "clip": {
+     "youtube": "dpG4UfhgR1Y",
+     "title": "Krampus, official trailer",
+     "channel": "Universal Pictures"
+    }
    },
    "song": {
     "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
@@ -91,7 +106,12 @@
    "villain": {
     "name": "Jack Frost",
     "quote": "I don't freeze pipes. I freeze pipelines.",
-    "img": "img/villains/villain-05.jpg"
+    "img": "img/villains/villain-05.jpg",
+    "clip": {
+     "youtube": "fYVAGoTb8w4",
+     "title": "Rise of the Guardians, the origin of Jack Frost",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "Jingle Bell Rock",
@@ -111,7 +131,12 @@
    "villain": {
     "name": "Hans Gruber",
     "quote": "Now I have your leads. Ho, ho, ho.",
-    "img": "img/villains/villain-06.jpg"
+    "img": "img/villains/villain-06.jpg",
+    "clip": {
+     "youtube": "L0CL__Tvp-o",
+     "title": "Die Hard, the 'Ho Ho Ho' scene",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "Rockin' Around the Christmas Tree",
@@ -131,7 +156,12 @@
    "villain": {
     "name": "The Bumble",
     "quote": "RAAAWR. (Translation: I ghost my leads too.)",
-    "img": "img/villains/villain-07.jpg"
+    "img": "img/villains/villain-07.jpg",
+    "clip": {
+     "youtube": "V87fsP5B05k",
+     "title": "Rudolph the Red-Nosed Reindeer, official promo",
+     "channel": "CBS"
+    }
    },
    "song": {
     "title": "It's Beginning to Look a Lot Like Christmas",
@@ -151,7 +181,12 @@
    "villain": {
     "name": "Mr. Potter",
     "quote": "Your sphere of influence? I'll gladly take it off your hands.",
-    "img": "img/villains/villain-08.jpg"
+    "img": "img/villains/villain-08.jpg",
+    "clip": {
+     "youtube": "iLR3gZrU2Xo",
+     "title": "It's a Wonderful Life, official trailer",
+     "channel": "Paramount Movies"
+    }
    },
    "song": {
     "title": "Last Christmas",
@@ -171,7 +206,12 @@
    "villain": {
     "name": "Cousin Eddie",
     "quote": "Don't mind me. I'll just park the RV on your leads till New Year's.",
-    "img": "img/villains/villain-09.jpg"
+    "img": "img/villains/villain-09.jpg",
+    "clip": {
+     "youtube": "207sc3h7Mg8",
+     "title": "Christmas Vacation, Cousin Eddie arrives",
+     "channel": "Warner Bros. Entertainment"
+    }
    },
    "song": {
     "title": "Feliz Navidad",
@@ -191,7 +231,12 @@
    "villain": {
     "name": "Burgermeister Meisterburger",
     "quote": "By royal decree: no phone calls until January!",
-    "img": "img/villains/villain-10.jpg"
+    "img": "img/villains/villain-10.jpg",
+    "clip": {
+     "youtube": "0ZgURwN2YZQ",
+     "title": "Santa Claus Is Comin' to Town (Rankin/Bass special), title song",
+     "channel": "WaterTower Music"
+    }
    },
    "song": {
     "title": "Mele Kalikimaka",
@@ -211,7 +256,12 @@
    "villain": {
     "name": "Scut Farkus",
     "quote": "Skip those follow-ups, kid. You'll shoot your pipeline out.",
-    "img": "img/villains/villain-11.jpg"
+    "img": "img/villains/villain-11.jpg",
+    "clip": {
+     "youtube": "AbFP0ay5vME",
+     "title": "A Christmas Story, Ralphie vs. the bully",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "Linus and Lucy (A Charlie Brown Christmas)",
@@ -231,7 +281,12 @@
    "villain": {
     "name": "The Wet Bandits (Harry & Marv)",
     "quote": "Nobody's home? Good, then nobody's calling them either.",
-    "img": "img/villains/villain-02.jpg"
+    "img": "img/villains/villain-02.jpg",
+    "clip": {
+     "youtube": "S7OWoc-j8qQ",
+     "title": "Home Alone, Harry and Marv: 'Thirsty for more?'",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "Somewhere in My Memory (Home Alone main title)",
@@ -251,7 +306,12 @@
    "villain": {
     "name": "The Grinch",
     "quote": "Calling your whole database? All that noise, noise, NOISE.",
-    "img": "img/villains/villain-01.jpg"
+    "img": "img/villains/villain-01.jpg",
+    "clip": {
+     "youtube": "vjnqABgxfO0",
+     "title": "The Grinch, official trailer",
+     "channel": "Illumination"
+    }
    },
    "song": {
     "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
@@ -271,7 +331,12 @@
    "villain": {
     "name": "The Ghost of Christmas Yet to Come",
     "quote": "Behold your January: zero appointments, unless you dial today.",
-    "img": "img/villains/villain-14.jpg"
+    "img": "img/villains/villain-14.jpg",
+    "clip": {
+     "youtube": "_94P2P7osKY",
+     "title": "Disney's A Christmas Carol, official trailer 2",
+     "channel": "Disney UK"
+    }
    },
    "song": {
     "title": "Merry Christmas, Happy Holidays",
@@ -291,7 +356,12 @@
    "villain": {
     "name": "The Mouse King",
     "quote": "One crown, zero follow-ups. Be like me.",
-    "img": "img/villains/villain-15.jpg"
+    "img": "img/villains/villain-15.jpg",
+    "clip": {
+     "youtube": "d7sAnI5By5Q",
+     "title": "The Nutcracker and the Four Realms, trailer",
+     "channel": "Disney UK"
+    }
    },
    "song": {
     "title": "Sleigh Ride",
@@ -331,7 +401,12 @@
    "villain": {
     "name": "Bad Santa",
     "quote": "Sit on my lap and tell me why you haven't called them back.",
-    "img": "img/villains/villain-17.jpg"
+    "img": "img/villains/villain-17.jpg",
+    "clip": {
+     "youtube": "cvXyEiIoH2c",
+     "title": "Bad Santa, official trailer",
+     "channel": "Miramax"
+    }
    },
    "song": {
     "title": "A Holly Jolly Christmas",
@@ -351,7 +426,12 @@
    "villain": {
     "name": "Jacob Marley's Ghost",
     "quote": "I wear the chains of every voicemail I never returned.",
-    "img": "img/villains/villain-18.jpg"
+    "img": "img/villains/villain-18.jpg",
+    "clip": {
+     "youtube": "_fYOIO84eV4",
+     "title": "Disney's A Christmas Carol, official trailer",
+     "channel": "Disney UK"
+    }
    },
    "song": {
     "title": "Santa Tell Me",
@@ -411,7 +491,12 @@
    "villain": {
     "name": "The Gingerbread Rebel",
     "quote": "Not my gumdrop buttons! And not my database either.",
-    "img": "img/villains/villain-21.jpg"
+    "img": "img/villains/villain-21.jpg",
+    "clip": {
+     "youtube": "mFl8nzZuExE",
+     "title": "Shrek, 'Do you know the Muffin Man?'",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "Believe (The Polar Express)",
@@ -431,7 +516,12 @@
    "villain": {
     "name": "The Elf on the Shelf",
     "quote": "I'm watching. And I see you skipped row 47.",
-    "img": "img/villains/villain-22.jpg"
+    "img": "img/villains/villain-22.jpg",
+    "clip": {
+     "youtube": "wK1Ke7G2CSo",
+     "title": "The Elf on the Shelf, official music video",
+     "channel": "The Elf on the Shelf"
+    }
    },
    "song": {
     "title": "Hallelujah",
@@ -471,7 +561,12 @@
    "villain": {
     "name": "The Grinch, Christmas Eve",
     "quote": "Maybe Christmas doesn't come from a store. Maybe it comes from a follow-up call.",
-    "img": "img/villains/villain-24.jpg"
+    "img": "img/villains/villain-24.jpg",
+    "clip": {
+     "youtube": "p8J-YmVs1j0",
+     "title": "How the Grinch Stole Christmas, his heart grows three sizes",
+     "channel": "Movieclips (studio-licensed)"
+    }
    },
    "song": {
     "title": "White Christmas",
@@ -491,7 +586,12 @@
    "villain": {
     "name": "Scrooge, Reformed",
     "quote": "God bless us, every one. Especially everyone who called.",
-    "img": "img/villains/villain-25.jpg"
+    "img": "img/villains/villain-25.jpg",
+    "clip": {
+     "youtube": "_94P2P7osKY",
+     "title": "Disney's A Christmas Carol, official trailer 2",
+     "channel": "Disney UK"
+    }
    },
    "song": {
     "title": "O Holy Night",
@@ -501,5 +601,12 @@
     "credit": "Official YouTube upload, embedded with the YouTube player. Not rehosted."
    }
   }
- ]
+ ],
+ "intro_clip": {
+  "youtube": "hb8WDATVB6A",
+  "title": "Olaf's Frozen Adventure, official trailer",
+  "channel": "Walt Disney Animation Studios",
+  "start": 3,
+  "seconds": 22
+ }
 }
