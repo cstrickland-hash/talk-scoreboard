@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:41:34Z",
+ "generated_at": "2026-12-07T21:03:43Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -15,7 +15,7 @@
   "raffle_threshold": 0.8
  },
  "rules_notes": {
-  "excluded": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u).",
+  "excluded": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u). Other excluded ids opted out of the challenge (Christopher, Dec 7 2026 t7142u).",
   "va_windows_hst": [
    {
     "windows_hst": [
@@ -40,18 +40,18 @@
  "rows": [
   {
    "db_pending": false,
-   "name": "Chris Finateri",
-   "initials": "CF",
-   "photo": "assets/agents/chris-finateri.jpg",
-   "calls": 0,
-   "appointments": 1,
-   "points": 10,
+   "name": "Andrea Inman",
+   "initials": "AI",
+   "photo": "assets/agents/andrea-inman.jpg",
+   "calls": 7,
+   "appointments": 0,
+   "points": 14,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 1018,
-   "pct_called": 0.0,
+   "unique_called": 6,
+   "db_count": 458,
+   "pct_called": 0.0131,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -76,7 +76,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 1
+   "rank": 2
   },
   {
    "db_pending": false,
@@ -96,27 +96,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 1
-  },
-  {
-   "db_pending": false,
-   "name": "Andrea Inman",
-   "initials": "AI",
-   "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 1,
-   "appointments": 0,
-   "points": 2,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 458,
-   "pct_called": 0.0022,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 4
+   "rank": 2
   },
   {
    "db_pending": false,
@@ -156,7 +136,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -176,7 +156,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -196,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -216,7 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -236,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -256,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -276,27 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Brittany Fee",
-   "initials": "BF",
-   "photo": null,
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 478,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -316,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -336,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -356,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -376,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -396,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -416,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -436,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -456,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -476,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -496,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -516,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -536,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -556,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -576,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -596,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": true,
@@ -616,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -636,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -656,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -676,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -696,27 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Megan McDonnell",
-   "initials": "MM",
-   "photo": null,
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 30,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -736,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -756,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -776,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -796,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -816,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -836,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -856,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -876,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -896,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -916,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -936,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 5
   }
  ],
  "call_tags": [
@@ -996,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 2,
-  "appointments": 3,
+  "calls": 8,
+  "appointments": 2,
   "tags": {
    "2027-Yes": 1,
    "2027-Maybe": 0,
@@ -1045,11 +985,6 @@
    "name": "Chad Snater",
    "initials": "CS",
    "photo": "assets/agents/chad-snater.jpg"
-  },
-  {
-   "name": "Chris Finateri",
-   "initials": "CF",
-   "photo": "assets/agents/chris-finateri.jpg"
   },
   {
    "name": "Daniel Perea",
@@ -1217,18 +1152,8 @@
    "photo": null
   },
   {
-   "name": "Brittany Fee",
-   "initials": "BF",
-   "photo": null
-  },
-  {
    "name": "James Wong",
    "initials": "JW",
-   "photo": null
-  },
-  {
-   "name": "Megan McDonnell",
-   "initials": "MM",
    "photo": null
   }
  ]

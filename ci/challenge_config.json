@@ -12,9 +12,12 @@
   "raffle_threshold": 0.8,
   "count_incoming_calls": false,
   "excluded_user_ids": [
-    60
+    60,
+    8,
+    97,
+    105
   ],
-  "excluded_note": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u).",
+  "excluded_note": "Christopher Strickland (FUB 60) is not competing, to keep it fair (Christopher, Nov 30 2026 t6301u). Other excluded ids opted out of the challenge (Christopher, Dec 7 2026 t7142u).",
   "rsvp_user_ids": [],
   "rsvp_note": "Empty list = every agent in participants is on the board. Once RSVPs are in, list their FUB user ids here and only they show.",
   "participants": [
