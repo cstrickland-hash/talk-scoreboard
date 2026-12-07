@@ -1,0 +1,242 @@
+{
+ "source": "Christopher's 25-song December song list, saved on the box as /workspace/xmas-challenge/advent-25day-backup.json (the 25-day advent calendar built Dec 1 2026). No separate YouTube playlist link from him was found in Gmail, Slack, Drive or the box.",
+ "playlist": [
+  {
+   "n": 1,
+   "title": "Canon Rock",
+   "artist": "Sungha Jung",
+   "youtube": "VO3ZF92I-_I"
+  },
+  {
+   "n": 2,
+   "title": "Carol of the Bells",
+   "artist": "Lindsey Stirling",
+   "youtube": "EKkzbbLYPuI"
+  },
+  {
+   "n": 3,
+   "title": "Christmas Eve / Sarajevo 12/24",
+   "artist": "Trans-Siberian Orchestra",
+   "youtube": "2LbmhneqBnE"
+  },
+  {
+   "n": 4,
+   "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
+   "artist": "Mariah Carey",
+   "youtube": "aAkMkVFwAoo"
+  },
+  {
+   "n": 5,
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "youtube": "ZnDmmiiFSUU"
+  },
+  {
+   "n": 6,
+   "title": "Rockin' Around the Christmas Tree",
+   "artist": "Brenda Lee",
+   "youtube": "TFsZy9t-qDc"
+  },
+  {
+   "n": 7,
+   "title": "It's Beginning to Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "youtube": "QJ5DOWPGxwg"
+  },
+  {
+   "n": 8,
+   "title": "Last Christmas",
+   "artist": "Wham!",
+   "youtube": "E8gmARGvPlI"
+  },
+  {
+   "n": 9,
+   "title": "Feliz Navidad",
+   "artist": "José Feliciano",
+   "youtube": "N8NcQzMQN_U"
+  },
+  {
+   "n": 10,
+   "title": "Mele Kalikimaka",
+   "artist": "Bing Crosby & The Andrews Sisters",
+   "youtube": "FezVApPddqU"
+  },
+  {
+   "n": 11,
+   "title": "Linus and Lucy (A Charlie Brown Christmas)",
+   "artist": "Vince Guaraldi Trio",
+   "youtube": "x6zypc_LhnM"
+  },
+  {
+   "n": 12,
+   "title": "Somewhere in My Memory (Home Alone main title)",
+   "artist": "John Williams",
+   "youtube": "rQ0r-R0M0ZA"
+  },
+  {
+   "n": 13,
+   "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
+   "artist": "Tyler, The Creator",
+   "youtube": "GAs67cRfmQI"
+  },
+  {
+   "n": 14,
+   "title": "Merry Christmas, Happy Holidays",
+   "artist": "*NSYNC",
+   "youtube": "wKj92352UAE"
+  },
+  {
+   "n": 15,
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "youtube": "DkXIJe8CaIc"
+  },
+  {
+   "n": 16,
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "youtube": "Rnil5LyK_B0"
+  },
+  {
+   "n": 17,
+   "title": "A Holly Jolly Christmas",
+   "artist": "Burl Ives",
+   "youtube": "e_AMTbO50vU"
+  },
+  {
+   "n": 18,
+   "title": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "youtube": "nlR0MkrRklg"
+  },
+  {
+   "n": 19,
+   "title": "Mistletoe",
+   "artist": "Justin Bieber",
+   "youtube": "LUjn3RpkcKY"
+  },
+  {
+   "n": 20,
+   "title": "Wizards in Winter",
+   "artist": "Trans-Siberian Orchestra",
+   "youtube": "pWBjl-jPcVM"
+  },
+  {
+   "n": 21,
+   "title": "Believe (The Polar Express)",
+   "artist": "Josh Groban",
+   "youtube": "3Avycrez66o"
+  },
+  {
+   "n": 22,
+   "title": "Hallelujah",
+   "artist": "Pentatonix",
+   "youtube": "LRP8d7hhpoQ"
+  },
+  {
+   "n": 23,
+   "title": "The Christmas Song",
+   "artist": "Nat King Cole",
+   "youtube": "wKhRnZZ0cJI"
+  },
+  {
+   "n": 24,
+   "title": "White Christmas",
+   "artist": "Bing Crosby",
+   "youtube": "v5ryZdpEHqM"
+  },
+  {
+   "n": 25,
+   "title": "O Holy Night",
+   "artist": "HomeTown",
+   "youtube": "pUh7xDO-8bE"
+  }
+ ],
+ "challenge_assignment": [
+  {
+   "box": 1,
+   "label": "Day 1",
+   "date": "2026-12-07",
+   "playlist_n": 2
+  },
+  {
+   "box": 2,
+   "label": "Day 2",
+   "date": "2026-12-08",
+   "playlist_n": 1
+  },
+  {
+   "box": 3,
+   "label": "Day 3",
+   "date": "2026-12-09",
+   "playlist_n": 4
+  },
+  {
+   "box": 4,
+   "label": "Day 4",
+   "date": "2026-12-10",
+   "playlist_n": 8
+  },
+  {
+   "box": 5,
+   "label": "Day 5",
+   "date": "2026-12-11",
+   "playlist_n": 3
+  },
+  {
+   "box": 6,
+   "label": "Day 6",
+   "date": "2026-12-12",
+   "playlist_n": 10
+  },
+  {
+   "box": 7,
+   "label": "Day 7",
+   "date": "2026-12-13",
+   "playlist_n": 13
+  },
+  {
+   "box": 8,
+   "label": "Day 8",
+   "date": "2026-12-14",
+   "playlist_n": 14
+  },
+  {
+   "box": 9,
+   "label": "Day 9",
+   "date": "2026-12-15",
+   "playlist_n": 5
+  },
+  {
+   "box": 10,
+   "label": "Day 10",
+   "date": "2026-12-16",
+   "playlist_n": 6
+  },
+  {
+   "box": 11,
+   "label": "Day 11",
+   "date": "2026-12-17",
+   "playlist_n": 19
+  },
+  {
+   "box": 12,
+   "label": "Day 12",
+   "date": "2026-12-18",
+   "playlist_n": 22
+  },
+  {
+   "box": 13,
+   "label": "Day 13",
+   "date": "2026-12-19",
+   "playlist_n": 11
+  },
+  {
+   "box": 14,
+   "label": "Finale",
+   "date": "2026-12-20",
+   "playlist_n": 25
+  }
+ ],
+ "note": "Each box on the challenge page plays the song stored in that day's entry of advent.json, chosen by the HST date. Day 1 and Day 2 were swapped on Dec 7 2026 at Christopher's request (Lindsey Stirling Carol of the Bells on Day 1, Canon Rock on Day 2)."
+}

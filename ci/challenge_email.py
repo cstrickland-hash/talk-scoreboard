@@ -64,7 +64,7 @@ if leaders:
                   f'<table role="presentation" cellpadding="0" cellspacing="0" align="center"><tr><td style="padding:7px;border-radius:50%;background:{dark};background-image:radial-gradient(circle at 34% 28%,#ffffff 0%,{light} 18%,{dark} 55%,#4a3210 100%)">{avatar(r, size)}</td></tr></table>'
                   f'<div style="{S}font-size:9.5px;letter-spacing:2px;color:{GOLD2};margin-top:9px">{ord_(r.get("rank") or t).upper()} PLACE</div>'
                   f'<div style="{F}font-size:{20 if t == 1 else 17}px;color:#FBF3E0;margin-top:3px;line-height:1.1">{e(r["name"])}</div>'
-                  f'<div style="{S}font-size:11.5px;color:{GOLD2};margin-top:3px">{fmt(r.get("unique_called"))} unique calls</div></td>')
+                  f'<div style="{S}font-size:11.5px;color:{GOLD2};margin-top:3px">{fmt(r.get("points"))} {'point' if r.get("points")==1 else 'points'}</div></td>')
     orn = f'<tr><td style="background:{EM};padding:0 14px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{cells}</tr></table></td></tr>'
 pod = ""
 for i in ((1, 0, 2) if not (zero or leaders) else ()):
@@ -159,7 +159,7 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 </table></td></tr></table></body></html>'''
 
 txt = [f"The 13 Days of Christmas · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else f"Official roster: {len(rows)} agents, everyone at 0. Live numbers start Mon Dec 7." if preview else ""), "Good morning. " + reminder, ""]
-if leaders: txt += ["Top 3: " + " · ".join(f'{ord_(r.get("rank") or k + 1)} {r["name"]} ({fmt(r.get("unique_called"))} unique calls)' for k, r in enumerate(leaders)), ""]
+if leaders: txt += ["Top 3: " + " · ".join(f'{ord_(r.get("rank") or k + 1)} {r["name"]} ({fmt(r.get("points"))} {'point' if r.get('points')==1 else 'points'})' for k, r in enumerate(leaders)), ""]
 for r in rows: txt.append(f'{r["rank"]}. {r["name"]}: {fmt(r["points"])} pts ({fmt(r["calls"])} calls, {fmt(r["appointments"])} appts){" · raffle ticket" if r.get("raffle") else ""}')
 txt += ["", "Live leaderboard: " + PAGE, "", "Know who's ready to move. Build stronger relationships. Happy dialing & Mele Kalikimaka!"]
 subj = ("PRACTICE - " if PRACTICE else "") + f"The 13 Days of Christmas leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")

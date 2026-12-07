@@ -195,15 +195,17 @@ def live():
         S[uid]["calls"] += 1
         if c.get("personId"): S[uid]["uniq"].add(c["personId"])
         if y0 <= ts.astimezone(TZ) < today0: S[uid]["ycalls"] += 1
+    # Appointments are UNIQUE PER LEAD across the whole challenge (Christopher, Dec 7 2026 9:36 AM HST):
+    # two appointments on the same lead count once, even if set by different agents. The earliest one counts.
     seen = set()
     for a in sorted(appts, key=lambda a: a["created"]):
         uid = a.get("createdById")
         if uid not in S or not a.get("start"): continue
         ts = parse(a["created"]); v = in_va_window(uid, ts)
         if v and v.get("also_exclude_appointments"): continue
-        lead = next((i.get("personId") for i in (a.get("invitees") or []) if i.get("personId")), None)
-        if lead is None or (uid, lead) in seen: continue
-        seen.add((uid, lead)); S[uid]["appts"] += 1
+        leads = [i.get("personId") for i in (a.get("invitees") or []) if i.get("personId")]
+        if not leads or any(l in seen for l in leads): continue
+        seen.update(leads); S[uid]["appts"] += 1
         if y0 <= ts.astimezone(TZ) < today0: S[uid]["yappts"] += 1
     call_tags = CFG.get("call_tags", [])
     def tagged_ids(uid):
@@ -221,7 +223,12 @@ def live():
     for uid, s in S.items():
         tg = tagged_ids(uid) if call_tags else set()
         n = DISPLAY.get(ids[uid], ids[uid]); db = lock["counts"].get(str(uid), 0); u = len(s["uniq"])
-        rows.append({"name": n, "initials": initials(n), "photo": photo_for(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
+        m = (CFG.get("manual_db_counts") or {}).get(str(uid)); db_pending = False
+        if isinstance(m, dict):
+            if isinstance(m.get("count"), int) and m["count"] > 0: db = m["count"]
+            else: db_pending = True
+        rows.append({"db_pending": db_pending,
+                     "name": n, "initials": initials(n), "photo": photo_for(ids[uid]), "calls": s["calls"], "appointments": s["appts"],
                      "points": s["calls"] * PTS["call"] + s["appts"] * PTS["appointment"],
                      "yesterday_points": s["ycalls"] * PTS["call"] + s["yappts"] * PTS["appointment"],
                      "yesterday_calls": s["ycalls"], "yesterday_appointments": s["yappts"],
