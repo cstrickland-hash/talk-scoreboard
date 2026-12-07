@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:43:27Z",
+ "generated_at": "2026-12-07T19:45:51Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -39,6 +39,7 @@
  },
  "rows": [
   {
+   "db_pending": false,
    "name": "Chris Finateri",
    "initials": "CF",
    "photo": "assets/agents/chris-finateri.jpg",
@@ -58,6 +59,7 @@
    "rank": 1
   },
   {
+   "db_pending": false,
    "name": "Jennifer Brancieri",
    "initials": "JB",
    "photo": "assets/agents/jennifer-ann-brancieri.jpg",
@@ -77,6 +79,7 @@
    "rank": 2
   },
   {
+   "db_pending": true,
    "name": "Amy Marksberry",
    "initials": "AM",
    "photo": null,
@@ -96,6 +99,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
@@ -115,6 +119,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Angel Tadeo",
    "initials": "AT",
    "photo": "assets/agents/angel-tadeo.jpg",
@@ -134,6 +139,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Annie Chen",
    "initials": "AC",
    "photo": "assets/agents/annie-chen.png",
@@ -153,6 +159,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Anthony Cox",
    "initials": "AC",
    "photo": "assets/agents/anthony-cox.jpg",
@@ -172,6 +179,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Ashley Ing",
    "initials": "AI",
    "photo": null,
@@ -191,6 +199,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Audrey Alessi",
    "initials": "AA",
    "photo": null,
@@ -210,6 +219,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
@@ -229,6 +239,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Brittany Fee",
    "initials": "BF",
    "photo": null,
@@ -248,6 +259,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
@@ -267,6 +279,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Caixin Zhang",
    "initials": "CZ",
    "photo": "assets/agents/cai-zhang.png",
@@ -286,6 +299,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Chad Snater",
    "initials": "CS",
    "photo": "assets/agents/chad-snater.jpg",
@@ -305,6 +319,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Daniel Perea",
    "initials": "DP",
    "photo": "assets/agents/daniel-perea.jpg",
@@ -324,6 +339,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Danielle Butler",
    "initials": "DB",
    "photo": "assets/agents/danielle-butler.jpg",
@@ -343,6 +359,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "David Hwang",
    "initials": "DH",
    "photo": "assets/agents/david-hwang.jpg",
@@ -362,6 +379,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -381,6 +399,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Devan Fenumiai",
    "initials": "DF",
    "photo": "assets/agents/devan-ibias-fenumiai.jpg",
@@ -400,6 +419,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
    "photo": "assets/agents/dustin-dyer.jpg",
@@ -419,6 +439,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Ethan Hollandsworth",
    "initials": "EH",
    "photo": "assets/agents/ethan-hollandsworth.jpg",
@@ -438,6 +459,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
@@ -457,6 +479,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Hervick Fender",
    "initials": "HF",
    "photo": "assets/agents/hervick-fender.jpg",
@@ -476,6 +499,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "James Wong",
    "initials": "JW",
    "photo": null,
@@ -495,6 +519,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Jasmin Davis",
    "initials": "JD",
    "photo": "assets/agents/jasmin-maria-davis.jpg",
@@ -514,6 +539,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Jeffrey Trimble",
    "initials": "JT",
    "photo": "assets/agents/jeffrey-trimble.jpg",
@@ -533,6 +559,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Joey Carter Jr.",
    "initials": "JC",
    "photo": "assets/agents/joey-carter.jpg",
@@ -552,6 +579,7 @@
    "rank": 3
   },
   {
+   "db_pending": true,
    "name": "Kristi Shumaker",
    "initials": "KS",
    "photo": "assets/agents/kristi-shumaker.jpg",
@@ -571,6 +599,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Kristina Lin",
    "initials": "KL",
    "photo": "assets/agents/kristina-lin.jpg",
@@ -590,6 +619,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Kylah Gruspe",
    "initials": "KG",
    "photo": "assets/agents/kylah-gruspe.jpg",
@@ -609,6 +639,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Liz Baird",
    "initials": "LB",
    "photo": "assets/agents/liz-baird.jpg?v=2",
@@ -628,6 +659,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Matthew (Mateo) Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
@@ -647,6 +679,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Megan McDonnell",
    "initials": "MM",
    "photo": null,
@@ -666,6 +699,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Molly Amai",
    "initials": "MA",
    "photo": "assets/agents/molly-amai.jpg",
@@ -685,6 +719,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
@@ -704,6 +739,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Oak Gjonaj",
    "initials": "OG",
    "photo": "assets/agents/oak-gjonaj.jpg",
@@ -723,6 +759,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Sadie Leavitt",
    "initials": "SL",
    "photo": "assets/agents/sadie-leavitt.jpg",
@@ -742,6 +779,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
@@ -761,6 +799,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Teondra Mills",
    "initials": "TM",
    "photo": "assets/agents/teondra-mills.jpg",
@@ -780,6 +819,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Tiffany Kekumu",
    "initials": "TK",
    "photo": "assets/agents/tiffany-kekumu.jpg",
@@ -799,6 +839,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Tom Van",
    "initials": "TV",
    "photo": "assets/agents/tom-van.jpg",
@@ -818,6 +859,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Tori Palmer",
    "initials": "TP",
    "photo": "assets/agents/tori-palmer.jpg",
@@ -837,6 +879,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
@@ -856,6 +899,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "William Thompson",
    "initials": "WT",
    "photo": "assets/agents/will-thompson.jpg",
@@ -875,6 +919,7 @@
    "rank": 3
   },
   {
+   "db_pending": false,
    "name": "Zain Zahid",
    "initials": "ZZ",
    "photo": "assets/agents/zain-zahid.png",
