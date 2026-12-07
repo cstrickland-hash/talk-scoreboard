@@ -503,7 +503,7 @@ function renderOrns(d){var rows=(d&&d.rows)||[],live=d&&d.mode==='LIVE',zero=row
  var h='';[1,0,2].forEach(function(i){var a=L[i],t=i+1,rk=a?(a.rank||t):t;
   h+='<a class="orn-h t'+t+(a?'':' ph-on')+'" href="#board" aria-label="'+(a?esc(a.name)+', '+rk+ordSuf(rk)+' place':t+ordSuf(t)+' place, open')+'"><i class="rbn"></i><i class="cap"></i><span class="ball">'+
    (a?'<span class="ph">'+(a.photo?'<img src="'+BASE+esc(a.photo)+'" alt="">':'<span class="ini">'+esc(a.initials)+'</span>')+'</span>':'<span class="ph empty"><span>'+t+'<sup>'+ordSuf(t)+'</sup></span></span>')+
-   '</span><span class="lbl"><span class="pl">'+(a?rk+ordSuf(rk)+' place':t+ordSuf(t)+' place')+'</span><span class="nm">'+(a?esc(a.name):(live?'Up for grabs':'Your name here'))+'</span><span class="ct">'+(a?fmt(a.points)+' '+(a.points===1?'point':'points'):(live?'Open spot':'Starts Dec 7'))+'</span></span></a>'});
+   '</span><span class="lbl"><span class="pl">'+(a?rk+ordSuf(rk)+' place':t+ordSuf(t)+' place')+'</span><span class="nm">'+(a?esc(a.name):(live?'Up for grabs':'Your name here'))+'</span><span class="ct">'+(a?fmt(a.calls)+' '+(a.calls===1?'call':'calls')+', '+fmt(a.appointments)+' '+(a.appointments===1?'appt':'appts')+'<br>'+fmt(a.points)+' '+(a.points===1?'point':'points'):(live?'Open spot':'Starts Dec 7'))+'</span></span></a>'});
  document.getElementById('orns').innerHTML=h;
  var n=rows.length,note=document.getElementById('ornnote');
  note.innerHTML=L.length?'Top 3 by points, live from Follow Up Boss &middot; <a href="#board">Full leaderboard</a>':(live?n+' agents in the race. First call takes the gold.':'<span>'+(n?n+' agents on the starting line':'The starting line')+'</span><i class="dot"> &middot; </i><span>Rankings go live Monday, Dec 7</span>');
