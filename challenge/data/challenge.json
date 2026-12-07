@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:03:43Z",
+ "generated_at": "2026-12-07T21:59:58Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 7,
+   "calls": 11,
    "appointments": 0,
-   "points": 14,
+   "points": 22,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 6,
+   "unique_called": 10,
    "db_count": 458,
-   "pct_called": 0.0131,
+   "pct_called": 0.0218,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -100,6 +100,46 @@
   },
   {
    "db_pending": false,
+   "name": "Tori Palmer",
+   "initials": "TP",
+   "photo": "assets/agents/tori-palmer.jpg",
+   "calls": 0,
+   "appointments": 1,
+   "points": 10,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 0,
+   "db_count": 45,
+   "pct_called": 0.0,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
+  },
+  {
+   "db_pending": false,
+   "name": "Denia Oingerang",
+   "initials": "DO",
+   "photo": "assets/agents/denia-oingerang.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 232,
+   "pct_called": 0.0043,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Jennifer Brancieri",
    "initials": "JB",
    "photo": "assets/agents/jennifer-ann-brancieri.jpg",
@@ -116,7 +156,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 4
+   "rank": 5
   },
   {
    "db_pending": true,
@@ -136,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -156,7 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -176,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -196,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -216,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -236,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -256,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -276,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -296,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -316,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -336,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -356,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -376,27 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Denia Oingerang",
-   "initials": "DO",
-   "photo": "assets/agents/denia-oingerang.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 232,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -456,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": true,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -736,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -756,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -776,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -796,27 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Tori Palmer",
-   "initials": "TP",
-   "photo": "assets/agents/tori-palmer.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 45,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 7
   }
  ],
  "call_tags": [
@@ -936,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 8,
-  "appointments": 2,
+  "calls": 13,
+  "appointments": 3,
   "tags": {
    "2027-Yes": 1,
    "2027-Maybe": 0,
