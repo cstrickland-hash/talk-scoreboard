@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:12:25Z",
+ "generated_at": "2026-12-07T19:43:27Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -58,6 +58,25 @@
    "rank": 1
   },
   {
+   "name": "Jennifer Brancieri",
+   "initials": "JB",
+   "photo": "assets/agents/jennifer-ann-brancieri.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 167,
+   "pct_called": 0.006,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
+  },
+  {
    "name": "Amy Marksberry",
    "initials": "AM",
    "photo": null,
@@ -74,7 +93,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Andrea Inman",
@@ -93,7 +112,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Angel Tadeo",
@@ -112,7 +131,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Annie Chen",
@@ -131,7 +150,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Anthony Cox",
@@ -150,7 +169,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Ashley Ing",
@@ -169,7 +188,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Audrey Alessi",
@@ -188,7 +207,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Bonnie Walker",
@@ -207,7 +226,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Brittany Fee",
@@ -226,7 +245,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Bruce Potter",
@@ -245,7 +264,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Caixin Zhang",
@@ -264,7 +283,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Chad Snater",
@@ -283,7 +302,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Daniel Perea",
@@ -302,7 +321,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Danielle Butler",
@@ -321,7 +340,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "David Hwang",
@@ -340,7 +359,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Denia Oingerang",
@@ -359,7 +378,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Devan Fenumiai",
@@ -378,7 +397,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Dustin Kyle Dyer",
@@ -397,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Ethan Hollandsworth",
@@ -416,7 +435,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Faye Falcon",
@@ -435,7 +454,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Hervick Fender",
@@ -454,7 +473,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "James Wong",
@@ -473,7 +492,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Jasmin Davis",
@@ -492,7 +511,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Jeffrey Trimble",
@@ -511,26 +530,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
-  },
-  {
-   "name": "Jennifer Brancieri",
-   "initials": "JB",
-   "photo": "assets/agents/jennifer-ann-brancieri.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 167,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Joey Carter Jr.",
@@ -549,7 +549,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Kristi Shumaker",
@@ -568,7 +568,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Kristina Lin",
@@ -587,7 +587,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Kylah Gruspe",
@@ -606,7 +606,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Liz Baird",
@@ -625,7 +625,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Matthew (Mateo) Ramirez",
@@ -644,7 +644,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Megan McDonnell",
@@ -663,7 +663,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Molly Amai",
@@ -682,7 +682,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Montana Martinez",
@@ -701,7 +701,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Oak Gjonaj",
@@ -720,7 +720,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Sadie Leavitt",
@@ -739,7 +739,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Sophia Cretu",
@@ -758,7 +758,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Teondra Mills",
@@ -777,7 +777,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Tiffany Kekumu",
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Tom Van",
@@ -815,7 +815,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Tori Palmer",
@@ -834,7 +834,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Tory Eborn",
@@ -853,7 +853,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "William Thompson",
@@ -872,7 +872,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Zain Zahid",
@@ -891,7 +891,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 2
+   "rank": 3
   }
  ],
  "call_tags": [
@@ -951,7 +951,7 @@
   }
  },
  "team": {
-  "calls": 0,
+  "calls": 1,
   "appointments": 1,
   "tags": {
    "2027-Yes": 0,
