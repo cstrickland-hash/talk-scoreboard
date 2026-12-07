@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T05:48:14Z",
- "mode": "PREVIEW",
- "phase": "pre",
+ "generated_at": "2026-12-07T18:12:25Z",
+ "mode": "LIVE",
+ "phase": "live",
  "challenge": {
   "name": "The 13 Days of Christmas",
   "tagline": "Mele Kalikimaka, Dec 7 to 20",
@@ -39,6 +39,25 @@
  },
  "rows": [
   {
+   "name": "Chris Finateri",
+   "initials": "CF",
+   "photo": "assets/agents/chris-finateri.jpg",
+   "calls": 0,
+   "appointments": 1,
+   "points": 10,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 0,
+   "db_count": 1018,
+   "pct_called": 0.0,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 1
+  },
+  {
    "name": "Amy Marksberry",
    "initials": "AM",
    "photo": null,
@@ -53,10 +72,9 @@
    "pct_called": 0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Andrea Inman",
@@ -69,14 +87,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 458,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Angel Tadeo",
@@ -89,14 +106,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 72,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Annie Chen",
@@ -109,14 +125,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 38,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Anthony Cox",
@@ -129,14 +144,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 1684,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Ashley Ing",
@@ -149,14 +163,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 507,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Audrey Alessi",
@@ -169,14 +182,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 929,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Bonnie Walker",
@@ -189,14 +201,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 463,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Brittany Fee",
@@ -209,14 +220,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 478,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Bruce Potter",
@@ -229,14 +239,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 236,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Caixin Zhang",
@@ -249,14 +258,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 10,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Chad Snater",
@@ -269,34 +277,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 2710,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
-  },
-  {
-   "name": "Chris Finateri",
-   "initials": "CF",
-   "photo": "assets/agents/chris-finateri.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Daniel Perea",
@@ -309,14 +296,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 601,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Danielle Butler",
@@ -329,14 +315,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 225,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "David Hwang",
@@ -349,14 +334,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 521,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Denia Oingerang",
@@ -369,14 +353,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 232,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Devan Fenumiai",
@@ -389,14 +372,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 288,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Dustin Kyle Dyer",
@@ -409,14 +391,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 1747,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Ethan Hollandsworth",
@@ -429,14 +410,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 305,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Faye Falcon",
@@ -449,14 +429,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 147,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Hervick Fender",
@@ -469,14 +448,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 293,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "James Wong",
@@ -489,14 +467,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 61,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Jasmin Davis",
@@ -509,14 +486,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 672,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Jeffrey Trimble",
@@ -529,14 +505,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 332,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Jennifer Brancieri",
@@ -549,14 +524,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 167,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Joey Carter Jr.",
@@ -569,14 +543,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 354,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Kristi Shumaker",
@@ -593,10 +566,9 @@
    "pct_called": 0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Kristina Lin",
@@ -609,14 +581,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 50,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Kylah Gruspe",
@@ -629,14 +600,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 61,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Liz Baird",
@@ -649,14 +619,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 373,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Matthew (Mateo) Ramirez",
@@ -669,14 +638,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 183,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Megan McDonnell",
@@ -689,14 +657,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 30,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Molly Amai",
@@ -709,14 +676,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 1833,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Montana Martinez",
@@ -729,14 +695,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 366,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Oak Gjonaj",
@@ -749,14 +714,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 241,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Sadie Leavitt",
@@ -769,14 +733,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 577,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Sophia Cretu",
@@ -789,14 +752,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 246,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Teondra Mills",
@@ -809,14 +771,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 1492,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Tiffany Kekumu",
@@ -829,14 +790,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 1123,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Tom Van",
@@ -849,14 +809,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 779,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Tori Palmer",
@@ -869,14 +828,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 45,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Tory Eborn",
@@ -889,14 +847,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 767,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "William Thompson",
@@ -909,14 +866,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 144,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   },
   {
    "name": "Zain Zahid",
@@ -929,14 +885,13 @@
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 0,
-   "db_count": 0,
-   "pct_called": 0,
+   "db_count": 154,
+   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": null,
-   "tagged_and_called": null,
-   "no_fub": false,
-   "rank": 1
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
   }
  ],
  "call_tags": [
@@ -945,11 +900,64 @@
   "2027-No"
  ],
  "reminder": "Morning reminder: don't forget to tag everyone you called yesterday in FUB (2027-Yes, 2027-Maybe or 2027-No).",
- "preview_note": "Official roster. Everyone starts at 0. Live Follow Up Boss numbers start Monday, Dec 7 at 12:00 AM HST.",
+ "db_lock": {
+  "locked_at": "2026-12-07T18:12:25Z",
+  "counts": {
+   "140": 0,
+   "128": 458,
+   "101": 72,
+   "123": 38,
+   "71": 463,
+   "82": 236,
+   "129": 10,
+   "8": 1018,
+   "51": 225,
+   "3": 521,
+   "68": 232,
+   "78": 288,
+   "90": 1747,
+   "120": 373,
+   "36": 305,
+   "135": 147,
+   "50": 601,
+   "70": 672,
+   "113": 332,
+   "88": 167,
+   "130": 354,
+   "141": 0,
+   "133": 50,
+   "136": 61,
+   "111": 183,
+   "125": 1833,
+   "117": 366,
+   "42": 577,
+   "131": 246,
+   "137": 1492,
+   "79": 1123,
+   "81": 779,
+   "103": 45,
+   "87": 767,
+   "124": 144,
+   "132": 154,
+   "99": 1684,
+   "138": 507,
+   "104": 929,
+   "97": 478,
+   "112": 2710,
+   "65": 293,
+   "96": 61,
+   "105": 30,
+   "54": 241
+  }
+ },
  "team": {
   "calls": 0,
-  "appointments": 0,
-  "tags": {},
+  "appointments": 1,
+  "tags": {
+   "2027-Yes": 0,
+   "2027-Maybe": 0,
+   "2027-No": 0
+  },
   "raffle_tickets": 0
  },
  "roster": [
