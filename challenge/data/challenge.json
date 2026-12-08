@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:55:52Z",
+ "generated_at": "2026-12-08T20:51:30Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 54,
+   "calls": 55,
    "appointments": 2,
-   "points": 128,
+   "points": 130,
    "yesterday_points": 114,
    "yesterday_calls": 47,
    "yesterday_appointments": 2,
-   "unique_called": 48,
+   "unique_called": 49,
    "db_count": 366,
-   "pct_called": 0.1311,
+   "pct_called": 0.1339,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -200,6 +200,26 @@
   },
   {
    "db_pending": false,
+   "name": "Denia Oingerang",
+   "initials": "DO",
+   "photo": "assets/agents/denia-oingerang.jpg",
+   "calls": 1,
+   "appointments": 1,
+   "points": 12,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 232,
+   "pct_called": 0.0043,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 9
+  },
+  {
+   "db_pending": false,
    "name": "Jeffrey Trimble",
    "initials": "JT",
    "photo": "assets/agents/jeffrey-trimble.jpg",
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -256,27 +276,47 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
-   "name": "Denia Oingerang",
-   "initials": "DO",
-   "photo": "assets/agents/denia-oingerang.jpg",
-   "calls": 1,
+   "name": "Dustin Kyle Dyer",
+   "initials": "DD",
+   "photo": "assets/agents/dustin-dyer.jpg",
+   "calls": 2,
    "appointments": 0,
-   "points": 2,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
+   "points": 4,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 1,
-   "db_count": 232,
-   "pct_called": 0.0043,
+   "db_count": 1747,
+   "pct_called": 0.0006,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 12
+  },
+  {
+   "db_pending": false,
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "assets/agents/sophia-cretu.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 246,
+   "pct_called": 0.0041,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 14
   },
   {
    "db_pending": true,
@@ -296,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -316,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -356,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -376,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -396,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -416,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -436,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -456,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -476,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -496,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -516,27 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Dustin Kyle Dyer",
-   "initials": "DD",
-   "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 1747,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": true,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -736,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -756,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -776,27 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Sophia Cretu",
-   "initials": "SC",
-   "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 246,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 15
   }
  ],
  "call_tags": [
@@ -936,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 97,
-  "appointments": 9,
+  "calls": 101,
+  "appointments": 10,
   "tags": {
    "2027-Yes": 8,
    "2027-Maybe": 0,
