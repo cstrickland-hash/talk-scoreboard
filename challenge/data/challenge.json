@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:00:23Z",
+ "generated_at": "2026-12-08T18:56:23Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -140,6 +140,26 @@
   },
   {
    "db_pending": false,
+   "name": "Tori Palmer",
+   "initials": "TP",
+   "photo": "assets/agents/tori-palmer.jpg",
+   "calls": 3,
+   "appointments": 1,
+   "points": 16,
+   "yesterday_points": 14,
+   "yesterday_calls": 2,
+   "yesterday_appointments": 1,
+   "unique_called": 3,
+   "db_count": 45,
+   "pct_called": 0.0667,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 6
+  },
+  {
+   "db_pending": false,
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
@@ -156,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 2,
-   "rank": 6
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -176,27 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 3,
    "tagged_and_called": 1,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Tori Palmer",
-   "initials": "TP",
-   "photo": "assets/agents/tori-palmer.jpg",
-   "calls": 2,
-   "appointments": 1,
-   "points": 14,
-   "yesterday_points": 14,
-   "yesterday_calls": 2,
-   "yesterday_appointments": 1,
-   "unique_called": 2,
-   "db_count": 45,
-   "pct_called": 0.0444,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 6
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 87,
+  "calls": 88,
   "appointments": 9,
   "tags": {
    "2027-Yes": 8,
