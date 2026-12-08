@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:44:06Z",
+ "generated_at": "2026-12-08T02:39:19Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -40,6 +40,46 @@
  "rows": [
   {
    "db_pending": false,
+   "name": "Tory Eborn",
+   "initials": "TE",
+   "photo": "assets/agents/tory-eborn.jpg",
+   "calls": 1,
+   "appointments": 2,
+   "points": 22,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 767,
+   "pct_called": 0.0013,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 1
+  },
+  {
+   "db_pending": false,
+   "name": "Montana Martinez",
+   "initials": "MM",
+   "photo": "assets/agents/montana-martinez.jpg",
+   "calls": 6,
+   "appointments": 1,
+   "points": 22,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 4,
+   "db_count": 366,
+   "pct_called": 0.0109,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
+  },
+  {
+   "db_pending": false,
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
@@ -56,7 +96,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 1
+   "rank": 3
   },
   {
    "db_pending": false,
@@ -72,26 +112,6 @@
    "unique_called": 11,
    "db_count": 373,
    "pct_called": 0.0295,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 1
-  },
-  {
-   "db_pending": false,
-   "name": "Tory Eborn",
-   "initials": "TE",
-   "photo": "assets/agents/tory-eborn.jpg",
-   "calls": 0,
-   "appointments": 2,
-   "points": 20,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 767,
-   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -116,7 +136,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 4
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -136,7 +156,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 2,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
@@ -156,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
@@ -176,7 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 7
+   "rank": 8
   },
   {
    "db_pending": false,
@@ -196,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 7
+   "rank": 8
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": true,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -296,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -316,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -336,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -356,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -376,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -396,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -456,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": true,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -716,27 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
-  },
-  {
-   "db_pending": false,
-   "name": "Montana Martinez",
-   "initials": "MM",
-   "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 366,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -756,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -776,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   }
  ],
  "call_tags": [
@@ -936,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 38,
-  "appointments": 6,
+  "calls": 45,
+  "appointments": 7,
   "tags": {
    "2027-Yes": 5,
    "2027-Maybe": 0,
