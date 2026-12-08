@@ -3,7 +3,7 @@ Used by ci/challenge_email.py and the daily 9 AM email builder. Gmail strips vid
   YouTube clips  -> the official studio upload's own still image (i.ytimg.com), linked to the official clip
   official GIFs  -> the verified studio channel's own GIPHY GIF (200 px wide), linked to its GIPHY page
   stock footage  -> the real-person still from Pexels footage (hosted on the Pages site), linked to the Pexels page
-Nothing is drawn or AI-made. Set CHALLENGE_PAGE_BASE to preview before the media files are published."""
+The page preview shows photorealistic AI versions (type ai_realistic) for idea review; the email always uses the official `alt` of each character. Set CHALLENGE_PAGE_BASE to preview before the media files are published."""
 import html, os, re
 PAGE = os.environ.get("CHALLENGE_PAGE_BASE", "https://cstrickland-hash.github.io/talk-scoreboard/challenge/").rstrip("/") + "/"
 e = html.escape
@@ -26,6 +26,7 @@ def email_card(q, *, S, F, ink, muted, accent, bg, border, label="CHRISTMAS QUOT
     """One table row (<tr>) with the real still, the quote and its attribution. S and F are font-family css strings."""
     m = q.get("media")
     if not m: return ""
+    if m.get("type") == "ai_realistic": m = m["alt"]  # the team email uses the official still or GIF; AI versions are for idea review only
     src, w, link, lab, cap = asset(m)
     film = m.get("film", ""); who = m.get("credit", "")
     alt = nodash(f'{q["character"]}, {film}')

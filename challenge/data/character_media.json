@@ -1,5 +1,5 @@
 {
- "rule": "REAL MEDIA ONLY (Christopher, Dec 8 2026). Every character shown on the 13 Days of Christmas page, daily boxes, quote archive and the 9 AM email must be real: real film characters come from the rights holder's own hosted media (the studio's verified YouTube channel, or a verified studio GIPHY channel); real people come from royalty-free stock footage or photos (Pexels or Pixabay). Nothing drawn, animated by us, or AI-made. Never download and rehost movie footage. A character that cannot be sourced this way is not used.",
+ "rule": "CHARACTER MEDIA RULE (updated by Christopher, Dec 8 2026, t7249u). The main visual for every character on the 13 Days of Christmas page, daily boxes and quote archive is a PHOTOREALISTIC AI generated version (a generated still plus a short generated live action loop, made with Grok Imagine) that looks like the real thing. These are for idea review and are not to be shared outside the preview, so AI generation is allowed. Never cartoon, drawn, illustrated, 3D animated or clip art. Each AI asset keeps the official source (studio or network YouTube clip, verified studio GIPHY GIF, or royalty free Pexels footage) as an alternate in `alt`, which is also linked as the original scene. The 9 AM email keeps using the official stills and GIFs (the `alt`), because the email goes to the team and AI is for idea review only. Never download and rehost movie footage.",
  "date_adopted": "2026-12-08",
  "allowed": {
   "youtube": {
@@ -36,6 +36,39 @@
     "Pixabay"
    ],
    "checks": "file exists in challenge/media; license and creator recorded"
+  },
+  "ai_realistic": {
+   "generators": [
+    "Grok Imagine (AI generated, photorealistic)"
+   ],
+   "required_fields": [
+    "id",
+    "owner",
+    "style",
+    "prompt",
+    "src",
+    "still",
+    "alt",
+    "film"
+   ],
+   "style": "photorealistic",
+   "banned_words": [
+    "cartoon style",
+    "cartoon,",
+    "animated",
+    "illustration of",
+    "drawn",
+    "sketch",
+    "clip art",
+    "vector",
+    "3d render",
+    "pixar",
+    "anime",
+    "comic",
+    "watercolor",
+    "painting"
+   ],
+   "checks": "style is photorealistic; prompt asks for photorealistic and says it is not a cartoon or illustration; src mp4 and still jpg exist in challenge/media/ai and are a sane size; the still is not flat or line art (color count and edge test) and is reviewed by a person on the character sheet; alt (official source) still passes its own live check"
   }
  },
  "banned": [
@@ -54,7 +87,8 @@
     1,
     8,
     14
-   ]
+   ],
+   "ai": "buddy"
   },
   "The Grinch": {
    "source": "How the Grinch Stole Christmas (2000), Jim Carrey, Universal Pictures",
@@ -63,7 +97,8 @@
     2,
     7,
     13
-   ]
+   ],
+   "ai": "grinch"
   },
   "Frosty": {
    "source": "Frosty the Snowman (1969), as aired and promoted by Freeform and CBS",
@@ -71,7 +106,8 @@
    "days": [
     3,
     9
-   ]
+   ],
+   "ai": "frosty"
   },
   "Santa": {
    "source": "Real person, royalty-free stock video (Kampus Production, Pexels)",
@@ -80,7 +116,8 @@
     4,
     10
    ],
-   "teaser": true
+   "teaser": true,
+   "ai": "santa"
   },
   "Harry & Marv": {
    "source": "Home Alone 2: Lost in New York (1992), 20th Century Studios",
@@ -88,7 +125,8 @@
    "days": [
     5,
     11
-   ]
+   ],
+   "ai": "harry-marv"
   },
   "Rudolph": {
    "source": "Rudolph the Red-Nosed Reindeer (1964), as aired and promoted by CBS and Freeform",
@@ -96,7 +134,8 @@
    "days": [
     6,
     12
-   ]
+   ],
+   "ai": "rudolph"
   }
  }
 }
