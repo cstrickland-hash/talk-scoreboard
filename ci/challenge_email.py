@@ -3,6 +3,9 @@
 Usage: python3 ci/challenge_email.py [--json path] [--out dir] [--practice]
 Writes <out>/latest.html, <out>/latest.txt, <out>/latest-subject.txt. Sends nothing."""
 import html, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from character_media import email_card, asset, nodash
+e_ = lambda x: x
 from datetime import datetime
 from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -103,11 +106,10 @@ elif preview:
 villain = ""
 if adv:
     v = adv["quote"]; s_ = adv["song"]
-    villain = (f'<tr><td style="background:{EM};padding:30px 30px;text-align:center">'
-               f'<div style="{S}font-size:10px;letter-spacing:2.6px;color:{GOLD}">CHRISTMAS QUOTE OF THE DAY · {e(dnum.upper())}</div>'
-               f'<div style="{F}font-size:26px;font-style:italic;color:#FBF3E0;margin-top:14px;line-height:1.25">“{e(v["line"])}”</div>'
-               f'<div style="{S}font-size:12px;letter-spacing:1.6px;color:{GOLD2};margin-top:12px">— {e(v["character"]).upper()}</div>'
-               f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:14px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div>'
+    cardrow = email_card(v, S=S, F=F, ink="#FBF3E0", muted="#b9b19f", accent=GOLD2, bg=EM, border=GOLD, label=f"CHRISTMAS QUOTE OF THE DAY · {dnum.upper()}")
+    villain = (cardrow +
+               f'<tr><td style="background:{EM};padding:4px 30px 28px;text-align:center">'
+               f'<div style="{S}font-size:11.5px;color:#b9b19f;margin-top:10px">Today\u2019s song: {e(s_["title"])}, {e(s_["artist"])}. Plays on the live page.</div>'
                f'</td></tr>')
     body = e(adv["body"]); extra = adv.get("extra") or ""
     if extra == "leader" and rows: body += f' Right now that is <b>{e(rows[0]["name"])}</b>.'
@@ -161,6 +163,7 @@ html_out = f'''<!doctype html><html><head><meta charset="utf-8"><meta name="view
 txt = [f"The 13 Days of Christmas · {daytxt}", ("SAMPLE DATA. Fictional names, not real agents. Live numbers start Mon Dec 7." if sample else f"Official roster: {len(rows)} agents, everyone at 0. Live numbers start Mon Dec 7." if preview else ""), "Good morning. " + reminder, ""]
 if leaders: txt += ["Top 3: " + " · ".join(f'{ord_(r.get("rank") or k + 1)} {r["name"]} ({fmt(r.get("calls"))} {'call' if r.get('calls')==1 else 'calls'}, {fmt(r.get("appointments"))} {'appt' if r.get('appointments')==1 else 'appts'}, {fmt(r.get("points"))} {'point' if r.get('points')==1 else 'points'})' for k, r in enumerate(leaders)), ""]
 for r in rows: txt.append(f'{r["rank"]}. {r["name"]}: {fmt(r["points"])} pts ({fmt(r["calls"])} calls, {fmt(r["appointments"])} appts){" · raffle ticket" if r.get("raffle") else ""}')
+if adv: txt += ["", f'Quote of the day ({e_(adv["quote"]["character"])}): "{nodash(adv["quote"]["line"])}"', "Watch it: " + asset(adv["quote"]["media"])[2]]
 txt += ["", "Live leaderboard: " + PAGE, "", "Know who's ready to move. Build stronger relationships. Happy dialing & Mele Kalikimaka!"]
 subj = ("PRACTICE - " if PRACTICE else "") + f"The 13 Days of Christmas leaderboard · {gen.strftime('%a %b %-d')}" + (" (SAMPLE DATA)" if sample else "")
 os.makedirs(OUTD, exist_ok=True)

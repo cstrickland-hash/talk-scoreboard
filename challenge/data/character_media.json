@@ -1,0 +1,102 @@
+{
+ "rule": "REAL MEDIA ONLY (Christopher, Dec 8 2026). Every character shown on the 13 Days of Christmas page, daily boxes, quote archive and the 9 AM email must be real: real film characters come from the rights holder's own hosted media (the studio's verified YouTube channel, or a verified studio GIPHY channel); real people come from royalty-free stock footage or photos (Pexels or Pixabay). Nothing drawn, animated by us, or AI-made. Never download and rehost movie footage. A character that cannot be sourced this way is not used.",
+ "date_adopted": "2026-12-08",
+ "allowed": {
+  "youtube": {
+   "owners": [
+    "Warner Bros. Entertainment",
+    "Universal Pictures",
+    "20th Century Studios",
+    "Disney",
+    "Illumination",
+    "Paramount Pictures",
+    "Sony Pictures Entertainment",
+    "Lionsgate Movies",
+    "Amblin",
+    "Freeform",
+    "CBS"
+   ],
+   "checks": "oEmbed 200 and author equals owner; playableInEmbed true; no country restriction for US; status OK; also play it once in the page (Universal Pictures At Home clips report embeddable but fail with player error 150, so that channel is not used)"
+  },
+  "giphy": {
+   "usernames": [
+    "homealone",
+    "universalpictures",
+    "illumination",
+    "20thcenturystudios",
+    "disney",
+    "grinchmovie",
+    "drseuss"
+   ],
+   "checks": "giphy.com gif page uploader is a verified partner channel in this list; mp4 and 200w.gif return 200"
+  },
+  "stock_video": {
+   "owners": [
+    "Pexels",
+    "Pixabay"
+   ],
+   "checks": "file exists in challenge/media; license and creator recorded"
+  }
+ },
+ "banned": [
+  "challenge/img/cast",
+  "challenge/img/villains",
+  "AI-generated sprites",
+  "hand-drawn characters",
+  "CSS or canvas character animation"
+ ],
+ "when_adding_a_new_character": "1) Find the official clip or GIF (python3 ci/check_character_media.py --find is not automated: search the studio's verified channel). 2) Add the media object to the quote in challenge/data/advent.json. 3) Run python3 ci/check_character_media.py and fix every FAIL. 4) Add an entry below. Do not publish a day that fails.",
+ "characters": {
+  "Buddy the Elf": {
+   "source": "Elf (2003), Warner Bros.",
+   "channel": "Warner Bros. Entertainment (YouTube)",
+   "days": [
+    1,
+    8,
+    14
+   ]
+  },
+  "The Grinch": {
+   "source": "How the Grinch Stole Christmas (2000), Jim Carrey, Universal Pictures",
+   "channel": "Universal Pictures (YouTube)",
+   "days": [
+    2,
+    7,
+    13
+   ]
+  },
+  "Frosty": {
+   "source": "Frosty the Snowman (1969), as aired and promoted by Freeform and CBS",
+   "channel": "Freeform and CBS (verified YouTube channels that air the special)",
+   "days": [
+    3,
+    9
+   ]
+  },
+  "Santa": {
+   "source": "Real person, royalty-free stock video (Kampus Production, Pexels)",
+   "channel": "Pexels",
+   "days": [
+    4,
+    10
+   ],
+   "teaser": true
+  },
+  "Harry & Marv": {
+   "source": "Home Alone 2: Lost in New York (1992), 20th Century Studios",
+   "channel": "Home Alone (verified GIPHY partner channel)",
+   "days": [
+    5,
+    11
+   ]
+  },
+  "Rudolph": {
+   "source": "Rudolph the Red-Nosed Reindeer (1964), as aired and promoted by CBS and Freeform",
+   "channel": "CBS and Freeform (verified YouTube channels that air the special)",
+   "days": [
+    6,
+    12
+   ]
+  }
+ }
+}
