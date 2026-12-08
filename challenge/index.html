@@ -322,7 +322,7 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
  <div class="advent" id="cal"></div>
 </section>
 <section id="quotes">
- <div class="sec-head"><div class="eyebrow">Christmas quote of the day</div><h2>The quote archive</h2><p>Famous Christmas characters, lightly edited for real estate. A new one every morning. Every character is a photorealistic AI concept for this preview, with a link to the original scene.</p></div>
+ <div class="sec-head"><div class="eyebrow">Christmas quote of the day</div><h2>The quote archive</h2><p>Famous Christmas characters, lightly edited for real estate. A new one every morning. Each character links to the original scene.</p></div>
  <div class="qarch" id="qarch"></div>
 </section>
 <section id="hosts">
@@ -465,13 +465,14 @@ function dyn(d){if(d.extra==='leader'&&LB.rows[0])return ' Right now that is <b>
 function fill(pf,d,label){$(pf+'ty').textContent=label;$(pf+'tt').textContent=d.title;$(pf+'body').innerHTML=esc(d.body)+(d.extra?dyn(d):'');
  var a=$(pf+'ans'),r=$(pf+'rev'),isA=/^A:/.test(d.extra||'');a.hidden=true;r.hidden=!isA;a.textContent=isA?d.extra:'';r.onclick=function(){a.hidden=false;r.hidden=true};
  $(pf+'sg').innerHTML='Song of the day: <b>'+esc(d.song.title)+'</b>, '+esc(d.song.artist)}
-function openDay(n){var d=ADVD[n-1];if(!d||n>TDAY)return;var g=$('dlg');fill('d',d,dlab(d)+' \u00b7 '+d.type);g.showModal?g.showModal():g.setAttribute('open','')}
-function renderToday(){var tz=!TDAY&&TEASER;if(tz){fill('t',{title:TEASER.title,body:TEASER.body,song:TEASER.song},'Today\u2019s box \u00b7 Sneak peek \u00b7 starts Monday, Dec 7');renderChar(null,true)}else{var d=ADVD[CUR-1];fill('t',d,'Today\u2019s box \u00b7 '+dlab(d)+' \u00b7 '+d.type);renderChar(d,false)}}
+function openDay(n){var d=ADVD[n-1];if(!d||n>TDAY)return;if(d.type==='Agent spotlight')return;var g=$('dlg');fill('d',d,dlab(d)+(d.type==='Agent spotlight'?'':' \u00b7 '+d.type));g.showModal?g.showModal():g.setAttribute('open','')}
+function renderToday(){var tz=!TDAY&&TEASER;var tp=document.querySelector('.panel.today');if(tp)tp.hidden=!tz&&!!ADVD[CUR-1]&&ADVD[CUR-1].type==='Agent spotlight'; // Christopher, Dec 8 2026: no agent spotlight on the page
+ if(tz){fill('t',{title:TEASER.title,body:TEASER.body,song:TEASER.song},'Today\u2019s box \u00b7 Sneak peek \u00b7 starts Monday, Dec 7');renderChar(null,true)}else{var d=ADVD[CUR-1];fill('t',d,'Today\u2019s box \u00b7 '+dlab(d)+' \u00b7 '+d.type);renderChar(d,false)}}
 function stillOf(m){return m.still}
 function renderQuotes(){$('qarch').innerHTML=ADVD.map(function(d){if(d.day>TDAY)return '<div class="qa lk" title="Opens '+esc(dlab(d))+'">'+(d.day>13?'Finale':'Day '+d.day)+' \u00b7 Dec '+(+d.date.slice(8))+'</div>';var q=d.quote;
  return '<div class="qa"><span class="th"><img src="'+esc(stillOf(q.media))+'" alt="'+esc(q.character)+'" loading="lazy" decoding="async"></span><div><q>'+ql(q.line)+'</q><small>'+esc(dlab(d))+' \u00b7 '+esc(q.character)+'</small></div></div>'}).join('')}
 function renderAdvent(){var h='';ADVD.forEach(function(d){var open=d.day<=TDAY,today=d.day===TDAY;
-  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open?esc(d.type):'')+'</span><span class="n"><small>'+(d.day>13?'Bonus':'Day')+'</small>'+(d.day>13?'Finale':d.day)+'</span><span class="tt">'+(open?esc(d.title):'Opens Dec '+(+d.date.slice(8)))+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';});
+  h+='<button type="button" class="tile'+(open?'':' locked')+(today?' today':'')+'" data-d="'+d.day+'"'+(open?'':' aria-disabled="true"')+'><span class="ty">'+(open&&d.type!=='Agent spotlight'?esc(d.type):'')+'</span><span class="n"><small>'+(d.day>13?'Bonus':'Day')+'</small>'+(d.day>13?'Finale':d.day)+'</span><span class="tt">'+(open?/spotlight/i.test(d.title)?'':esc(d.title):'Opens Dec '+(+d.date.slice(8)))+'</span>'+(open?'<span class="song">\u266b '+esc(d.song.title)+'</span>':'')+'</button>';});
  var cal=$('cal');cal.innerHTML=h;cal.onclick=function(e){var t=e.target.closest('.tile');if(t)openDay(+t.dataset.d)};
  renderQuotes();renderToday();showSong(ADVD[CUR-1])}
 fetch(ADV+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(a){ADVD=a.days;TEASER=a.teaser;renderAdvent();if(qs.get('noyt'))return;
