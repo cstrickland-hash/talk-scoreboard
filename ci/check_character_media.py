@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Gate for the 13 Days of Christmas character media (Christopher, Dec 8 2026: photorealistic AI versions for idea review; official media kept as the alternate).
+"""Gate for the 13 Days of Christmas character media (Christopher, Dec 8 2026, 12:47 PM: official movie stills and clips of the actual characters are the primary media; AI generated images are not allowed on the page).
 Usage: python3 ci/check_character_media.py [--offline]
 Reads challenge/data/advent.json + challenge/data/character_media.json. Exit 1 if any quote has no media, media from a
-source that is not allowed, media that is not live (404, not embeddable, region limited), or an AI asset that is not
-photorealistic (cartoon words in the prompt, wrong style, missing files, flat or line art look). Also fails if the old drawn
+source that is not allowed, media that is not live (404, not embeddable, region limited), or any
+AI generated media (type ai_realistic, challenge/media/ai files, or AI wording on the page). Also fails if the old drawn
 character art folders come back. Sends nothing, changes nothing."""
 import json, os, re, sys, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,7 +58,8 @@ def check(tag, q):
     if not m: return bad(tag, f"{q.get('character')} has no media")
     t = m.get("type"); al = reg["allowed"].get(t)
     if not al: return bad(tag, f"media type {t!r} is not allowed (cartoon, drawn or other art is blocked)")
-    if t == "ai_realistic": return check_ai(tag, q, m, al)
+    if t == "ai_realistic": return bad(tag, "AI generated media is not allowed on the page; use the official still or clip of the actual character")
+    if "media/ai/" in json.dumps(m): return bad(tag, "references an AI media file (challenge/media/ai)")
     if t == "youtube":
         if m["owner"] not in al["owners"]: return bad(tag, f"owner {m['owner']!r} not in the official channel list")
         if OFFLINE: return ok(tag, f"youtube {m['id']} (offline, not verified)")
@@ -94,11 +95,18 @@ def check(tag, q):
         ok(tag, f"stock {m['src']} {m['owner']} / {m['creator']}")
 for d in adv["days"]: check(f"day {d['day']} ({d['quote']['character']})", d["quote"])
 if adv.get("teaser"): check("teaser", adv["teaser"]["quote"])
-for banned in ("challenge/img/cast", "challenge/img/villains", "challenge/img/grump.png"):
+for banned in ("challenge/img/cast", "challenge/img/villains", "challenge/img/grump.png", "challenge/media/ai"):
     if os.path.exists(os.path.join(ROOT, banned)): bad("banned art", banned + " exists (drawn or AI character art)")
 idx = open(os.path.join(ROOT, "challenge/index.html")).read()
 for s in ("img/cast/", "img/villains/", "m-walk", "class=\"actor"):
     if s in idx: bad("page", f"index.html still references drawn character art ({s})")
+for s in ("media/ai/", "ai_realistic"):
+    if s in idx: bad("page", f"index.html still references AI generated character media ({s})")
+import re as _re
+_foot = _re.search(r"<footer>(.*?)</footer>", idx, _re.S)
+if _foot and _re.search(r"\bAI\b|generated|idea review", _foot.group(1)): bad("page", "footer still has AI or idea review wording")
+else: ok("page", "footer has no AI wording")
+if "ai_realistic" in json.dumps(adv): bad("data", "advent.json still contains AI generated media")
 known = set(reg["characters"])
 for d in adv["days"]:
     if d["quote"]["character"] not in known: bad(f"day {d['day']}", f"{d['quote']['character']!r} is not in character_media.json characters")

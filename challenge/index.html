@@ -242,6 +242,36 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
  .right{overflow-y:auto;scrollbar-width:none}.right::-webkit-scrollbar{display:none}
  body.tv{overflow:hidden}body.tv #more,body.tv footer{display:none}
 }
+/* bigger scoreboard (Christopher, Dec 8 2026 12:46 PM): on desktops and TVs the leaderboard takes most of the first screen; the top 3 ornaments and the side column are secondary */
+@media (min-width:1100px) and (min-height:540px){
+ .screen{grid-template-columns:minmax(0,3.1fr) minmax(0,1fr);gap:1.1rem;padding:0 1.8rem 1rem}
+ .left{gap:.55rem}
+ .podium{gap:2.6rem;padding-top:0}
+ .orn-h.t1{--s:3.7rem;--l:1rem;width:10rem}.orn-h.t2,.orn-h.t3{--s:3rem;--l:.45rem;width:9rem}
+ .orn-h .lbl{margin-top:.35rem}.orn-h .nm2{font-size:1rem}.orn-h.t1 .nm2{font-size:1.15rem}
+ .orn-h .ct{font-size:.66rem}.orn-h .pl{font-size:.52rem;letter-spacing:.16em}
+ .board{padding:.9rem 1.1rem 0}
+ .thead,.row{grid-template-columns:3.8rem minmax(15rem,1fr) 4.8rem 4.8rem 6.4rem 9rem 5.4rem;gap:.5rem}
+ .thead{font-size:.86rem;letter-spacing:.18em}
+ .row{height:4.7rem}
+ .rk{width:3rem;height:3rem;font-size:1.25rem}
+ .nm{gap:1rem}.nm .avs{width:3.3rem;height:3.3rem;font-size:1rem}
+ .nm span.t{font-size:1.7rem}.nm small{font-size:.85rem}
+ .row .n{font-size:1.55rem}.row .pts{font-size:2.15rem}
+ .dbc .bar{height:.55rem}.dbc small{font-size:.8rem}
+ .tix{font-size:.85rem}
+ .bfoot{font-size:.9rem}.bfoot b{font-size:1.2rem}
+ .right{gap:.7rem}
+ .today{padding:.7rem 1rem .8rem}.today h3{font-size:1.45rem}.today p{margin-top:.35rem;font-size:.88rem;line-height:1.4}.sg{margin-top:.45rem;font-size:.74rem}
+ .char{padding:.7rem 1rem .8rem}.charrow{gap:.8rem;margin-top:.5rem}
+ .cm{height:9rem;max-width:50%}
+ .qt q{font-size:1.1rem}.qt cite{font-size:.66rem;margin-top:.45rem}.qt small{font-size:.62rem}
+ .player{padding:.6rem .9rem;gap:.8rem}
+ .player .yt,.player .yt iframe,.player .yt>div{width:120px;height:120px}
+ .player h4{font-size:1.05rem}.player p{font-size:.74rem}
+ .prizeline{padding:.55rem .9rem;font-size:.74rem}
+ #more .prizes{max-width:60rem;margin-left:auto;margin-right:auto}
+}
 /* phones and tablets: one column, the board is a scrolling panel */
 @media (max-width:1099.98px){
  html{font-size:15px}
@@ -269,6 +299,37 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
  .orn-h .nm2{font-size:1rem;white-space:normal;overflow:visible}.orn-h.t1 .nm2{font-size:1.15rem}.orn-h .ct{font-size:.66rem}.orn-h .pl{font-size:.52rem;letter-spacing:.16em}
  .qt q{font-size:1.3rem}.sec-head h2{font-size:2.1rem}
 }
+/* top 3 wreath hero (Christopher, Dec 8 2026 12:56 PM): the top 3 is the main thing everyone is there for. A big 1st place photo inside a lush evergreen wreath with a red velvet bow, 2nd and 3rd below */
+#first>.podium{--wr:24rem;--p1:calc(var(--wr)*.49);--wtop:0rem;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-items:center;align-items:start;column-gap:.6rem;row-gap:.2rem;padding:0 .4rem .6rem;flex:none}
+#first>.podium:before{display:none}
+#first>.podium .wr{position:absolute;left:50%;top:var(--wtop);transform:translateX(-50%);width:var(--wr);height:auto;z-index:0;pointer-events:none;filter:drop-shadow(0 .8rem 1.2rem rgba(0,0,0,.45))}
+#first>.podium .orn-h{position:relative;z-index:1;animation:none;display:flex;flex-direction:column;align-items:center;width:auto;min-width:0}
+#first>.podium .orn-h .rbn,#first>.podium .orn-h .cap{display:none}
+#first>.podium .orn-h .ball{background:none!important;box-shadow:none;width:var(--p);height:var(--p)}
+#first>.podium .orn-h .ball:before,#first>.podium .orn-h .ball:after{display:none}
+#first>.podium .orn-h .ph{width:100%;height:100%;border:.3rem solid #E3C878;box-shadow:0 0 0 2px rgba(90,64,20,.75),0 .8rem 1.6rem rgba(0,0,0,.5)}
+#first>.podium .orn-h .lbl{margin-top:.45rem;text-align:center;max-width:100%}
+#first>.podium .orn-h.t1{grid-column:1/3;grid-row:1;order:1;--p:var(--p1);padding-top:calc(var(--wtop) + var(--wr)*.535 - var(--p1)/2)}
+#first>.podium .orn-h.t2{grid-column:1;grid-row:2;order:2;--p:calc(var(--wr)*.31)}
+#first>.podium .orn-h.t3{grid-column:2;grid-row:2;order:3;--p:calc(var(--wr)*.31)}
+#first>.podium .orn-h.t2 .ph{border-color:#D9DDE3}
+#first>.podium .orn-h.t3 .ph{border-color:#D99A66}
+#first>.podium .orn-h .pl{font-size:.85rem;letter-spacing:.26em}
+#first>.podium .orn-h .nm2{font-size:1.9rem;white-space:normal}
+#first>.podium .orn-h .ct{font-size:1.05rem}
+#first>.podium .orn-h.t1 .lbl{margin-top:calc(var(--wr)*.23)}
+#first>.podium .orn-h.t1 .pl{font-size:1.05rem;color:#F3D88E}
+#first>.podium .orn-h.t1 .nm2{font-size:3rem;line-height:1.05}
+#first>.podium .orn-h.t1 .ct{font-size:1.35rem}
+/* desktop and TV: wreath hero on the left, big scoreboard beside it, slim side column */
+@media (min-width:1100px) and (min-height:540px){
+ #first{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,3.3fr) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr);column-gap:1rem;padding:0 1.6rem 1rem}
+ #first>.stripe{grid-column:1/4;grid-row:1;margin:0 -1.6rem}
+ #first>header.top{grid-column:1/4;grid-row:2}
+ #first>.remind,#first>.sample{grid-column:1/4;grid-row:3}
+ #first>.podium{grid-column:1;grid-row:4;align-content:center;--wr:clamp(22rem,min(41vh,29vw),40rem)}
+ #first>main.screen{grid-column:2/4;grid-row:4;padding:0;min-height:0}
+}
 @media (prefers-reduced-motion:reduce){.chip.live i{animation:none}}
 </style>
 </head>
@@ -289,9 +350,9 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
 </header>
 <div class="remind" id="remind" hidden></div>
 <div class="sample" id="sample" hidden></div>
+<div class="podium" id="podium" hidden></div>
 <main class="screen">
  <section class="left">
-  <div class="podium" id="podium" hidden></div>
   <div class="panel board">
    <div class="thead"><span class="c">Rank</span><span>Agent</span><span class="n">Calls</span><span class="n">Appts</span><span class="n">Points</span><span class="hm">Database called</span><span class="n hm">Raffle</span></div>
    <div id="rows" tabindex="0" aria-label="Leaderboard, scrolls automatically"></div>
@@ -343,7 +404,7 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
 <footer>
  <p id="fine"></p>
  <p id="credit"></p>
- <p>Characters: photorealistic AI generated concepts made for idea review, not for sharing; each one links to the original scene from the studio's own channel. Nothing is drawn or cartoon. Quotes are affectionate parodies.</p>
+ <p>Character images from the original films. Quotes are affectionate parodies.</p>
  <p>&copy; 2026 Talk Realty &middot; Mele Kalikimaka</p>
 </footer>
 <dialog id="dlg"><div class="dlg"><button class="x" type="button" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button><div class="eyebrow" id="dty"></div><h3 id="dtt"></h3><p id="dbody"></p><p class="ans" id="dans" hidden></p><button class="reveal" id="drev" type="button" hidden>Reveal the answer</button><div class="sg" id="dsg"></div><button class="next" type="button" id="dnext">Close</button></div></dialog>
@@ -376,7 +437,9 @@ tick();setInterval(tick,1000);
 /* ---------- music: official YouTube embeds via the IFrame Player API ----------
    Tries to autoplay with sound. Browsers usually block that, so it then starts on the first tap, click,
    key press or scroll anywhere (scroll is best effort; some browsers only count taps and keys).
-   Fades in, fades out over the last 6 seconds, stops at the end. Mute choice is remembered. */
+   Christopher, Dec 8 2026 12:54 PM: music should always be playing. Autoplay with sound on load; if blocked, start on the
+   first interaction of any kind (tap, click, touch, key, scroll, wheel, mousemove). Loop the track, never stop between songs
+   or days, and keep playing through the 60 second data refresh (the refresh only updates the board data). */
 var ADVD=[],yt=null,ytOK=false,started=false,muted=false,curSong=null,fadeTimer=null,ended=false,useFallback=false;
 var fb=document.getElementById('fallback'),wantPlay=false;window.ddcAudio={state:'idle'};
 function setBtn(on){window.ddcAudio.state=on?'playing':(ended?'ended':'paused')}
@@ -396,7 +459,7 @@ function startSound(){ended=false;wantPlay=true;
 function stopSound(byUser){if(useFallback){fadeTo(0,600,function(){fb.pause()})}else if(ytOK){fadeTo(0,600,function(){yt.pauseVideo()})}setBtn(false)}
 window.ddcGesture=function(){gesture()};
 function gesture(){if(audible()){removeG();return}window.ddcAudio.via='gesture';startSound();setTimeout(function(){if(audible())removeG()},1500)}
-var GEV=['pointerdown','keydown','touchstart'];
+var GEV=['pointerdown','mousedown','click','keydown','keyup','touchstart','touchend','touchmove','wheel','scroll','mousemove','pointermove'];
 function addG(){GEV.forEach(function(e){document.addEventListener(e,gesture,{passive:true,capture:true})})}
 function removeG(){GEV.forEach(function(e){document.removeEventListener(e,gesture,{capture:true})})}
 addG(); // the first tap anywhere (normally See the Scoreboard) starts the song if autoplay was blocked
@@ -406,7 +469,7 @@ function loadDay(n,play){var d=ADVD[n-1];if(!d)return;showSong(d);ended=false;
  if(ytOK&&!useFallback){if(play){yt.loadVideoById(d.song.youtube);yt.unMute();yt.setVolume(VOL);started=true;setBtn(true);guard()}else yt.cueVideoById(d.song.youtube)}
  else if(play)startSound()}
 function ql(t){var i=0;return esc(nd(t)).replace(/&quot;|"/g,function(){return (i++%2)?'\u2019':'\u2018'})}
-function goFallback(){useFallback=true;var pl=document.querySelector('.player');if(pl)pl.classList.add('fbmode');fb.preload='auto';if(curSong)showSong(curSong);document.getElementById('credit').innerHTML='Fallback music: &ldquo;Carol of the Bells (Rock Version)&rdquo; by Alexander Nakarada, CC BY 4.0.'}
+function goFallback(){useFallback=true;var pl=document.querySelector('.player');if(pl)pl.classList.add('fbmode');fb.preload='auto';fb.loop=true;if(curSong)showSong(curSong);document.getElementById('credit').innerHTML='Fallback music: &ldquo;Carol of the Bells (Rock Version)&rdquo; by Alexander Nakarada, CC BY 4.0.'}
 var YTH=[];window.ddcOnYT=function(f){if(window.YT&&YT.Player&&YT.loaded)f();else YTH.push(f)};
 window.onYouTubeIframeAPIReady=function(){setTimeout(function(){YTH.splice(0).forEach(function(f){try{f()}catch(_){}})},0);var d=ADVD[CUR-1];
  yt=new YT.Player('yt',{width:200,height:200,videoId:d?d.song.youtube:'VO3ZF92I-_I',playerVars:{autoplay:0,mute:0,playsinline:1,rel:0,controls:1,fs:0},
@@ -414,12 +477,12 @@ window.onYouTubeIframeAPIReady=function(){setTimeout(function(){YTH.splice(0).fo
      // on-load attempt: unmuted only. If the browser refuses (or mutes it), stop and wait for the first tap.
      yt.unMute();yt.setVolume(VOL);yt.playVideo();
      var tries=0,chk=setInterval(function(){tries++;if(wantPlay){clearInterval(chk);return}if(audible()){clearInterval(chk);started=true;window.ddcAudio.via='autoplay';window.ddcAudio.autoplay='allowed';setBtn(true);removeG()}else if(tries>=8||(playing()&&yt.isMuted())){clearInterval(chk);yt.pauseVideo();setBtn(false);window.ddcAudio.autoplay='blocked'}},500)},
-   onStateChange:function(e){if(e.data===0){ended=true;started=false;setBtn(false)}else if(e.data===1){if(wantPlay&&yt.isMuted())yt.unMute();setBtn(!yt.isMuted())}},
+   onStateChange:function(e){if(e.data===0){ended=false;yt.seekTo(0,true);yt.playVideo();if(yt.isMuted())yt.unMute();if(yt.getVolume()<VOL)yt.setVolume(VOL);setBtn(true)}else if(e.data===1){if(wantPlay&&yt.isMuted())yt.unMute();setBtn(!yt.isMuted())}},
    onError:function(){goFallback();setBtn(false);addG()}}});
- // fade out over the last 6 seconds of each track
- setInterval(function(){if(!ytOK||useFallback||!playing())return;var dur=yt.getDuration(),t=yt.getCurrentTime(),left=dur-t;if(dur>0&&left<6.2&&left>0){yt.setVolume(Math.max(0,80*(left-.2)/6))}},200)};
-fb.addEventListener('timeupdate',function(){var left=fb.duration-fb.currentTime;if(fb.duration&&left<6)fb.volume=Math.max(0,.55*left/6)});
-fb.addEventListener('ended',function(){ended=true;started=false;setBtn(false)});
+ // keep-alive: if the track stops, pauses or ends while nobody asked it to stop, restart it (loops the track, no gap between songs)
+ setInterval(function(){if(!ytOK||useFallback||!started)return;var st=yt.getPlayerState();if(st===0||st===2||st===5){if(st===0)yt.seekTo(0,true);yt.playVideo()}if(yt.isMuted())yt.unMute();if(yt.getVolume()<VOL)yt.setVolume(VOL)},1500)};
+fb.loop=true;fb.setAttribute('loop','');
+fb.addEventListener('ended',function(){ended=false;fb.currentTime=0;fb.play().catch(function(){})});
 if(!qs.get('noyt'))setTimeout(function(){if(!ytOK&&!useFallback){goFallback();addG();if(wantPlay)startSound()}},9000); // YouTube blocked or offline
 
 
@@ -432,7 +495,6 @@ if(!RM)(function loop(){if(!document.hidden){sx.clearRect(0,0,sc.width,sc.height
 var TEASER=null;
 function nd(t){return String(t==null?'':t).replace(/\s*[\u2013\u2014]\s*/g,', ').replace(/(\w)-(?=\w)/g,'$1 ')}
 function creditHTML(m){
- if(m.type==='ai_realistic')return 'AI generated photorealistic concept'+(m.watch?' \u00b7 <a href="'+esc(m.watch)+'" target="_blank" rel="noopener">see the original scene</a>':'');
  if(m.type==='youtube')return 'Official clip from <a href="'+esc(m.watch)+'" target="_blank" rel="noopener">'+esc(m.owner)+' on YouTube</a>';
  if(m.type==='giphy')return 'Official GIF from <a href="'+esc(m.watch)+'" target="_blank" rel="noopener">Home Alone on GIPHY</a>';
  return 'Real person, stock footage by '+esc(m.creator)+' on <a href="'+esc(m.watch)+'" target="_blank" rel="noopener">Pexels</a>'}
@@ -491,7 +553,7 @@ function render(d){LB=d;var mode=d.mode,sample=mode==='SAMPLE',pre=mode==='PREVI
  var g=new Date(d.generated_at);$('updated').textContent=(sample?'Sample data \u00b7 ':'')+'Updated hourly, 8 AM to 8 PM HST \u00b7 '+g.toLocaleString('en-US',{timeZone:'Pacific/Honolulu',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' HST';
  var r=d.rows||[],p='';
  if(!zero){[0,1,2].forEach(function(i){var a=r[i];if(!a)return;var ph=a.photo?'<img src="'+BASE+esc(a.photo)+'" alt="" loading="lazy">':esc(a.initials);var pl=['1st place','2nd place','3rd place'][i];p+='<div class="orn-h t'+(i+1)+'"><span class="rbn"></span><span class="cap"></span><span class="ball"><span class="ph">'+ph+'</span></span><span class="lbl"><span class="pl">'+pl+'</span><span class="nm2">'+esc(a.name)+'</span><span class="ct">'+fmt(a.points)+' points \u00b7 '+fmt(a.calls)+' calls \u00b7 '+fmt(a.appointments)+' appts</span></span></div>'})}
- var pd=$('podium');pd.innerHTML=p;pd.hidden=!p;
+ if(p&&p.indexOf('class="wr"')<0)p='<img class="wr" src="img/wreath.webp" alt="" aria-hidden="true" decoding="async">'+p;var pd=$('podium');pd.innerHTML=p;pd.hidden=!p;
  var keep=$('rows').scrollTop;
  $('rows').innerHTML=r.length?r.map(function(a){var pc=Math.min(100,Math.round((a.pct_called||0)*100));
   return '<div class="row'+(!zero&&a.rank<=3?' top3':'')+'"><div><div class="rk'+(!zero&&a.rank<=3?' r'+a.rank:'')+'">'+(zero?'\u00b7':a.rank)+'</div></div><div class="nm"><span class="avs">'+av(a)+'</span><span class="t">'+esc(a.name)+(a.no_fub?'<small title="No Follow Up Boss login found, so calls are not tracked yet">(not in FUB)</small>':'')+'</span></div><div class="n">'+fmt(a.calls)+'</div><div class="n">'+fmt(a.appointments)+'</div><div class="n pts">'+fmt(a.points)+'</div><div class="dbc hm"><div class="bar"><i style="width:'+pc+'%"></i></div><small>'+(pre?'Counts from Dec 7':a.db_pending?'Database pending':fmt(a.unique_called)+' of '+fmt(a.db_count)+' \u00b7 '+pc+'%')+'</small></div><div class="tix hm'+(a.raffle?' yes':'')+'">'+(a.raffle?'TICKET':pre?'0%':a.db_pending?'PENDING':pc+'%')+'</div></div>'}).join(''):'<div class="empty-note">Waiting for the first sync</div>';
@@ -511,7 +573,7 @@ load();setInterval(load,60000);
   if(max<=4||now<pausedUntil||now<hold)return;
   if(box.scrollTop>=max-1){hold=now+4000;setTimeout(function(){box.scrollTop=0},4000);return}
   acc+=.7;if(acc>=1){box.scrollTop+=Math.floor(acc);acc-=Math.floor(acc)}},40)})();
-if(qs.get('tv')==='1')setTimeout(function(){location.reload()},6*3600*1000);
+/* TV mode no longer reloads the page every 6 hours: a reload would stop the music (Christopher, Dec 8 2026 12:54 PM). Data still refreshes every 60 seconds. */
 })();
 </script>
 </body>
