@@ -330,6 +330,10 @@ dialog{border-radius:0;background:var(--ivory)}.dlg{border-top:.3rem solid var(-
  #first>.podium{grid-column:1;grid-row:4;align-content:center;--wr:clamp(22rem,min(41vh,29vw),40rem)}
  #first>main.screen{grid-column:2/4;grid-row:4;padding:0;min-height:0}
 }
+/* first place photo centered in the wreath ring (Christopher, Dec 8 2026 1:19 PM). The photo is pinned to the wreath image's opening center on both axes, so it stays centered whatever moves the podium content (desktop/TV align-content) and whoever is in first place. An invisible spacer keeps the 1st place label where it was. */
+#first>.podium .orn-h.t1{position:static}
+#first>.podium .orn-h.t1:before{content:"";display:block;width:1px;height:var(--p1);flex:none}
+#first>.podium .orn-h.t1 .ball{position:absolute;z-index:1;left:calc(50% + var(--wr)*.0023);top:calc(var(--wtop) + var(--wr)*.4877);transform:translate(-50%,-50%)}
 @media (prefers-reduced-motion:reduce){.chip.live i{animation:none}}
 </style>
 </head>
