@@ -12,9 +12,36 @@
    "quote": {
     "character": "Buddy the Elf",
     "line": "Buyer: \"We just want to see one more.\" Me, 47 showings later: son of a nutcracker.",
-    "cast": "elf",
-    "move": "run",
-    "gag": "New lead!!"
+    "media": {
+     "type": "ai_realistic",
+     "id": "buddy",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Buddy the Elf from the 2003 movie: a tall grown man in a bright green felt elf tunic with yellow trim and a yellow belt, white pointed collar, yellow tights, a pointed green hat with white fur trim and a small feather, laughing with a wide innocent joyful grin in a Christmas department store, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Elf | “Santa Here? I Know Him!”",
+     "film": "Elf (2003), Buddy the Elf",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/buddy.mp4",
+     "still": "media/ai/buddy.jpg",
+     "watch": "https://www.youtube.com/watch?v=HebbNljYRzE",
+     "alt": {
+      "type": "youtube",
+      "id": "HebbNljYRzE",
+      "owner": "Warner Bros. Entertainment",
+      "title": "Elf | “Santa Here? I Know Him!”",
+      "film": "Elf (2003)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": 20,
+      "still": "https://i.ytimg.com/vi/HebbNljYRzE/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=HebbNljYRzE",
+      "credit": "Will Ferrell as Buddy the Elf"
+     }
+    }
    },
    "song": {
     "title": "Carol of the Bells",
@@ -35,9 +62,36 @@
    "quote": {
     "character": "The Grinch",
     "line": "Open house tip: hide the cookies. Half your \"buyers\" are me.",
-    "cast": "grump",
-    "move": "sneak",
-    "gag": "Open house, you say?"
+    "media": {
+     "type": "ai_realistic",
+     "id": "grinch",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "The Grinch in the style of the 2000 live action film: a green furry face with a sly playful smirk with closed lips, wearing a red Santa suit with white fur trim and a red Santa hat, arms crossed, winking in a cozy living room with a fireplace and Christmas tree, warm lighting, comedic and mischievous, not scary, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: The #1 hater in Whoville | How the Grinch Stole Christmas (2000)",
+     "film": "How the Grinch Stole Christmas (2000), the Grinch",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/grinch.mp4",
+     "still": "media/ai/grinch.jpg",
+     "watch": "https://www.youtube.com/watch?v=udtIeFd00HI",
+     "alt": {
+      "type": "youtube",
+      "id": "udtIeFd00HI",
+      "owner": "Universal Pictures",
+      "title": "The #1 hater in Whoville | How the Grinch Stole Christmas (2000)",
+      "film": "How the Grinch Stole Christmas (2000)",
+      "aspect": "9/16",
+      "start": 0,
+      "end": null,
+      "still": "https://i.ytimg.com/vi/udtIeFd00HI/oar2.jpg",
+      "watch": "https://www.youtube.com/watch?v=udtIeFd00HI",
+      "credit": "Jim Carrey as the Grinch"
+     }
+    }
    },
    "song": {
     "title": "Canon Rock",
@@ -58,9 +112,36 @@
    "quote": {
     "character": "Frosty",
     "line": "\"We're thinking of waiting till spring.\" Cool. I'm thinking of melting.",
-    "cast": "snowman",
-    "move": "sled",
-    "gag": "Wheee!"
+    "media": {
+     "type": "ai_realistic",
+     "id": "frosty",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Frosty, a snowman with a top hat, carrot nose, corncob pipe and red scarf in a snowy town park, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Frosty Comes to Life | Frosty the Snowman | Freeform",
+     "film": "Frosty the Snowman (1969), Frosty",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/frosty.mp4",
+     "still": "media/ai/frosty.jpg",
+     "watch": "https://www.youtube.com/watch?v=ZTuyFxw2OIw",
+     "alt": {
+      "type": "youtube",
+      "id": "ZTuyFxw2OIw",
+      "owner": "Freeform",
+      "title": "Frosty Comes to Life | Frosty the Snowman | Freeform",
+      "film": "Frosty the Snowman (1969)",
+      "aspect": "16/9",
+      "start": 5,
+      "end": 30,
+      "still": "https://i.ytimg.com/vi/ZTuyFxw2OIw/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=ZTuyFxw2OIw",
+      "credit": "Frosty the Snowman"
+     }
+    }
    },
    "song": {
     "title": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
@@ -81,9 +162,35 @@
    "quote": {
     "character": "Santa",
     "line": "Naughty list, page one: the lender who said \"clear to close\" and then went dark for six days.",
-    "cast": "santa",
-    "move": "walk",
-    "gag": "Hmm. Checking it twice."
+    "media": {
+     "type": "ai_realistic",
+     "id": "santa",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "An elderly Santa Claus with a real white beard and wire glasses by a lit Christmas tree, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Elderly man dressed as Santa reading a bunch of letters",
+     "film": "Santa Claus",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/santa.mp4",
+     "still": "media/ai/santa.jpg",
+     "watch": "https://www.pexels.com/video/elderly-man-dressed-as-santa-reading-a-bunch-of-letters-6306093/",
+     "alt": {
+      "type": "stock_video",
+      "owner": "Pexels",
+      "creator": "Kampus Production",
+      "title": "Elderly man dressed as Santa reading a bunch of letters",
+      "film": "Santa Claus",
+      "aspect": "16/9",
+      "src": "media/santa-letters.mp4",
+      "still": "media/santa-letters.jpg",
+      "watch": "https://www.pexels.com/video/elderly-man-dressed-as-santa-reading-a-bunch-of-letters-6306093/",
+      "license": "Pexels License (free to use, no attribution required)"
+     }
+    }
    },
    "song": {
     "title": "Last Christmas",
@@ -104,9 +211,36 @@
    "quote": {
     "character": "Harry & Marv",
     "line": "We've hit 112 open houses. Took the cookies, took the water. Never once signed in.",
-    "cast": "burglars",
-    "move": "sneak",
-    "gag": "Shh. Sign in? Never."
+    "media": {
+     "type": "ai_realistic",
+     "id": "harry-marv",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "The Home Alone 1990 style burglar duo: one short and stocky with a gold tooth grin in a dark beanie and dark winter coat, the other tall and lanky with wild curly hair in a red plaid hunter's cap and plaid coat, crouched behind a snow covered hedge on a snowy suburban street at night with Christmas lights on the house, comedic and goofy, not threatening, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Christmas Wet Bandits GIF by Home Alone",
+     "film": "Home Alone, Harry and Marv the Wet Bandits",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/harry-marv.mp4",
+     "still": "media/ai/harry-marv.jpg",
+     "watch": "https://giphy.com/gifs/homealone-christmas-wet-bandits-3o6fJeAqWfue101V7i",
+     "alt": {
+      "type": "giphy",
+      "id": "3o6fJeAqWfue101V7i",
+      "owner": "Home Alone (official GIPHY channel, giphy.com/homealone)",
+      "title": "Christmas Wet Bandits GIF by Home Alone",
+      "film": "Home Alone 2: Lost in New York (1992)",
+      "aspect": "480/256",
+      "credit": "Harry and Marv, the Wet Bandits",
+      "mp4": "https://media.giphy.com/media/3o6fJeAqWfue101V7i/giphy.mp4",
+      "still": "https://media.giphy.com/media/3o6fJeAqWfue101V7i/200w_s.gif",
+      "gif200": "https://media.giphy.com/media/3o6fJeAqWfue101V7i/200w.gif",
+      "watch": "https://giphy.com/gifs/homealone-christmas-wet-bandits-3o6fJeAqWfue101V7i"
+     }
+    }
    },
    "song": {
     "title": "Christmas Eve / Sarajevo 12/24",
@@ -127,9 +261,36 @@
    "quote": {
     "character": "Rudolph",
     "line": "\"My cousin's an agent.\" Great. Is your cousin answering at 9 PM on Christmas Eve? Didn't think so.",
-    "cast": "reindeer",
-    "move": "gallop",
-    "gag": "Coming through!"
+    "media": {
+     "type": "ai_realistic",
+     "id": "rudolph",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Rudolph, a real reindeer with a softly glowing red nose in falling snow at dusk, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Rudolph the Red-Nosed Reindeer",
+     "film": "Rudolph the Red-Nosed Reindeer (1964), Rudolph",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/rudolph.mp4",
+     "still": "media/ai/rudolph.jpg",
+     "watch": "https://www.youtube.com/watch?v=V87fsP5B05k",
+     "alt": {
+      "type": "youtube",
+      "id": "V87fsP5B05k",
+      "owner": "CBS",
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "film": "Rudolph the Red-Nosed Reindeer (1964)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": 25,
+      "still": "https://i.ytimg.com/vi/V87fsP5B05k/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=V87fsP5B05k",
+      "credit": "Rudolph"
+     }
+    }
    },
    "song": {
     "title": "Mele Kalikimaka",
@@ -150,9 +311,36 @@
    "quote": {
     "character": "The Grinch",
     "line": "Seller: \"Zillow says it's worth $1.4 million.\" Zillow also says it has a pool. It has a puddle.",
-    "cast": "grump",
-    "move": "sneak",
-    "gag": "Zestimate, schmestimate."
+    "media": {
+     "type": "ai_realistic",
+     "id": "grinch",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "The Grinch in the style of the 2000 live action film: a green furry face with a sly playful smirk with closed lips, wearing a red Santa suit with white fur trim and a red Santa hat, arms crossed, winking in a cozy living room with a fireplace and Christmas tree, warm lighting, comedic and mischievous, not scary, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Hating is a full time job | How the Grinch Stole Christmas (2000)",
+     "film": "How the Grinch Stole Christmas (2000), the Grinch",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/grinch.mp4",
+     "still": "media/ai/grinch.jpg",
+     "watch": "https://www.youtube.com/watch?v=lzht1UsCzoA",
+     "alt": {
+      "type": "youtube",
+      "id": "lzht1UsCzoA",
+      "owner": "Universal Pictures",
+      "title": "Hating is a full time job | How the Grinch Stole Christmas (2000)",
+      "film": "How the Grinch Stole Christmas (2000)",
+      "aspect": "9/16",
+      "start": 0,
+      "end": null,
+      "still": "https://i.ytimg.com/vi/lzht1UsCzoA/oar2.jpg",
+      "watch": "https://www.youtube.com/watch?v=lzht1UsCzoA",
+      "credit": "Jim Carrey as the Grinch"
+     }
+    }
    },
    "song": {
     "title": "You're a Mean One, Mr. Grinch (The Grinch, 2018)",
@@ -173,9 +361,36 @@
    "quote": {
     "character": "Buddy the Elf",
     "line": "Appraisal came in $40K low. I'm not crying. It's just snowing on my face.",
-    "cast": "elf",
-    "move": "tumble",
-    "gag": "Whoa, whoa, WHOA!"
+    "media": {
+     "type": "ai_realistic",
+     "id": "buddy",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Buddy the Elf from the 2003 movie: a tall grown man in a bright green felt elf tunic with yellow trim and a yellow belt, white pointed collar, yellow tights, a pointed green hat with white fur trim and a small feather, laughing with a wide innocent joyful grin in a Christmas department store, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Elf | Ultimate Collector's Edition “Elevator” Clip",
+     "film": "Elf (2003), Buddy the Elf",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/buddy.mp4",
+     "still": "media/ai/buddy.jpg",
+     "watch": "https://www.youtube.com/watch?v=bH3oNBnEqu8",
+     "alt": {
+      "type": "youtube",
+      "id": "bH3oNBnEqu8",
+      "owner": "Warner Bros. Entertainment",
+      "title": "Elf | Ultimate Collector's Edition “Elevator” Clip",
+      "film": "Elf (2003)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": null,
+      "still": "https://i.ytimg.com/vi/bH3oNBnEqu8/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=bH3oNBnEqu8",
+      "credit": "Will Ferrell as Buddy the Elf"
+     }
+    }
    },
    "song": {
     "title": "Merry Christmas, Happy Holidays",
@@ -196,9 +411,36 @@
    "quote": {
     "character": "Frosty",
     "line": "Buyer ghosted me for three weeks, then texted \"u busy?\" at 11 PM. Bro, I'm literally frozen.",
-    "cast": "snowman",
-    "move": "sled",
-    "gag": "Brrr-b-b-busy?"
+    "media": {
+     "type": "ai_realistic",
+     "id": "frosty",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Frosty, a snowman with a top hat, carrot nose, corncob pipe and red scarf in a snowy town park, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Holiday Specials - Frosty The Snowman",
+     "film": "Frosty the Snowman (1969), Frosty",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/frosty.mp4",
+     "still": "media/ai/frosty.jpg",
+     "watch": "https://www.youtube.com/watch?v=9MvMhf5G6vA",
+     "alt": {
+      "type": "youtube",
+      "id": "9MvMhf5G6vA",
+      "owner": "CBS",
+      "title": "Holiday Specials - Frosty The Snowman",
+      "film": "Frosty the Snowman (1969)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": 25,
+      "still": "https://i.ytimg.com/vi/9MvMhf5G6vA/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=9MvMhf5G6vA",
+      "credit": "Frosty the Snowman"
+     }
+    }
    },
    "song": {
     "title": "Jingle Bell Rock",
@@ -219,9 +461,35 @@
    "quote": {
     "character": "Santa",
     "line": "I deliver to every house on Earth in one night, and someone still asked me to cut my commission.",
-    "cast": "santa",
-    "move": "walk",
-    "gag": "One night a year, people."
+    "media": {
+     "type": "ai_realistic",
+     "id": "santa",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "An elderly Santa Claus with a real white beard and wire glasses by a lit Christmas tree, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: An elderly man in a Santa Claus costume drinking a coffee",
+     "film": "Santa Claus",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/santa.mp4",
+     "still": "media/ai/santa.jpg",
+     "watch": "https://www.pexels.com/video/an-elderly-man-in-santa-claus-costume-drinking-a-coffee-6306213/",
+     "alt": {
+      "type": "stock_video",
+      "owner": "Pexels",
+      "creator": "Kampus Production",
+      "title": "An elderly man in a Santa Claus costume drinking a coffee",
+      "film": "Santa Claus",
+      "aspect": "16/9",
+      "src": "media/santa-tree.mp4",
+      "still": "media/santa-tree.jpg",
+      "watch": "https://www.pexels.com/video/an-elderly-man-in-santa-claus-costume-drinking-a-coffee-6306213/",
+      "license": "Pexels License (free to use, no attribution required)"
+     }
+    }
    },
    "song": {
     "title": "Rockin' Around the Christmas Tree",
@@ -242,9 +510,36 @@
    "quote": {
     "character": "Harry & Marv",
     "line": "We broke in through the doggy door. Still faster than getting the listing agent to call back.",
-    "cast": "burglars",
-    "move": "sneak",
-    "gag": "Doggy door. Classic."
+    "media": {
+     "type": "ai_realistic",
+     "id": "harry-marv",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "The Home Alone 1990 style burglar duo: one short and stocky with a gold tooth grin in a dark beanie and dark winter coat, the other tall and lanky with wild curly hair in a red plaid hunter's cap and plaid coat, crouched behind a snow covered hedge on a snowy suburban street at night with Christmas lights on the house, comedic and goofy, not threatening, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Christmas Wet Bandits GIF by Home Alone",
+     "film": "Home Alone, Harry and Marv the Wet Bandits",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/harry-marv.mp4",
+     "still": "media/ai/harry-marv.jpg",
+     "watch": "https://giphy.com/gifs/homealone-christmas-wet-bandits-xT0xeK0MXtfbpG9h16",
+     "alt": {
+      "type": "giphy",
+      "id": "xT0xeK0MXtfbpG9h16",
+      "owner": "Home Alone (official GIPHY channel, giphy.com/homealone)",
+      "title": "Christmas Wet Bandits GIF by Home Alone",
+      "film": "Home Alone 2: Lost in New York (1992)",
+      "aspect": "480/256",
+      "credit": "Harry, one of the Wet Bandits",
+      "mp4": "https://media.giphy.com/media/xT0xeK0MXtfbpG9h16/giphy.mp4",
+      "still": "https://media.giphy.com/media/xT0xeK0MXtfbpG9h16/200w_s.gif",
+      "gif200": "https://media.giphy.com/media/xT0xeK0MXtfbpG9h16/200w.gif",
+      "watch": "https://giphy.com/gifs/homealone-christmas-wet-bandits-xT0xeK0MXtfbpG9h16"
+     }
+    }
    },
    "song": {
     "title": "Mistletoe",
@@ -265,9 +560,36 @@
    "quote": {
     "character": "Rudolph",
     "line": "\"We're pre-approved!\" By who? Your uncle and a Venmo screenshot?",
-    "cast": "reindeer",
-    "move": "gallop",
-    "gag": "Pre-approved? Prove it."
+    "media": {
+     "type": "ai_realistic",
+     "id": "rudolph",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Rudolph, a real reindeer with a softly glowing red nose in falling snow at dusk, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Reindeer Rescue | Rudolph the Red-Nosed Reindeer | Freeform",
+     "film": "Rudolph the Red-Nosed Reindeer (1964), Rudolph",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/rudolph.mp4",
+     "still": "media/ai/rudolph.jpg",
+     "watch": "https://www.youtube.com/watch?v=KUCXkDxWg3M",
+     "alt": {
+      "type": "youtube",
+      "id": "KUCXkDxWg3M",
+      "owner": "Freeform",
+      "title": "Reindeer Rescue | Rudolph the Red-Nosed Reindeer | Freeform",
+      "film": "Rudolph the Red-Nosed Reindeer (1964)",
+      "aspect": "16/9",
+      "start": 20,
+      "end": 45,
+      "still": "https://i.ytimg.com/vi/KUCXkDxWg3M/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=KUCXkDxWg3M",
+      "credit": "Rudolph"
+     }
+    }
    },
    "song": {
     "title": "Hallelujah",
@@ -288,9 +610,36 @@
    "quote": {
     "character": "The Grinch",
     "line": "87-page inspection report. Buyer's request: \"Seller fixes everything.\" Even I'm not that mean.",
-    "cast": "grump",
-    "move": "sneak",
-    "gag": "87 pages. Lovely."
+    "media": {
+     "type": "ai_realistic",
+     "id": "grinch",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "The Grinch in the style of the 2000 live action film: a green furry face with a sly playful smirk with closed lips, wearing a red Santa suit with white fur trim and a red Santa hat, arms crossed, winking in a cozy living room with a fireplace and Christmas tree, warm lighting, comedic and mischievous, not scary, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: How the Grinch Stole Christmas | 25th Anniversary Trailer",
+     "film": "How the Grinch Stole Christmas (2000), the Grinch",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/grinch.mp4",
+     "still": "media/ai/grinch.jpg",
+     "watch": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs",
+     "alt": {
+      "type": "youtube",
+      "id": "UnyPPS1Z-Vs",
+      "owner": "Universal Pictures",
+      "title": "How the Grinch Stole Christmas | 25th Anniversary Trailer",
+      "film": "How the Grinch Stole Christmas (2000)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": 30,
+      "still": "https://i.ytimg.com/vi/UnyPPS1Z-Vs/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs",
+      "credit": "Jim Carrey as the Grinch"
+     }
+    }
    },
    "song": {
     "title": "Linus and Lucy (A Charlie Brown Christmas)",
@@ -311,9 +660,36 @@
    "quote": {
     "character": "Buddy the Elf",
     "line": "Last day! Call your database! Tag everyone! Then put the phone down. ...Kidding. A buyer just texted \"quick question.\"",
-    "cast": "elf",
-    "move": "run",
-    "gag": "LAST DAY!!"
+    "media": {
+     "type": "ai_realistic",
+     "id": "buddy",
+     "owner": "Grok Imagine (AI generated, photorealistic)",
+     "style": "photorealistic",
+     "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+     "generated": "2026-12-08 redo",
+     "use": "concept preview for Christopher only, not shared",
+     "prompt": "Buddy the Elf from the 2003 movie: a tall grown man in a bright green felt elf tunic with yellow trim and a yellow belt, white pointed collar, yellow tights, a pointed green hat with white fur trim and a small feather, laughing with a wide innocent joyful grin in a Christmas department store, photorealistic live action look, 35mm film still, not a cartoon, not an illustration",
+     "title": "Original scene: Elf | Buddy's Sing And Cheer Along",
+     "film": "Elf (2003), Buddy the Elf",
+     "credit": "AI concept",
+     "aspect": "23/12",
+     "src": "media/ai/buddy.mp4",
+     "still": "media/ai/buddy.jpg",
+     "watch": "https://www.youtube.com/watch?v=prmMRUZMfDY",
+     "alt": {
+      "type": "youtube",
+      "id": "prmMRUZMfDY",
+      "owner": "Warner Bros. Entertainment",
+      "title": "Elf | Buddy's Sing And Cheer Along",
+      "film": "Elf (2003)",
+      "aspect": "16/9",
+      "start": 0,
+      "end": 25,
+      "still": "https://i.ytimg.com/vi/prmMRUZMfDY/maxresdefault.jpg",
+      "watch": "https://www.youtube.com/watch?v=prmMRUZMfDY",
+      "credit": "Will Ferrell as Buddy the Elf"
+     }
+    }
    },
    "song": {
     "title": "O Holy Night",
@@ -330,9 +706,35 @@
   "quote": {
    "character": "Santa",
    "line": "I've got a list of every buyer who said \"we're just looking.\" It's longer than this scroll.",
-   "cast": "santa",
-   "move": "walk",
-   "gag": "Checking it twice..."
+   "media": {
+    "type": "ai_realistic",
+    "id": "santa",
+    "owner": "Grok Imagine (AI generated, photorealistic)",
+    "style": "photorealistic",
+    "generator": "Grok Imagine (GenerateImage for the still, GenerateVideo for the loop)",
+    "generated": "2026-12-08",
+    "use": "concept preview for Christopher only, not shared",
+    "prompt": "An elderly Santa Claus with a real white beard and wire glasses by a lit Christmas tree, photorealistic live action look, natural skin and fur texture, 35mm film still, not a cartoon, not an illustration",
+    "title": "Original scene: Elderly man dressed as Santa reading a bunch of letters",
+    "film": "Santa Claus",
+    "credit": "AI concept",
+    "aspect": "23/12",
+    "src": "media/ai/santa.mp4",
+    "still": "media/ai/santa.jpg",
+    "watch": "https://www.pexels.com/video/elderly-man-dressed-as-santa-reading-a-bunch-of-letters-6306093/",
+    "alt": {
+     "type": "stock_video",
+     "owner": "Pexels",
+     "creator": "Kampus Production",
+     "title": "Elderly man dressed as Santa reading a bunch of letters",
+     "film": "Santa Claus",
+     "aspect": "16/9",
+     "src": "media/santa-letters.mp4",
+     "still": "media/santa-letters.jpg",
+     "watch": "https://www.pexels.com/video/elderly-man-dressed-as-santa-reading-a-bunch-of-letters-6306093/",
+     "license": "Pexels License (free to use, no attribution required)"
+    }
+   }
   },
   "song": {
    "title": "Canon Rock",
