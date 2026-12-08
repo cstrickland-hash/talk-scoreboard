@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:39:19Z",
+ "generated_at": "2026-12-08T03:34:43Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -40,6 +40,26 @@
  "rows": [
   {
    "db_pending": false,
+   "name": "Montana Martinez",
+   "initials": "MM",
+   "photo": "assets/agents/montana-martinez.jpg",
+   "calls": 34,
+   "appointments": 2,
+   "points": 88,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 31,
+   "db_count": 366,
+   "pct_called": 0.0847,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 1
+  },
+  {
+   "db_pending": false,
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
@@ -52,26 +72,6 @@
    "unique_called": 1,
    "db_count": 767,
    "pct_called": 0.0013,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 1
-  },
-  {
-   "db_pending": false,
-   "name": "Montana Martinez",
-   "initials": "MM",
-   "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 6,
-   "appointments": 1,
-   "points": 22,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 4,
-   "db_count": 366,
-   "pct_called": 0.0109,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -160,6 +160,26 @@
   },
   {
    "db_pending": false,
+   "name": "Jennifer Brancieri",
+   "initials": "JB",
+   "photo": "assets/agents/jennifer-ann-brancieri.jpg",
+   "calls": 2,
+   "appointments": 1,
+   "points": 14,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 2,
+   "db_count": 167,
+   "pct_called": 0.012,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 3,
+   "tagged_and_called": 1,
+   "rank": 6
+  },
+  {
+   "db_pending": false,
    "name": "Tori Palmer",
    "initials": "TP",
    "photo": "assets/agents/tori-palmer.jpg",
@@ -196,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -236,27 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
-  },
-  {
-   "db_pending": false,
-   "name": "Jennifer Brancieri",
-   "initials": "JB",
-   "photo": "assets/agents/jennifer-ann-brancieri.jpg",
-   "calls": 1,
-   "appointments": 0,
-   "points": 2,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 167,
-   "pct_called": 0.006,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": true,
@@ -936,10 +936,10 @@
   }
  },
  "team": {
-  "calls": 45,
-  "appointments": 7,
+  "calls": 74,
+  "appointments": 9,
   "tags": {
-   "2027-Yes": 5,
+   "2027-Yes": 8,
    "2027-Maybe": 0,
    "2027-No": 0
   },
