@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:13:49Z",
+ "generated_at": "2026-12-09T23:10:13Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 150,
-   "appointments": 2,
-   "points": 320,
+   "calls": 171,
+   "appointments": 3,
+   "points": 372,
    "yesterday_points": 116,
    "yesterday_calls": 58,
    "yesterday_appointments": 0,
-   "unique_called": 141,
+   "unique_called": 162,
    "db_count": 366,
-   "pct_called": 0.3852,
+   "pct_called": 0.4426,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -323,15 +323,15 @@
    "name": "Daniel Perea",
    "initials": "DP",
    "photo": "assets/agents/daniel-perea.jpg",
-   "calls": 3,
+   "calls": 4,
    "appointments": 0,
-   "points": 6,
+   "points": 8,
    "yesterday_points": 4,
    "yesterday_calls": 2,
    "yesterday_appointments": 0,
-   "unique_called": 2,
+   "unique_called": 3,
    "db_count": 601,
-   "pct_called": 0.0033,
+   "pct_called": 0.005,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -356,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -936,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 406,
-  "appointments": 14,
+  "calls": 428,
+  "appointments": 15,
   "tags": {
    "2027-Yes": 10,
    "2027-Maybe": 0,
