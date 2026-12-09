@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:56:38Z",
+ "generated_at": "2026-12-09T17:34:37Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -46,9 +46,9 @@
    "calls": 105,
    "appointments": 2,
    "points": 230,
-   "yesterday_points": 114,
-   "yesterday_calls": 47,
-   "yesterday_appointments": 2,
+   "yesterday_points": 116,
+   "yesterday_calls": 58,
+   "yesterday_appointments": 0,
    "unique_called": 97,
    "db_count": 366,
    "pct_called": 0.265,
@@ -66,9 +66,9 @@
    "calls": 35,
    "appointments": 2,
    "points": 90,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
+   "yesterday_points": 90,
+   "yesterday_calls": 35,
+   "yesterday_appointments": 2,
    "unique_called": 34,
    "db_count": 521,
    "pct_called": 0.0653,
@@ -86,8 +86,8 @@
    "calls": 44,
    "appointments": 0,
    "points": 88,
-   "yesterday_points": 22,
-   "yesterday_calls": 11,
+   "yesterday_points": 66,
+   "yesterday_calls": 33,
    "yesterday_appointments": 0,
    "unique_called": 38,
    "db_count": 458,
@@ -106,8 +106,8 @@
    "calls": 31,
    "appointments": 0,
    "points": 62,
-   "yesterday_points": 22,
-   "yesterday_calls": 11,
+   "yesterday_points": 40,
+   "yesterday_calls": 20,
    "yesterday_appointments": 0,
    "unique_called": 31,
    "db_count": 373,
@@ -126,8 +126,8 @@
    "calls": 17,
    "appointments": 2,
    "points": 54,
-   "yesterday_points": 14,
-   "yesterday_calls": 2,
+   "yesterday_points": 40,
+   "yesterday_calls": 15,
    "yesterday_appointments": 1,
    "unique_called": 17,
    "db_count": 45,
@@ -146,9 +146,9 @@
    "calls": 9,
    "appointments": 2,
    "points": 38,
-   "yesterday_points": 22,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 2,
+   "yesterday_points": 16,
+   "yesterday_calls": 8,
+   "yesterday_appointments": 0,
    "unique_called": 9,
    "db_count": 767,
    "pct_called": 0.0117,
@@ -166,8 +166,8 @@
    "calls": 16,
    "appointments": 0,
    "points": 32,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 32,
+   "yesterday_calls": 16,
    "yesterday_appointments": 0,
    "unique_called": 15,
    "db_count": 236,
@@ -186,8 +186,8 @@
    "calls": 10,
    "appointments": 0,
    "points": 20,
-   "yesterday_points": 20,
-   "yesterday_calls": 10,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
    "yesterday_appointments": 0,
    "unique_called": 10,
    "db_count": 1833,
@@ -206,9 +206,9 @@
    "calls": 2,
    "appointments": 1,
    "points": 14,
-   "yesterday_points": 14,
-   "yesterday_calls": 2,
-   "yesterday_appointments": 1,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
    "unique_called": 2,
    "db_count": 463,
    "pct_called": 0.0043,
@@ -226,9 +226,9 @@
    "calls": 2,
    "appointments": 1,
    "points": 14,
-   "yesterday_points": 2,
+   "yesterday_points": 12,
    "yesterday_calls": 1,
-   "yesterday_appointments": 0,
+   "yesterday_appointments": 1,
    "unique_called": 2,
    "db_count": 232,
    "pct_called": 0.0086,
@@ -246,9 +246,9 @@
    "calls": 2,
    "appointments": 1,
    "points": 14,
-   "yesterday_points": 14,
-   "yesterday_calls": 2,
-   "yesterday_appointments": 1,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
    "unique_called": 2,
    "db_count": 167,
    "pct_called": 0.012,
@@ -266,9 +266,9 @@
    "calls": 0,
    "appointments": 1,
    "points": 10,
-   "yesterday_points": 10,
+   "yesterday_points": 0,
    "yesterday_calls": 0,
-   "yesterday_appointments": 1,
+   "yesterday_appointments": 0,
    "unique_called": 0,
    "db_count": 332,
    "pct_called": 0.0,
@@ -286,9 +286,9 @@
    "calls": 0,
    "appointments": 1,
    "points": 10,
-   "yesterday_points": 10,
+   "yesterday_points": 0,
    "yesterday_calls": 0,
-   "yesterday_appointments": 1,
+   "yesterday_appointments": 0,
    "unique_called": 0,
    "db_count": 1123,
    "pct_called": 0.0,
@@ -306,8 +306,8 @@
    "calls": 3,
    "appointments": 0,
    "points": 6,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 6,
+   "yesterday_calls": 3,
    "yesterday_appointments": 0,
    "unique_called": 2,
    "db_count": 1747,
@@ -326,8 +326,8 @@
    "calls": 2,
    "appointments": 0,
    "points": 4,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 4,
+   "yesterday_calls": 2,
    "yesterday_appointments": 0,
    "unique_called": 2,
    "db_count": 601,
@@ -346,8 +346,8 @@
    "calls": 1,
    "appointments": 0,
    "points": 2,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
    "yesterday_appointments": 0,
    "unique_called": 1,
    "db_count": 147,
@@ -360,14 +360,34 @@
   },
   {
    "db_pending": false,
+   "name": "Jasmin Davis",
+   "initials": "JD",
+   "photo": "assets/agents/jasmin-maria-davis.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 672,
+   "pct_called": 0.0015,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 16
+  },
+  {
+   "db_pending": false,
    "name": "Matthew (Mateo) Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
    "calls": 1,
    "appointments": 0,
    "points": 2,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
    "yesterday_appointments": 0,
    "unique_called": 1,
    "db_count": 183,
@@ -386,8 +406,8 @@
    "calls": 1,
    "appointments": 0,
    "points": 2,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
    "yesterday_appointments": 0,
    "unique_called": 1,
    "db_count": 246,
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -456,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -656,27 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
-  },
-  {
-   "db_pending": false,
-   "name": "Jasmin Davis",
-   "initials": "JD",
-   "photo": "assets/agents/jasmin-maria-davis.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 672,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -696,7 +696,7 @@
    "excluded_va_calls": 35,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": true,
@@ -716,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -736,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -756,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -776,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   }
  ],
  "call_tags": [
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 281,
+  "calls": 282,
   "appointments": 13,
   "tags": {
    "2027-Yes": 10,
