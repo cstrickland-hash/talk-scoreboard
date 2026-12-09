@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:31:48Z",
+ "generated_at": "2026-12-09T03:09:20Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -140,6 +140,26 @@
   },
   {
    "db_pending": false,
+   "name": "Andrea Inman",
+   "initials": "AI",
+   "photo": "assets/agents/andrea-inman.jpg",
+   "calls": 19,
+   "appointments": 0,
+   "points": 38,
+   "yesterday_points": 22,
+   "yesterday_calls": 11,
+   "yesterday_appointments": 0,
+   "unique_called": 17,
+   "db_count": 458,
+   "pct_called": 0.0371,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 6
+  },
+  {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
@@ -152,26 +172,6 @@
    "unique_called": 14,
    "db_count": 236,
    "pct_called": 0.0593,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Andrea Inman",
-   "initials": "AI",
-   "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 11,
-   "appointments": 0,
-   "points": 22,
-   "yesterday_points": 22,
-   "yesterday_calls": 11,
-   "yesterday_appointments": 0,
-   "unique_called": 10,
-   "db_count": 458,
-   "pct_called": 0.0218,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 199,
+  "calls": 207,
   "appointments": 13,
   "tags": {
    "2027-Yes": 8,
