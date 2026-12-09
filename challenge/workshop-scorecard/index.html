@@ -86,11 +86,11 @@ footer{margin-top:20px;font-size:13px;color:var(--sage);text-align:center}
           <label for="week">Workshop week</label>
           <select id="week" required></select>
         </div>
-        <div class="f"><label for="dials">Dials (calls)</label><input id="dials" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
-        <div class="f"><label for="conversations">Conversations</label><input id="conversations" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
-        <div class="f"><label for="apptsSet">Appointments set</label><input id="apptsSet" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
-        <div class="f"><label for="apptsHeld">Appointments held</label><input id="apptsHeld" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
-        <div class="f"><label for="signed">Listings or buyer agreements signed</label><input id="signed" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label for="dials">Dials (calls)</label><input id="dials" type="number" inputmode="numeric" min="0" max="5000" step="1"></div>
+        <div class="f"><label for="conversations">Conversations</label><input id="conversations" type="number" inputmode="numeric" min="0" max="5000" step="1"></div>
+        <div class="f"><label for="apptsSet">Appointments set</label><input id="apptsSet" type="number" inputmode="numeric" min="0" max="5000" step="1"></div>
+        <div class="f"><label for="apptsHeld">Appointments held</label><input id="apptsHeld" type="number" inputmode="numeric" min="0" max="5000" step="1"></div>
+        <div class="f"><label for="signed">Listings or buyer agreements signed</label><input id="signed" type="number" inputmode="numeric" min="0" max="5000" step="1"></div>
         <div class="f"><label>Homework done</label><div class="yn" data-field="homeworkDone"><button type="button" data-v="yes" class="yes">Yes</button><button type="button" data-v="no" class="no">No</button></div></div>
         <div class="f"><label>Attended workshop</label><div class="yn" data-field="attended"><button type="button" data-v="yes" class="yes">Yes</button><button type="button" data-v="no" class="no">No</button></div></div>
       </div>
@@ -263,6 +263,6 @@ document.getElementById("score-form").onsubmit=function(ev){
 fillSelects();buildTabs();load();
 setInterval(load,5*60e3);
 })();
-<\/script>
+</script>
 </body>
 </html>
