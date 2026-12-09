@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wednesday Workshop Scorecard | December 2026 | Talk Realty</title>
+<link rel="stylesheet" href="../../brand.css?v=14">
+<style>
+:root{--paper:#F7F3E8;--cream:#EFEADB;--sage:#6B7463;--forest:#3A453A;--terracotta:#B86A4A;--ink:#1A1613;--gold:#C9A227;--line:rgba(58,69,58,.14);--line-strong:rgba(58,69,58,.28);--ok:#3A7A48;--bad:#B85A4A}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--forest);font-family:"Inter Tight",system-ui,-apple-system,sans-serif}
+body{background:radial-gradient(1100px 640px at 12% 0%,rgba(107,116,99,.18) 0%,transparent 58%),radial-gradient(900px 700px at 100% 100%,rgba(184,106,74,.10) 0%,transparent 60%),var(--paper);min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 16px 60px}
+header.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.logo{width:64px;height:54px;color:var(--forest);flex:none}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:34px;margin:0;line-height:1.1;color:var(--forest)}
+.sub{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;letter-spacing:3px;color:var(--sage);margin-top:4px;text-transform:uppercase}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.72),rgba(247,243,232,.88));border:1.5px solid var(--line-strong);border-radius:22px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset}
+.card{padding:20px 20px 22px;margin-bottom:18px}
+.card h2{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:15px;letter-spacing:3px;text-transform:uppercase;margin:0 0 14px;color:var(--forest)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:13px;font-weight:600;color:var(--sage);letter-spacing:.3px}
+.f input,.f select{font:inherit;font-size:17px;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line-strong);background:#fff;color:var(--ink);width:100%}
+.f input:focus,.f select:focus{outline:3px solid rgba(184,106,74,.25);border-color:var(--terracotta)}
+.yn{display:flex;gap:8px}
+.yn button{flex:1;font:inherit;font-size:16px;font-weight:600;padding:10px 8px;border-radius:12px;border:1.5px solid var(--line-strong);background:#fff;color:var(--forest);cursor:pointer}
+.yn button.on.yes{background:var(--ok);border-color:var(--ok);color:#fff}
+.yn button.on.no{background:var(--terracotta);border-color:var(--terracotta);color:#fff}
+.actions{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.save{font:inherit;font-size:18px;font-weight:700;padding:13px 28px;border-radius:40px;border:0;background:var(--forest);color:#fff;cursor:pointer;letter-spacing:.5px}
+.save:disabled{opacity:.55;cursor:wait}
+.msg{font-size:15px;font-weight:600}
+.msg.ok{color:var(--ok)} .msg.err{color:var(--bad)}
+.hint{font-size:14px;color:var(--sage);margin:10px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tab{font:inherit;font-size:15px;font-weight:600;padding:9px 14px;border-radius:40px;border:1.5px solid var(--line-strong);background:rgba(255,255,255,.6);color:var(--forest);cursor:pointer;text-align:center;line-height:1.2}
+.tab small{display:block;font-weight:500;font-size:12px;color:var(--sage)}
+.tab.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.tab.on small{color:rgba(255,255,255,.8)}
+.tab.month{border-color:var(--gold)}
+.tab.month.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:760px;background:rgba(255,255,255,.55)}
+th,td{padding:10px 10px;text-align:center;border-bottom:1px solid var(--line);font-size:16px;white-space:nowrap}
+th{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage);background:rgba(239,234,219,.8);position:sticky;top:0}
+th.agent,td.agent{text-align:left;position:sticky;left:0;background:#fbf8f0;z-index:1}
+.who{display:flex;align-items:center;gap:10px}
+.av{width:34px;height:34px;border-radius:50%;flex:none;overflow:hidden;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;border:1.5px solid var(--line-strong)}
+.av img{width:100%;height:100%;object-fit:cover}
+td.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:600}
+td.blank{color:rgba(107,116,99,.45)}
+.pill{display:inline-block;min-width:40px;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:700}
+.pill.yes{background:rgba(58,122,72,.15);color:var(--ok)}
+.pill.no{background:rgba(184,90,74,.13);color:var(--bad)}
+tr.total td{font-weight:800;background:rgba(201,162,39,.16);border-top:2px solid var(--gold)}
+tr.test td{background:rgba(184,90,74,.08);font-style:italic}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.toolbar label{font-size:14px;color:var(--sage);display:flex;align-items:center;gap:6px;cursor:pointer}
+.status{font-size:13px;color:var(--sage)}
+footer{margin-top:20px;font-size:13px;color:var(--sage);text-align:center}
+@media (max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:28px}}
+@media (max-width:460px){.grid{grid-template-columns:1fr 1fr}.f.wide{grid-column:1 / -1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo" aria-hidden="true"><svg viewBox="0 0 120 100" fill="none"><path d="M18 12h84a14 14 0 0 1 14 14v40a14 14 0 0 1-14 14H68l-12 16-4-16H18A14 14 0 0 1 4 66V26A14 14 0 0 1 18 12Z" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><text x="60" y="58" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="32" font-style="italic" fill="currentColor">talk.</text></svg></div>
+    <div>
+      <h1>Wednesday Workshop Scorecard</h1>
+      <div class="sub">December 2026 · Talk Realty</div>
+    </div>
+  </header>
+
+  <section class="glass card" id="form-card">
+    <h2>Add your score</h2>
+    <form id="score-form" autocomplete="off">
+      <div class="grid">
+        <div class="f wide">
+          <label for="agent">Your name</label>
+          <select id="agent" required><option value="">Pick your name</option></select>
+        </div>
+        <div class="f wide">
+          <label for="week">Workshop week</label>
+          <select id="week" required></select>
+        </div>
+        <div class="f"><label for="dials">Dials (calls)</label><input id="dials" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label for="conversations">Conversations</label><input id="conversations" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label for="apptsSet">Appointments set</label><input id="apptsSet" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label for="apptsHeld">Appointments held</label><input id="apptsHeld" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label for="signed">Listings or buyer agreements signed</label><input id="signed" type="number" inputmode="numeric" min="0" max="5000" step="1" placeholder="0"></div>
+        <div class="f"><label>Homework done</label><div class="yn" data-field="homeworkDone"><button type="button" data-v="yes" class="yes">Yes</button><button type="button" data-v="no" class="no">No</button></div></div>
+        <div class="f"><label>Attended workshop</label><div class="yn" data-field="attended"><button type="button" data-v="yes" class="yes">Yes</button><button type="button" data-v="no" class="no">No</button></div></div>
+      </div>
+      <div class="actions">
+        <button class="save" id="save" type="submit">Save my score</button>
+        <span class="msg" id="msg" role="status" aria-live="polite"></span>
+      </div>
+      <p class="hint">Each workshop week runs Wednesday to Tuesday. Leave a box blank to keep what you already saved. Saving again for the same week updates your numbers.</p>
+    </form>
+  </section>
+
+  <section class="glass card">
+    <div class="toolbar">
+      <h2 style="margin:0">December scorecard</h2>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+        <label><input type="checkbox" id="only-entered"> Only agents with a score</label>
+        <span class="status" id="status">Loading…</span>
+      </div>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="tablewrap">
+      <table id="board">
+        <thead><tr>
+          <th class="agent">Agent</th>
+          <th>Dials<br>(calls)</th>
+          <th>Conversations</th>
+          <th>Appointments<br>set</th>
+          <th>Appointments<br>held</th>
+          <th>Listings or buyer<br>agreements signed</th>
+          <th>Homework<br>done</th>
+          <th>Attended<br>workshop</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <footer>Talk Realty · Wednesday Workshop Scorecard · Scores are saved on the Talk scoreboard server.</footer>
+</div>
+<script>
+(function(){
+var API="https://talk-task-desk.talkrealty-desk.workers.dev/api/workshop-scorecard";
+var NUMS=["dials","conversations","apptsSet","apptsHeld","signed"];
+var BOOLS=["homeworkDone","attended"];
+var PHOTOS={
+"Andrea Inman":"andrea-inman.jpg","Angel Tadeo":"angel-tadeo.jpg","Annie Chen":"annie-chen.png","Anthony Cox":"anthony-cox.jpg","Bonnie Walker":"bonnie-walker.jpg","Bruce Potter":"bruce-potter.jpg","Caixin Zhang":"cai-zhang.png","Chad Snater":"chad-snater.jpg","Daniel Perea":"daniel-perea.jpg","Danielle Butler":"danielle-butler.jpg","David Hwang":"david-hwang.jpg","Denia Oingerang":"denia-oingerang.jpg","Devan Fenumiai":"devan-ibias-fenumiai.jpg","Dustin Kyle Dyer":"dustin-dyer.jpg","Ethan Hollandsworth":"ethan-hollandsworth.jpg","Faye Falcon":"faye-falcon.jpg","Hervick Fender":"hervick-fender.jpg","Jasmin Davis":"jasmin-maria-davis.jpg","Jeffrey Trimble":"jeffrey-trimble.jpg","Jennifer Brancieri":"jennifer-ann-brancieri.jpg","Joey Carter Jr.":"joey-carter.jpg","Kristi Shumaker":"kristi-shumaker.jpg","Kristina Lin":"kristina-lin.jpg","Kylah Gruspe":"kylah-gruspe.jpg","Liz Baird":"liz-baird.jpg","Matthew (Mateo) Ramirez":"mateo-ramirez.jpg","Molly Amai":"molly-amai.jpg","Montana Martinez":"montana-martinez.jpg","Oak Gjonaj":"oak-gjonaj.jpg","Sadie Leavitt":"sadie-leavitt.jpg","Sophia Cretu":"sophia-cretu.jpg","Teondra Mills":"teondra-mills.jpg","Tiffany Kekumu":"tiffany-kekumu.jpg","Tom Van":"tom-van.jpg","Tori Palmer":"tori-palmer.jpg","Tory Eborn":"tory-eborn.jpg","William Thompson":"will-thompson.jpg","Zain Zahid":"zain-zahid.png"
+};
+var WEEKS=[
+ {id:"2026-12-02",label:"Wed Dec 2",range:"Dec 2 to Dec 8"},
+ {id:"2026-12-09",label:"Wed Dec 9",range:"Dec 9 to Dec 15"},
+ {id:"2026-12-16",label:"Wed Dec 16",range:"Dec 16 to Dec 22"},
+ {id:"2026-12-23",label:"Wed Dec 23",range:"Dec 23 to Dec 29"},
+ {id:"2026-12-30",label:"Wed Dec 30",range:"Dec 30 to Jan 5"}
+];
+var ROSTER=[];
+var ENTRIES={};
+var view="month";
+var yn={homeworkDone:null,attended:null};
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function initials(n){return n.split(/\s+/).map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();}
+function hstNow(){return new Date(Date.now()-10*3600e3).toISOString().slice(0,10);}
+function currentWeek(){var t=hstNow(),cur=WEEKS[0].id;WEEKS.forEach(function(w){if(w.id<=t)cur=w.id;});return cur;}
+function fmtHst(iso){if(!iso)return"";var d=new Date(Date.parse(iso)-10*3600e3);var h=d.getUTCHours(),m=d.getUTCMinutes(),ap=h<12?"AM":"PM";h=h%12||12;var M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return M[d.getUTCMonth()]+" "+d.getUTCDate()+", "+h+":"+(m<10?"0":"")+m+" "+ap+" HST";}
+
+var agentSel=document.getElementById("agent"),weekSel=document.getElementById("week");
+function fillSelects(){
+  var keepA=agentSel.value, keepW=weekSel.value;
+  agentSel.innerHTML='<option value="">Pick your name</option>'+ROSTER.map(function(n){return '<option>'+esc(n)+'</option>';}).join("");
+  weekSel.innerHTML=WEEKS.map(function(w){return '<option value="'+w.id+'">'+w.label+' ('+w.range+')</option>';}).join("");
+  if(keepA)agentSel.value=keepA;
+  weekSel.value=keepW||currentWeek();
+  try{var saved=localStorage.getItem("wsc-agent");if(!keepA&&saved&&ROSTER.indexOf(saved)>=0)agentSel.value=saved;}catch(e){}
+}
+function buildTabs(){
+  var t=document.getElementById("tabs");
+  t.innerHTML=WEEKS.map(function(w){return '<button type="button" class="tab'+(view===w.id?' on':'')+'" data-v="'+w.id+'">'+w.label+'<small>'+w.range+'</small></button>';}).join("")
+   +'<button type="button" class="tab month'+(view==="month"?' on':'')+'" data-v="month">December total<small>All 5 weeks</small></button>';
+  Array.prototype.forEach.call(t.querySelectorAll(".tab"),function(b){b.onclick=function(){view=b.getAttribute("data-v");buildTabs();render();};});
+}
+Array.prototype.forEach.call(document.querySelectorAll(".yn"),function(g){
+  var f=g.getAttribute("data-field");
+  Array.prototype.forEach.call(g.querySelectorAll("button"),function(b){b.onclick=function(){
+    var v=b.getAttribute("data-v")==="yes";
+    yn[f]=(yn[f]===v)?null:v;
+    Array.prototype.forEach.call(g.querySelectorAll("button"),function(x){x.classList.toggle("on",yn[f]!==null&&(x.getAttribute("data-v")==="yes")===yn[f]);});
+  };});
+});
+function setYn(f,v){
+  yn[f]=(v===true||v===false)?v:null;
+  var g=document.querySelector('.yn[data-field="'+f+'"]');
+  Array.prototype.forEach.call(g.querySelectorAll("button"),function(x){x.classList.toggle("on",yn[f]!==null&&(x.getAttribute("data-v")==="yes")===yn[f]);});
+}
+function loadExisting(){
+  var a=agentSel.value,w=weekSel.value,e=ENTRIES[a+"|"+w]||{};
+  NUMS.forEach(function(f){document.getElementById(f).value=(e[f]===undefined||e[f]===null)?"":e[f];});
+  BOOLS.forEach(function(f){setYn(f,e[f]);});
+}
+agentSel.onchange=function(){try{localStorage.setItem("wsc-agent",agentSel.value);}catch(e){}loadExisting();};
+weekSel.onchange=loadExisting;
+
+function entry(a,w){return ENTRIES[a+"|"+w]||null;}
+function numCell(v){return (v===undefined||v===null)?'<td class="num blank">·</td>':'<td class="num">'+v+'</td>';}
+function ynCell(v){return (v===undefined||v===null)?'<td class="blank">·</td>':'<td><span class="pill '+(v?'yes':'no')+'">'+(v?'Yes':'No')+'</span></td>';}
+function who(n){
+  var p=PHOTOS[n];
+  return '<div class="who"><div class="av">'+(p?'<img src="../../assets/agents/'+p+'" alt="" loading="lazy" onerror="this.remove()">':'')+(p?'':'<span>'+initials(n)+'</span>')+'</div><span>'+esc(n)+'</span></div>';
+}
+function testNames(){var s={};Object.keys(ENTRIES).forEach(function(k){var a=k.split("|")[0];if(ROSTER.indexOf(a)<0)s[a]=1;});return Object.keys(s);}
+function render(){
+  var only=document.getElementById("only-entered").checked;
+  var names=ROSTER.concat(testNames());
+  var weeks=view==="month"?WEEKS.map(function(w){return w.id;}):[view];
+  var html="",tot={homeworkDone:0,attended:0};NUMS.forEach(function(f){tot[f]=0;});
+  names.forEach(function(a){
+    var agg={},any=false,hw=null,at=null;
+    NUMS.forEach(function(f){agg[f]=null;});
+    weeks.forEach(function(w){var e=entry(a,w);if(!e)return;any=true;
+      NUMS.forEach(function(f){if(e[f]!==undefined&&e[f]!==null){agg[f]=(agg[f]||0)+e[f];}});
+      if(view==="month"){if(e.homeworkDone===true)hw=(hw||0)+1;if(e.attended===true)at=(at||0)+1;}
+      else{hw=e.homeworkDone;at=e.attended;}
+    });
+    if(only&&!any)return;
+    var isTest=ROSTER.indexOf(a)<0;
+    if(!isTest){NUMS.forEach(function(f){tot[f]+=agg[f]||0;});if(view==="month"){tot.homeworkDone+=hw||0;tot.attended+=at||0;}else{if(hw===true)tot.homeworkDone++;if(at===true)tot.attended++;}}
+    var row='<tr'+(isTest?' class="test"':'')+'><td class="agent">'+who(a)+'</td>'+NUMS.map(function(f){return numCell(agg[f]);}).join("");
+    if(view==="month"){row+='<td class="num'+(hw===null?' blank':'')+'">'+(hw===null?'·':hw+' of '+WEEKS.length)+'</td><td class="num'+(at===null?' blank':'')+'">'+(at===null?'·':at+' of '+WEEKS.length)+'</td>';}
+    else{row+=ynCell(hw)+ynCell(at);}
+    html+=row+'</tr>';
+  });
+  if(!html)html='<tr><td colspan="8" style="padding:26px;color:#6B7463">No scores entered yet for this view.</td></tr>';
+  var label=view==="month"?"Team total (December)":"Team total";
+  html+='<tr class="total"><td class="agent">'+label+'</td>'+NUMS.map(function(f){return '<td class="num">'+tot[f]+'</td>';}).join("")+'<td class="num">'+tot.homeworkDone+'</td><td class="num">'+tot.attended+'</td></tr>';
+  document.getElementById("rows").innerHTML=html;
+}
+document.getElementById("only-entered").onchange=render;
+
+function load(){
+  return fetch(API+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+    if(j.weeks&&j.weeks.length)WEEKS=j.weeks;
+    if(j.roster&&j.roster.length)ROSTER=j.roster;
+    ENTRIES=j.entries||{};
+    fillSelects();buildTabs();render();
+    document.getElementById("status").textContent=j.updatedAt?("Last saved "+fmtHst(j.updatedAt)):"No scores saved yet";
+  }).catch(function(){document.getElementById("status").textContent="Could not load scores. Pull to refresh.";});
+}
+
+document.getElementById("score-form").onsubmit=function(ev){
+  ev.preventDefault();
+  var msg=document.getElementById("msg"),btn=document.getElementById("save");
+  var a=agentSel.value,w=weekSel.value;
+  if(!a){msg.className="msg err";msg.textContent="Pick your name first.";return;}
+  var body={agent:a,week:w},has=false;
+  for(var i=0;i<NUMS.length;i++){var f=NUMS[i],v=document.getElementById(f).value.trim();
+    if(v==="")continue;var n=Number(v);
+    if(!Number.isInteger(n)||n<0||n>5000){msg.className="msg err";msg.textContent="Use whole numbers from 0 to 5000.";return;}
+    body[f]=n;has=true;}
+  BOOLS.forEach(function(f){if(yn[f]!==null){body[f]=yn[f];has=true;}});
+  if(!has){msg.className="msg err";msg.textContent="Enter at least one number or yes/no.";return;}
+  btn.disabled=true;msg.className="msg";msg.textContent="Saving…";
+  fetch(API,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j};});}).then(function(x){
+    btn.disabled=false;
+    if(!x.ok||!x.j.ok){msg.className="msg err";msg.textContent=(x.j&&x.j.error)||"Could not save. Try again.";return;}
+    ENTRIES[a+"|"+w]=x.j.entry;
+    var wk=WEEKS.filter(function(z){return z.id===w;})[0];
+    msg.className="msg ok";msg.textContent="Saved for "+a+", "+(wk?wk.label:w)+". Mahalo!";
+    view=w;buildTabs();render();
+    document.getElementById("status").textContent="Last saved "+fmtHst(x.j.entry.updatedAt);
+  }).catch(function(){btn.disabled=false;msg.className="msg err";msg.textContent="Could not save. Check your connection and try again.";});
+};
+fillSelects();buildTabs();load();
+setInterval(load,5*60e3);
+})();
+<\/script>
+</body>
+</html>
