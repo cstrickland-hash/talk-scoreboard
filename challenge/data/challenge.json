@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:22:35Z",
+ "generated_at": "2026-12-09T21:18:14Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -163,15 +163,15 @@
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
-   "calls": 13,
+   "calls": 15,
    "appointments": 2,
-   "points": 46,
+   "points": 50,
    "yesterday_points": 16,
    "yesterday_calls": 8,
    "yesterday_appointments": 0,
-   "unique_called": 11,
+   "unique_called": 12,
    "db_count": 767,
-   "pct_called": 0.0143,
+   "pct_called": 0.0156,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -200,6 +200,26 @@
   },
   {
    "db_pending": false,
+   "name": "Jeffrey Trimble",
+   "initials": "JT",
+   "photo": "assets/agents/jeffrey-trimble.jpg",
+   "calls": 8,
+   "appointments": 1,
+   "points": 26,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 8,
+   "db_count": 332,
+   "pct_called": 0.0241,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 9
+  },
+  {
+   "db_pending": false,
    "name": "Molly Amai",
    "initials": "MA",
    "photo": "assets/agents/molly-amai.jpg",
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 2,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -276,27 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 10
-  },
-  {
-   "db_pending": false,
-   "name": "Jeffrey Trimble",
-   "initials": "JT",
-   "photo": "assets/agents/jeffrey-trimble.jpg",
-   "calls": 0,
-   "appointments": 1,
-   "points": 10,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 332,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -316,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 14
   },
   {
    "db_pending": false,
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 396,
+  "calls": 406,
   "appointments": 14,
   "tags": {
    "2027-Yes": 10,
