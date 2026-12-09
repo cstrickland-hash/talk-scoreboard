@@ -1,18 +1,6 @@
 {
  "events": [
   {
-   "start": "2026-12-08T09:15:00-10:00",
-   "end": "2026-12-08T11:15:00-10:00",
-   "title": "Lead Gen Workshop [David Hwang - Sellers]",
-   "loc": "Zoom"
-  },
-  {
-   "start": "2026-12-08T12:00:00-10:00",
-   "end": "2026-12-08T15:00:00-10:00",
-   "title": "Contract Training in office!",
-   "loc": "2752 Woodlawn Dr, Honolulu, HI 96822, USA"
-  },
-  {
    "start": "2026-12-09T17:00:00-10:00",
    "end": "2026-12-09T17:30:00-10:00",
    "title": "Meeting",
@@ -145,10 +133,22 @@
    "loc": "Zoom"
   },
   {
+   "start": "2027-01-05T10:00:00-10:00",
+   "end": "2027-01-05T14:00:00-10:00",
+   "title": "Onboarding New Agents Day 1",
+   "loc": "2752 Woodlawn Dr, Honolulu, HI 96822, USA"
+  },
+  {
    "start": "2027-01-07T09:00:00-10:00",
    "end": "2027-01-07T11:30:00-10:00",
    "title": "Military Expo - Schofield Barracks",
    "loc": "Schofield Barracks"
+  },
+  {
+   "start": "2027-01-07T10:00:00-10:00",
+   "end": "2027-01-07T14:00:00-10:00",
+   "title": "Onboarding Day 2",
+   "loc": "2752 Woodlawn Dr, Honolulu, HI 96822, USA"
   },
   {
    "start": "2027-01-07T16:00:00-10:00",
