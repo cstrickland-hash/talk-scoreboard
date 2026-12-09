@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:05:22Z",
+ "generated_at": "2026-12-09T05:00:43Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 75,
+   "calls": 105,
    "appointments": 2,
-   "points": 170,
+   "points": 230,
    "yesterday_points": 114,
    "yesterday_calls": 47,
    "yesterday_appointments": 2,
-   "unique_called": 68,
+   "unique_called": 97,
    "db_count": 366,
-   "pct_called": 0.1858,
+   "pct_called": 0.265,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -163,15 +163,15 @@
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
-   "calls": 15,
+   "calls": 16,
    "appointments": 0,
-   "points": 30,
+   "points": 32,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 14,
+   "unique_called": 15,
    "db_count": 236,
-   "pct_called": 0.0593,
+   "pct_called": 0.0636,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -360,6 +360,26 @@
   },
   {
    "db_pending": false,
+   "name": "Matthew (Mateo) Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 183,
+   "pct_called": 0.0055,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 16
+  },
+  {
+   "db_pending": false,
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
@@ -396,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -456,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -673,10 +693,10 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 15,
+   "excluded_va_calls": 35,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": true,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -736,27 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
-  },
-  {
-   "db_pending": false,
-   "name": "Matthew (Mateo) Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 183,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -776,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   }
  ],
  "call_tags": [
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 249,
+  "calls": 281,
   "appointments": 13,
   "tags": {
    "2027-Yes": 10,
