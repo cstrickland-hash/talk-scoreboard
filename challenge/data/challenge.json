@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:09:42Z",
+ "generated_at": "2026-12-10T22:04:54Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,15 +83,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 70,
+   "calls": 86,
    "appointments": 0,
-   "points": 140,
+   "points": 172,
    "yesterday_points": 44,
    "yesterday_calls": 22,
    "yesterday_appointments": 0,
-   "unique_called": 43,
+   "unique_called": 58,
    "db_count": 458,
-   "pct_called": 0.0939,
+   "pct_called": 0.1266,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -200,6 +200,26 @@
   },
   {
    "db_pending": false,
+   "name": "Bonnie Walker",
+   "initials": "BW",
+   "photo": "assets/agents/bonnie-walker.jpg",
+   "calls": 12,
+   "appointments": 1,
+   "points": 34,
+   "yesterday_points": 10,
+   "yesterday_calls": 5,
+   "yesterday_appointments": 0,
+   "unique_called": 12,
+   "db_count": 463,
+   "pct_called": 0.0259,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 12,
+   "tagged_and_called": 10,
+   "rank": 9
+  },
+  {
+   "db_pending": false,
    "name": "Mateo Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 3,
    "tagged_and_called": 3,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,26 +296,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
-  },
-  {
-   "db_pending": false,
-   "name": "Bonnie Walker",
-   "initials": "BW",
-   "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 7,
-   "appointments": 1,
-   "points": 24,
-   "yesterday_points": 10,
-   "yesterday_calls": 5,
-   "yesterday_appointments": 0,
-   "unique_called": 7,
-   "db_count": 463,
-   "pct_called": 0.0151,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 8,
-   "tagged_and_called": 6,
    "rank": 13
   },
   {
@@ -400,6 +400,26 @@
   },
   {
    "db_pending": false,
+   "name": "William Thompson",
+   "initials": "WT",
+   "photo": "assets/agents/will-thompson.jpg",
+   "calls": 4,
+   "appointments": 0,
+   "points": 8,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 4,
+   "db_count": 144,
+   "pct_called": 0.0278,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 18
+  },
+  {
+   "db_pending": false,
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 20
+   "rank": 21
   },
   {
    "db_pending": true,
@@ -456,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 35,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": true,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -736,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -756,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -776,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -796,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -816,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -836,27 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
-  },
-  {
-   "db_pending": false,
-   "name": "William Thompson",
-   "initials": "WT",
-   "photo": "assets/agents/will-thompson.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 144,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 21
+   "rank": 22
   }
  ],
  "call_tags": [
@@ -936,11 +936,11 @@
   }
  },
  "team": {
-  "calls": 663,
+  "calls": 688,
   "appointments": 23,
   "tags": {
    "2027-Yes": 15,
-   "2027-Maybe": 7,
+   "2027-Maybe": 11,
    "2027-No": 0
   },
   "raffle_tickets": 1
