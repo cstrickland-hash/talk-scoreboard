@@ -29,7 +29,7 @@
     "Ethan Hollandsworth": "assets/agents/ethan-hollandsworth.jpg",
     "Florencia Ezcurra": "assets/agents/florencia-ezcurra.jpg",
     "Jasmin Davis": "assets/agents/jasmin-maria-davis.jpg",
-    "Matthew (Mateo) Ramirez": "assets/agents/mateo-ramirez.jpg",
+    "Mateo Ramirez": "assets/agents/mateo-ramirez.jpg",
     "Preston Varley": "assets/agents/preston-varley.jpg",
     "Tori Palmer": "assets/agents/tori-palmer.jpg",
     "Amelia Nowell": "assets/agents/amelia-nowell.jpg"
@@ -66,7 +66,7 @@
     "Jasmin Davis": "assets/agents/jasmin-maria-davis.jpg",
     "Kristina Lin": "assets/agents/kristina-lin.jpg",
     "Liz Baird": "assets/agents/liz-baird.jpg",
-    "Matthew (Mateo) Ramirez": "assets/agents/mateo-ramirez.jpg",
+    "Mateo Ramirez": "assets/agents/mateo-ramirez.jpg",
     "Preston Varley": "assets/agents/preston-varley.jpg",
     "Shilo Garner": "assets/agents/shilo-garner.jpg",
     "Tori Palmer": "assets/agents/tori-palmer.jpg",
@@ -260,7 +260,7 @@
       "bytes": 24962,
       "source": "headshot from Christopher 2026-10-21"
     },
-    "Matthew (Mateo) Ramirez": {
+    "Mateo Ramirez": {
       "path": "assets/agents/mateo-ramirez.jpg",
       "slug": "mateo-ramirez",
       "placeholder": false,

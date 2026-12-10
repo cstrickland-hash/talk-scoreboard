@@ -46,6 +46,8 @@ def photo_for(n):
             orig = "assets/agents/" + f
             return "challenge/img/agents/" + f if CFG.get("holiday_hat_photos") or not os.path.exists(os.path.join(ROOT, orig)) else orig
     return None
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from display_names import display_name  # permanent display-name overrides by FUB user id (t7412u: Mateo Ramirez)
 DISPLAY = {"Harold Daniel Perea": "Daniel Perea"}
 
 def write_json(obj):
@@ -82,7 +84,7 @@ def base_doc(mode, rows, extra=None):
 
 def people():
     """Board participants: (fub_user_id or None, name). Christopher and other excluded ids are left out."""
-    ps = [(p.get("fub_user_id"), p["name"]) for p in CFG["participants"] if p.get("fub_user_id") not in CFG["excluded_user_ids"]]
+    ps = [(p.get("fub_user_id"), display_name(p["name"], p.get("fub_user_id"))) for p in CFG["participants"] if p.get("fub_user_id") not in CFG["excluded_user_ids"]]
     if CFG["rsvp_user_ids"]: ps = [x for x in ps if x[0] in set(CFG["rsvp_user_ids"])]
     return ps
 

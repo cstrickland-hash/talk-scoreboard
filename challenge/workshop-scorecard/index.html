@@ -138,7 +138,7 @@ var API="https://talk-task-desk.talkrealty-desk.workers.dev/api/workshop-scoreca
 var NUMS=["dials","conversations","apptsSet","apptsHeld","signed"];
 var BOOLS=["homeworkDone","attended"];
 var PHOTOS={
-"Andrea Inman":"andrea-inman.jpg","Angel Tadeo":"angel-tadeo.jpg","Annie Chen":"annie-chen.png","Anthony Cox":"anthony-cox.jpg","Bonnie Walker":"bonnie-walker.jpg","Bruce Potter":"bruce-potter.jpg","Caixin Zhang":"cai-zhang.png","Chad Snater":"chad-snater.jpg","Daniel Perea":"daniel-perea.jpg","Danielle Butler":"danielle-butler.jpg","David Hwang":"david-hwang.jpg","Denia Oingerang":"denia-oingerang.jpg","Devan Fenumiai":"devan-ibias-fenumiai.jpg","Dustin Kyle Dyer":"dustin-dyer.jpg","Ethan Hollandsworth":"ethan-hollandsworth.jpg","Faye Falcon":"faye-falcon.jpg","Hervick Fender":"hervick-fender.jpg","Jasmin Davis":"jasmin-maria-davis.jpg","Jeffrey Trimble":"jeffrey-trimble.jpg","Jennifer Brancieri":"jennifer-ann-brancieri.jpg","Joey Carter Jr.":"joey-carter.jpg","Kristi Shumaker":"kristi-shumaker.jpg","Kristina Lin":"kristina-lin.jpg","Kylah Gruspe":"kylah-gruspe.jpg","Liz Baird":"liz-baird.jpg","Matthew (Mateo) Ramirez":"mateo-ramirez.jpg","Molly Amai":"molly-amai.jpg","Montana Martinez":"montana-martinez.jpg","Oak Gjonaj":"oak-gjonaj.jpg","Sadie Leavitt":"sadie-leavitt.jpg","Sophia Cretu":"sophia-cretu.jpg","Teondra Mills":"teondra-mills.jpg","Tiffany Kekumu":"tiffany-kekumu.jpg","Tom Van":"tom-van.jpg","Tori Palmer":"tori-palmer.jpg","Tory Eborn":"tory-eborn.jpg","William Thompson":"will-thompson.jpg","Zain Zahid":"zain-zahid.png"
+"Andrea Inman":"andrea-inman.jpg","Angel Tadeo":"angel-tadeo.jpg","Annie Chen":"annie-chen.png","Anthony Cox":"anthony-cox.jpg","Bonnie Walker":"bonnie-walker.jpg","Bruce Potter":"bruce-potter.jpg","Caixin Zhang":"cai-zhang.png","Chad Snater":"chad-snater.jpg","Daniel Perea":"daniel-perea.jpg","Danielle Butler":"danielle-butler.jpg","David Hwang":"david-hwang.jpg","Denia Oingerang":"denia-oingerang.jpg","Devan Fenumiai":"devan-ibias-fenumiai.jpg","Dustin Kyle Dyer":"dustin-dyer.jpg","Ethan Hollandsworth":"ethan-hollandsworth.jpg","Faye Falcon":"faye-falcon.jpg","Hervick Fender":"hervick-fender.jpg","Jasmin Davis":"jasmin-maria-davis.jpg","Jeffrey Trimble":"jeffrey-trimble.jpg","Jennifer Brancieri":"jennifer-ann-brancieri.jpg","Joey Carter Jr.":"joey-carter.jpg","Kristi Shumaker":"kristi-shumaker.jpg","Kristina Lin":"kristina-lin.jpg","Kylah Gruspe":"kylah-gruspe.jpg","Liz Baird":"liz-baird.jpg","Mateo Ramirez":"mateo-ramirez.jpg","Molly Amai":"molly-amai.jpg","Montana Martinez":"montana-martinez.jpg","Oak Gjonaj":"oak-gjonaj.jpg","Sadie Leavitt":"sadie-leavitt.jpg","Sophia Cretu":"sophia-cretu.jpg","Teondra Mills":"teondra-mills.jpg","Tiffany Kekumu":"tiffany-kekumu.jpg","Tom Van":"tom-van.jpg","Tori Palmer":"tori-palmer.jpg","Tory Eborn":"tory-eborn.jpg","William Thompson":"will-thompson.jpg","Zain Zahid":"zain-zahid.png"
 };
 var WEEKS=[
  {id:"2026-12-02",label:"Wed Dec 2",range:"Dec 2 to Dec 8"},
@@ -152,6 +152,8 @@ var ENTRIES={};
 var view="month";
 var yn={homeworkDone:null,attended:null};
 
+var DISPLAY_NAME={};DISPLAY_NAME["Matt"+"hew (Mateo) Ramirez"]="Mateo Ramirez";  // t7412u: show his DBA only; saved entries keep their stored key
+function displayName(n){return DISPLAY_NAME[n]||n;}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function initials(n){return n.split(/\s+/).map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();}
 function hstNow(){return new Date(Date.now()-10*3600e3).toISOString().slice(0,10);}
@@ -161,7 +163,7 @@ function fmtHst(iso){if(!iso)return"";var d=new Date(Date.parse(iso)-10*3600e3);
 var agentSel=document.getElementById("agent"),weekSel=document.getElementById("week");
 function fillSelects(){
   var keepA=agentSel.value, keepW=weekSel.value;
-  agentSel.innerHTML='<option value="">Pick your name</option>'+ROSTER.map(function(n){return '<option>'+esc(n)+'</option>';}).join("");
+  agentSel.innerHTML='<option value="">Pick your name</option>'+ROSTER.map(function(n){return '<option value="'+esc(n)+'">'+esc(displayName(n))+'</option>';}).join("");
   weekSel.innerHTML=WEEKS.map(function(w){return '<option value="'+w.id+'">'+w.label+' ('+w.range+')</option>';}).join("");
   if(keepA)agentSel.value=keepA;
   weekSel.value=keepW||currentWeek();
@@ -198,8 +200,8 @@ function entry(a,w){return ENTRIES[a+"|"+w]||null;}
 function numCell(v){return (v===undefined||v===null)?'<td class="num blank">·</td>':'<td class="num">'+v+'</td>';}
 function ynCell(v){return (v===undefined||v===null)?'<td class="blank">·</td>':'<td><span class="pill '+(v?'yes':'no')+'">'+(v?'Yes':'No')+'</span></td>';}
 function who(n){
-  var p=PHOTOS[n];
-  return '<div class="who"><div class="av"><span>'+initials(n)+'</span>'+(p?'<img src="../../assets/agents/'+p+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</div><span>'+esc(n)+'</span></div>';
+  var p=PHOTOS[displayName(n)]||PHOTOS[n];
+  return '<div class="who"><div class="av"><span>'+initials(displayName(n))+'</span>'+(p?'<img src="../../assets/agents/'+p+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</div><span>'+esc(displayName(n))+'</span></div>';
 }
 function testNames(){var s={};Object.keys(ENTRIES).forEach(function(k){var a=k.split("|")[0];if(ROSTER.indexOf(a)<0)s[a]=1;});return Object.keys(s);}
 function render(){
@@ -258,7 +260,7 @@ document.getElementById("score-form").onsubmit=function(ev){
     if(!x.ok||!x.j.ok){msg.className="msg err";msg.textContent=(x.j&&x.j.error)||"Could not save. Try again.";return;}
     ENTRIES[a+"|"+w]=x.j.entry;
     var wk=WEEKS.filter(function(z){return z.id===w;})[0];
-    msg.className="msg ok";msg.textContent="Saved for "+a+", "+(wk?wk.label:w)+". Mahalo!";
+    msg.className="msg ok";msg.textContent="Saved for "+displayName(a)+", "+(wk?wk.label:w)+". Mahalo!";
     view=w;buildTabs();render();
     document.getElementById("status").textContent="Last saved "+fmtHst(x.j.entry.updatedAt);
   }).catch(function(){btn.disabled=false;msg.className="msg err";msg.textContent="Could not save. Check your connection and try again.";});

@@ -1,0 +1,10 @@
+{
+  "_help": "Public display names for agents, keyed on FUB user id (and by source name as a fallback). Applied after every FUB pull / roster read so a source that has an agent's legal name cannot bring it back. Christopher, Dec 9 2026 t7412u: Mateo Ramirez (FUB user 111) goes by his DBA; never show 'Matthew' or 'Matthew (Mateo)' on the tracker, scoreboard, challenge pages or emails.",
+  "by_fub_user_id": {
+    "111": "Mateo Ramirez"
+  },
+  "by_name": {
+    "Matthew (Mateo) Ramirez": "Mateo Ramirez",
+    "Matthew Ramirez": "Mateo Ramirez"
+  }
+}

@@ -57,6 +57,8 @@ def week_start(t):
     if cand > loc: cand -= timedelta(days=7)
     return cand.astimezone(UTC)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from display_names import display_name  # permanent display-name overrides by FUB user id (t7412u: Mateo Ramirez)
 DISPLAY_NAME = {"Harold Daniel Perea": "Daniel Perea"}  # public display override (goes by Daniel)
 def initials(n):
     p = n.split(); return (p[0][0] + (p[-1][0] if len(p) > 1 else "")).upper()
@@ -207,8 +209,8 @@ for c in calls:
         _inb[uid] = _inb.get(uid, 0) + 1
 print("inbound_short_month:", json.dumps({str(k): v for k, v in sorted(_inb.items())}))
 
-canon = {p["fub_user_id"]: p["name"] for p in cfg["participants"]}
-rows = [(dict(u, name=DISPLAY_NAME.get(canon.get(u["id"], u["name"]), canon.get(u["id"], u["name"]))), stats[u["id"]]) for u in cand]
+canon = {p["fub_user_id"]: display_name(p["name"], p["fub_user_id"]) for p in cfg["participants"]}
+rows = [(dict(u, name=display_name(DISPLAY_NAME.get(canon.get(u["id"], u["name"]), canon.get(u["id"], u["name"])), u["id"])), stats[u["id"]]) for u in cand]
 rows.sort(key=lambda r: (-r[1]["mo"], -r[1]["wk"], -r[1]["appts"], -r[1]["convs"], r[0]["name"]))
 cards = ST.get("cards", {})
 agents = []
