@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:13:45Z",
+ "generated_at": "2026-12-10T19:09:00Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 208,
+   "calls": 240,
    "appointments": 3,
-   "points": 446,
+   "points": 510,
    "yesterday_points": 216,
    "yesterday_calls": 103,
    "yesterday_appointments": 1,
-   "unique_called": 190,
+   "unique_called": 207,
    "db_count": 366,
-   "pct_called": 0.5191,
+   "pct_called": 0.5656,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 572,
+  "calls": 604,
   "appointments": 21,
   "tags": {
    "2027-Yes": 15,
