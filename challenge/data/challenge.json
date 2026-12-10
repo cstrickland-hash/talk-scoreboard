@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:00:50Z",
+ "generated_at": "2026-12-10T02:02:52Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -220,6 +220,46 @@
   },
   {
    "db_pending": false,
+   "name": "Bonnie Walker",
+   "initials": "BW",
+   "photo": "assets/agents/bonnie-walker.jpg",
+   "calls": 7,
+   "appointments": 1,
+   "points": 24,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 7,
+   "db_count": 463,
+   "pct_called": 0.0151,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 8,
+   "tagged_and_called": 6,
+   "rank": 10
+  },
+  {
+   "db_pending": false,
+   "name": "Matthew (Mateo) Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 10,
+   "appointments": 0,
+   "points": 20,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 7,
+   "db_count": 183,
+   "pct_called": 0.0383,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 11
+  },
+  {
+   "db_pending": false,
    "name": "Molly Amai",
    "initials": "MA",
    "photo": "assets/agents/molly-amai.jpg",
@@ -236,26 +276,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
-  },
-  {
-   "db_pending": false,
-   "name": "Bonnie Walker",
-   "initials": "BW",
-   "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 4,
-   "appointments": 1,
-   "points": 18,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 4,
-   "db_count": 463,
-   "pct_called": 0.0086,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 5,
-   "tagged_and_called": 3,
    "rank": 11
   },
   {
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -296,36 +316,16 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 12
-  },
-  {
-   "db_pending": false,
-   "name": "Matthew (Mateo) Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 7,
-   "appointments": 0,
-   "points": 14,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 7,
-   "db_count": 183,
-   "pct_called": 0.0383,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 14
+   "rank": 13
   },
   {
    "db_pending": false,
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
    "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 6,
+   "calls": 7,
    "appointments": 0,
-   "points": 12,
+   "points": 14,
    "yesterday_points": 6,
    "yesterday_calls": 3,
    "yesterday_appointments": 0,
@@ -936,11 +936,11 @@
   }
  },
  "team": {
-  "calls": 484,
+  "calls": 491,
   "appointments": 20,
   "tags": {
-   "2027-Yes": 11,
-   "2027-Maybe": 0,
+   "2027-Yes": 12,
+   "2027-Maybe": 2,
    "2027-No": 0
   },
   "raffle_tickets": 1
