@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:48:53Z",
+ "generated_at": "2026-12-10T05:46:34Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,9 +83,9 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 65,
+   "calls": 66,
    "appointments": 0,
-   "points": 130,
+   "points": 132,
    "yesterday_points": 66,
    "yesterday_calls": 33,
    "yesterday_appointments": 0,
@@ -200,6 +200,26 @@
   },
   {
    "db_pending": false,
+   "name": "Mateo Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 12,
+   "appointments": 1,
+   "points": 34,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 9,
+   "db_count": 183,
+   "pct_called": 0.0492,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 2,
+   "tagged_and_called": 2,
+   "rank": 9
+  },
+  {
+   "db_pending": false,
    "name": "Caixin Zhang",
    "initials": "CZ",
    "photo": "assets/agents/cai-zhang.png",
@@ -216,27 +236,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
    "name": "Tiffany Kekumu",
    "initials": "TK",
    "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 9,
+   "calls": 11,
    "appointments": 1,
-   "points": 28,
+   "points": 32,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 9,
+   "unique_called": 10,
    "db_count": 1123,
-   "pct_called": 0.008,
+   "pct_called": 0.0089,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 3,
    "tagged_and_called": 3,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,26 +296,6 @@
    "excluded_va_calls": 0,
    "tagged": 8,
    "tagged_and_called": 6,
-   "rank": 12
-  },
-  {
-   "db_pending": false,
-   "name": "Mateo Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 11,
-   "appointments": 0,
-   "points": 22,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 8,
-   "db_count": 183,
-   "pct_called": 0.0437,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 1,
    "rank": 13
   },
   {
@@ -936,10 +936,10 @@
   }
  },
  "team": {
-  "calls": 568,
-  "appointments": 20,
+  "calls": 572,
+  "appointments": 21,
   "tags": {
-   "2027-Yes": 14,
+   "2027-Yes": 15,
    "2027-Maybe": 7,
    "2027-No": 0
   },
