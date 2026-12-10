@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:02:52Z",
+ "generated_at": "2026-12-10T02:58:07Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -120,6 +120,26 @@
   },
   {
    "db_pending": false,
+   "name": "Bruce Potter",
+   "initials": "BP",
+   "photo": "assets/agents/bruce-potter.jpg",
+   "calls": 33,
+   "appointments": 1,
+   "points": 76,
+   "yesterday_points": 32,
+   "yesterday_calls": 16,
+   "yesterday_appointments": 0,
+   "unique_called": 29,
+   "db_count": 236,
+   "pct_called": 0.1229,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Tori Palmer",
    "initials": "TP",
    "photo": "assets/agents/tori-palmer.jpg",
@@ -136,27 +156,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
-   "name": "Bruce Potter",
-   "initials": "BP",
-   "photo": "assets/agents/bruce-potter.jpg",
-   "calls": 28,
-   "appointments": 1,
+   "name": "Faye Falcon",
+   "initials": "FF",
+   "photo": "assets/agents/faye-falcon.jpg",
+   "calls": 33,
+   "appointments": 0,
    "points": 66,
-   "yesterday_points": 32,
-   "yesterday_calls": 16,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
    "yesterday_appointments": 0,
-   "unique_called": 25,
-   "db_count": 236,
-   "pct_called": 0.1059,
+   "unique_called": 32,
+   "db_count": 147,
+   "pct_called": 0.2177,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 6
+   "tagged": 3,
+   "tagged_and_called": 3,
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -176,7 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 7
+   "rank": 8
   },
   {
    "db_pending": false,
@@ -196,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,27 +256,27 @@
    "excluded_va_calls": 0,
    "tagged": 8,
    "tagged_and_called": 6,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
    "name": "Matthew (Mateo) Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 10,
+   "calls": 11,
    "appointments": 0,
-   "points": 20,
+   "points": 22,
    "yesterday_points": 2,
    "yesterday_calls": 1,
    "yesterday_appointments": 0,
-   "unique_called": 7,
+   "unique_called": 8,
    "db_count": 183,
-   "pct_called": 0.0383,
+   "pct_called": 0.0437,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 11
+   "tagged": 1,
+   "tagged_and_called": 1,
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -296,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 14
   },
   {
    "db_pending": false,
@@ -316,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 13
+   "rank": 14
   },
   {
    "db_pending": false,
@@ -336,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -356,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 16
+   "rank": 17
   },
   {
    "db_pending": false,
@@ -376,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -396,26 +416,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
-  },
-  {
-   "db_pending": false,
-   "name": "Faye Falcon",
-   "initials": "FF",
-   "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 1,
-   "appointments": 0,
-   "points": 2,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 147,
-   "pct_called": 0.0068,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 1,
    "rank": 19
   },
   {
@@ -436,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": true,
@@ -936,11 +936,11 @@
   }
  },
  "team": {
-  "calls": 491,
+  "calls": 529,
   "appointments": 20,
   "tags": {
    "2027-Yes": 12,
-   "2027-Maybe": 2,
+   "2027-Maybe": 5,
    "2027-No": 0
   },
   "raffle_tickets": 1
