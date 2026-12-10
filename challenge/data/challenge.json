@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:53:19Z",
+ "generated_at": "2026-12-10T04:48:53Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,15 +83,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 55,
+   "calls": 65,
    "appointments": 0,
-   "points": 110,
+   "points": 130,
    "yesterday_points": 66,
    "yesterday_calls": 33,
    "yesterday_appointments": 0,
-   "unique_called": 38,
+   "unique_called": 40,
    "db_count": 458,
-   "pct_called": 0.083,
+   "pct_called": 0.0873,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -220,6 +220,26 @@
   },
   {
    "db_pending": false,
+   "name": "Tiffany Kekumu",
+   "initials": "TK",
+   "photo": "assets/agents/tiffany-kekumu.jpg",
+   "calls": 9,
+   "appointments": 1,
+   "points": 28,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 9,
+   "db_count": 1123,
+   "pct_called": 0.008,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 3,
+   "tagged_and_called": 3,
+   "rank": 10
+  },
+  {
+   "db_pending": false,
    "name": "Jeffrey Trimble",
    "initials": "JT",
    "photo": "assets/agents/jeffrey-trimble.jpg",
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 8,
    "tagged_and_called": 6,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 1,
-   "rank": 12
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -296,26 +316,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Tiffany Kekumu",
-   "initials": "TK",
-   "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 3,
-   "appointments": 1,
-   "points": 16,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 3,
-   "db_count": 1123,
-   "pct_called": 0.0027,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 1,
    "rank": 14
   },
   {
@@ -936,11 +936,11 @@
   }
  },
  "team": {
-  "calls": 552,
+  "calls": 568,
   "appointments": 20,
   "tags": {
    "2027-Yes": 14,
-   "2027-Maybe": 5,
+   "2027-Maybe": 7,
    "2027-No": 0
   },
   "raffle_tickets": 1
