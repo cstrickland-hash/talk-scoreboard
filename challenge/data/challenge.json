@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:09:00Z",
+ "generated_at": "2026-12-10T20:14:23Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -63,15 +63,15 @@
    "name": "David Hwang",
    "initials": "DH",
    "photo": "assets/agents/david-hwang.jpg",
-   "calls": 71,
-   "appointments": 3,
-   "points": 172,
+   "calls": 121,
+   "appointments": 4,
+   "points": 282,
    "yesterday_points": 82,
    "yesterday_calls": 36,
    "yesterday_appointments": 1,
-   "unique_called": 70,
+   "unique_called": 117,
    "db_count": 521,
-   "pct_called": 0.1344,
+   "pct_called": 0.2246,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -100,6 +100,26 @@
   },
   {
    "db_pending": false,
+   "name": "Bruce Potter",
+   "initials": "BP",
+   "photo": "assets/agents/bruce-potter.jpg",
+   "calls": 38,
+   "appointments": 1,
+   "points": 86,
+   "yesterday_points": 46,
+   "yesterday_calls": 18,
+   "yesterday_appointments": 1,
+   "unique_called": 34,
+   "db_count": 236,
+   "pct_called": 0.1441,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 4
+  },
+  {
+   "db_pending": false,
    "name": "Liz Baird",
    "initials": "LB",
    "photo": "assets/agents/liz-baird.jpg?v=2",
@@ -116,7 +136,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 4
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -136,26 +156,6 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 4,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Bruce Potter",
-   "initials": "BP",
-   "photo": "assets/agents/bruce-potter.jpg",
-   "calls": 34,
-   "appointments": 1,
-   "points": 78,
-   "yesterday_points": 46,
-   "yesterday_calls": 18,
-   "yesterday_appointments": 1,
-   "unique_called": 30,
-   "db_count": 236,
-   "pct_called": 0.1271,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 6
   },
   {
@@ -936,8 +936,8 @@
   }
  },
  "team": {
-  "calls": 604,
-  "appointments": 21,
+  "calls": 658,
+  "appointments": 22,
   "tags": {
    "2027-Yes": 15,
    "2027-Maybe": 7,
