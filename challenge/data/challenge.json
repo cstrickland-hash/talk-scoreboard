@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:58:07Z",
+ "generated_at": "2026-12-10T03:53:19Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,9 +83,9 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 44,
+   "calls": 55,
    "appointments": 0,
-   "points": 88,
+   "points": 110,
    "yesterday_points": 66,
    "yesterday_calls": 33,
    "yesterday_appointments": 0,
@@ -120,23 +120,43 @@
   },
   {
    "db_pending": false,
+   "name": "Faye Falcon",
+   "initials": "FF",
+   "photo": "assets/agents/faye-falcon.jpg",
+   "calls": 41,
+   "appointments": 0,
+   "points": 82,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 40,
+   "db_count": 147,
+   "pct_called": 0.2721,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 4,
+   "tagged_and_called": 4,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
-   "calls": 33,
+   "calls": 34,
    "appointments": 1,
-   "points": 76,
+   "points": 78,
    "yesterday_points": 32,
    "yesterday_calls": 16,
    "yesterday_appointments": 0,
-   "unique_called": 29,
+   "unique_called": 30,
    "db_count": 236,
-   "pct_called": 0.1229,
+   "pct_called": 0.1271,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
@@ -156,26 +176,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Faye Falcon",
-   "initials": "FF",
-   "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 33,
-   "appointments": 0,
-   "points": 66,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 32,
-   "db_count": 147,
-   "pct_called": 0.2177,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 3,
-   "tagged_and_called": 3,
    "rank": 7
   },
   {
@@ -300,6 +300,26 @@
   },
   {
    "db_pending": false,
+   "name": "Tiffany Kekumu",
+   "initials": "TK",
+   "photo": "assets/agents/tiffany-kekumu.jpg",
+   "calls": 3,
+   "appointments": 1,
+   "points": 16,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 3,
+   "db_count": 1123,
+   "pct_called": 0.0027,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 1,
+   "tagged_and_called": 1,
+   "rank": 14
+  },
+  {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -316,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -352,26 +372,6 @@
    "unique_called": 3,
    "db_count": 1747,
    "pct_called": 0.0017,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 16
-  },
-  {
-   "db_pending": false,
-   "name": "Tiffany Kekumu",
-   "initials": "TK",
-   "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 0,
-   "appointments": 1,
-   "points": 10,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 1123,
-   "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -936,10 +936,10 @@
   }
  },
  "team": {
-  "calls": 529,
+  "calls": 552,
   "appointments": 20,
   "tags": {
-   "2027-Yes": 12,
+   "2027-Yes": 14,
    "2027-Maybe": 5,
    "2027-No": 0
   },
