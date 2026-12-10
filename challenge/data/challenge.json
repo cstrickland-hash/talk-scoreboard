@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:05:33Z",
+ "generated_at": "2026-12-10T01:00:50Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -120,6 +120,26 @@
   },
   {
    "db_pending": false,
+   "name": "Tori Palmer",
+   "initials": "TP",
+   "photo": "assets/agents/tori-palmer.jpg",
+   "calls": 22,
+   "appointments": 3,
+   "points": 74,
+   "yesterday_points": 40,
+   "yesterday_calls": 15,
+   "yesterday_appointments": 1,
+   "unique_called": 21,
+   "db_count": 45,
+   "pct_called": 0.4667,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
@@ -136,26 +156,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Tori Palmer",
-   "initials": "TP",
-   "photo": "assets/agents/tori-palmer.jpg",
-   "calls": 17,
-   "appointments": 2,
-   "points": 54,
-   "yesterday_points": 40,
-   "yesterday_calls": 15,
-   "yesterday_appointments": 1,
-   "unique_called": 17,
-   "db_count": 45,
-   "pct_called": 0.3778,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 6
   },
   {
@@ -163,9 +163,9 @@
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
-   "calls": 15,
-   "appointments": 2,
-   "points": 50,
+   "calls": 16,
+   "appointments": 3,
+   "points": 62,
    "yesterday_points": 16,
    "yesterday_calls": 8,
    "yesterday_appointments": 0,
@@ -243,19 +243,19 @@
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 2,
+   "calls": 4,
    "appointments": 1,
-   "points": 14,
+   "points": 18,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 2,
+   "unique_called": 4,
    "db_count": 463,
-   "pct_called": 0.0043,
+   "pct_called": 0.0086,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 4,
-   "tagged_and_called": 2,
+   "tagged": 5,
+   "tagged_and_called": 3,
    "rank": 11
   },
   {
@@ -276,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -296,7 +296,47 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 11
+   "rank": 12
+  },
+  {
+   "db_pending": false,
+   "name": "Matthew (Mateo) Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 7,
+   "appointments": 0,
+   "points": 14,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
+   "yesterday_appointments": 0,
+   "unique_called": 7,
+   "db_count": 183,
+   "pct_called": 0.0383,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 14
+  },
+  {
+   "db_pending": false,
+   "name": "Dustin Kyle Dyer",
+   "initials": "DD",
+   "photo": "assets/agents/dustin-dyer.jpg",
+   "calls": 6,
+   "appointments": 0,
+   "points": 12,
+   "yesterday_points": 6,
+   "yesterday_calls": 3,
+   "yesterday_appointments": 0,
+   "unique_called": 3,
+   "db_count": 1747,
+   "pct_called": 0.0017,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -316,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -336,27 +376,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 17
   },
   {
    "db_pending": false,
-   "name": "Dustin Kyle Dyer",
-   "initials": "DD",
-   "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 3,
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "assets/agents/sophia-cretu.jpg",
+   "calls": 2,
    "appointments": 0,
-   "points": 6,
-   "yesterday_points": 6,
-   "yesterday_calls": 3,
+   "points": 4,
+   "yesterday_points": 2,
+   "yesterday_calls": 1,
    "yesterday_appointments": 0,
-   "unique_called": 2,
-   "db_count": 1747,
-   "pct_called": 0.0011,
+   "unique_called": 1,
+   "db_count": 246,
+   "pct_called": 0.0041,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 16
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -376,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 1,
-   "rank": 17
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -396,47 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
-  },
-  {
-   "db_pending": false,
-   "name": "Matthew (Mateo) Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 1,
-   "appointments": 0,
-   "points": 2,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 183,
-   "pct_called": 0.0055,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 17
-  },
-  {
-   "db_pending": false,
-   "name": "Sophia Cretu",
-   "initials": "SC",
-   "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 1,
-   "appointments": 0,
-   "points": 2,
-   "yesterday_points": 2,
-   "yesterday_calls": 1,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 246,
-   "pct_called": 0.0041,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 17
+   "rank": 19
   },
   {
    "db_pending": true,
@@ -936,10 +936,10 @@
   }
  },
  "team": {
-  "calls": 466,
-  "appointments": 18,
+  "calls": 484,
+  "appointments": 20,
   "tags": {
-   "2027-Yes": 10,
+   "2027-Yes": 11,
    "2027-Maybe": 0,
    "2027-No": 0
   },
