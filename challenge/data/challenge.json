@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:01:34Z",
+ "generated_at": "2026-12-11T01:08:24Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 241,
+   "calls": 280,
    "appointments": 3,
-   "points": 512,
+   "points": 590,
    "yesterday_points": 216,
    "yesterday_calls": 103,
    "yesterday_appointments": 1,
-   "unique_called": 208,
+   "unique_called": 246,
    "db_count": 366,
-   "pct_called": 0.5683,
+   "pct_called": 0.6721,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -223,15 +223,15 @@
    "name": "Audrey Alessi",
    "initials": "AA",
    "photo": null,
-   "calls": 19,
+   "calls": 20,
    "appointments": 0,
-   "points": 38,
+   "points": 40,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 14,
+   "unique_called": 15,
    "db_count": 929,
-   "pct_called": 0.0151,
+   "pct_called": 0.0161,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -343,15 +343,15 @@
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
    "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 8,
+   "calls": 9,
    "appointments": 0,
-   "points": 16,
+   "points": 18,
    "yesterday_points": 8,
    "yesterday_calls": 4,
    "yesterday_appointments": 0,
-   "unique_called": 4,
+   "unique_called": 5,
    "db_count": 1747,
-   "pct_called": 0.0023,
+   "pct_called": 0.0029,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -479,6 +479,26 @@
    "rank": 22
   },
   {
+   "db_pending": false,
+   "name": "Kylah Gruspe",
+   "initials": "KG",
+   "photo": "assets/agents/kylah-gruspe.jpg",
+   "calls": 1,
+   "appointments": 0,
+   "points": 2,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 61,
+   "pct_called": 0.0164,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 22
+  },
+  {
    "db_pending": true,
    "name": "Amy Marksberry",
    "initials": "AM",
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 35,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": true,
@@ -736,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -756,27 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
-  },
-  {
-   "db_pending": false,
-   "name": "Kylah Gruspe",
-   "initials": "KG",
-   "photo": "assets/agents/kylah-gruspe.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 61,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -876,7 +876,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   }
  ],
  "call_tags": [
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 715,
+  "calls": 757,
   "appointments": 23,
   "tags": {
    "2027-Yes": 15,
