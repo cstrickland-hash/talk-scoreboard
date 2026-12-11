@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:03:32Z",
+ "generated_at": "2026-12-11T02:58:51Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -120,6 +120,26 @@
   },
   {
    "db_pending": false,
+   "name": "Faye Falcon",
+   "initials": "FF",
+   "photo": "assets/agents/faye-falcon.jpg",
+   "calls": 48,
+   "appointments": 0,
+   "points": 96,
+   "yesterday_points": 80,
+   "yesterday_calls": 40,
+   "yesterday_appointments": 0,
+   "unique_called": 46,
+   "db_count": 147,
+   "pct_called": 0.3129,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 5,
+   "tagged_and_called": 5,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Liz Baird",
    "initials": "LB",
    "photo": "assets/agents/liz-baird.jpg?v=2",
@@ -136,26 +156,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Faye Falcon",
-   "initials": "FF",
-   "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 41,
-   "appointments": 0,
-   "points": 82,
-   "yesterday_points": 80,
-   "yesterday_calls": 40,
-   "yesterday_appointments": 0,
-   "unique_called": 40,
-   "db_count": 147,
-   "pct_called": 0.2721,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 4,
-   "tagged_and_called": 4,
    "rank": 6
   },
   {
@@ -733,7 +733,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 35,
+   "excluded_va_calls": 61,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 24
@@ -936,11 +936,11 @@
   }
  },
  "team": {
-  "calls": 761,
+  "calls": 768,
   "appointments": 24,
   "tags": {
    "2027-Yes": 15,
-   "2027-Maybe": 15,
+   "2027-Maybe": 16,
    "2027-No": 1
   },
   "raffle_tickets": 1
