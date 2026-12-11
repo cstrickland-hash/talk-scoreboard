@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:03:01Z",
+ "generated_at": "2026-12-11T00:01:34Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -220,6 +220,26 @@
   },
   {
    "db_pending": false,
+   "name": "Audrey Alessi",
+   "initials": "AA",
+   "photo": null,
+   "calls": 19,
+   "appointments": 0,
+   "points": 38,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 14,
+   "db_count": 929,
+   "pct_called": 0.0151,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 10
+  },
+  {
+   "db_pending": false,
    "name": "Mateo Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 2,
    "tagged_and_called": 2,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 3,
    "tagged_and_called": 3,
-   "rank": 12
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -292,26 +312,6 @@
    "unique_called": 8,
    "db_count": 332,
    "pct_called": 0.0241,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Audrey Alessi",
-   "initials": "AA",
-   "photo": null,
-   "calls": 12,
-   "appointments": 0,
-   "points": 24,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 9,
-   "db_count": 929,
-   "pct_called": 0.0097,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -936,7 +936,7 @@
   }
  },
  "team": {
-  "calls": 708,
+  "calls": 715,
   "appointments": 23,
   "tags": {
    "2027-Yes": 15,
