@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:01:59Z",
+ "generated_at": "2026-12-12T09:05:00Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -100,6 +100,26 @@
   },
   {
    "db_pending": false,
+   "name": "Mateo Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 54,
+   "appointments": 2,
+   "points": 128,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 50,
+   "db_count": 183,
+   "pct_called": 0.2732,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 2,
+   "tagged_and_called": 2,
+   "rank": 4
+  },
+  {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
@@ -116,7 +136,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 4
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -136,26 +156,6 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 5
-  },
-  {
-   "db_pending": false,
-   "name": "Mateo Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 39,
-   "appointments": 1,
-   "points": 88,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 35,
-   "db_count": 183,
-   "pct_called": 0.1913,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 2,
-   "tagged_and_called": 2,
    "rank": 6
   },
   {
@@ -713,7 +713,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 152,
+   "excluded_va_calls": 159,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 24
@@ -916,8 +916,8 @@
   }
  },
  "team": {
-  "calls": 928,
-  "appointments": 28,
+  "calls": 943,
+  "appointments": 29,
   "tags": {
    "2027-Yes": 19,
    "2027-Maybe": 17,
