@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:52:55Z",
+ "generated_at": "2026-12-12T01:53:15Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -203,20 +203,40 @@
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 16,
-   "appointments": 1,
-   "points": 42,
+   "calls": 18,
+   "appointments": 2,
+   "points": 56,
    "yesterday_points": 18,
    "yesterday_calls": 9,
    "yesterday_appointments": 0,
-   "unique_called": 16,
+   "unique_called": 18,
    "db_count": 463,
-   "pct_called": 0.0346,
+   "pct_called": 0.0389,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 16,
-   "tagged_and_called": 14,
+   "tagged": 18,
+   "tagged_and_called": 16,
    "rank": 9
+  },
+  {
+   "db_pending": false,
+   "name": "Tiffany Kekumu",
+   "initials": "TK",
+   "photo": "assets/agents/tiffany-kekumu.jpg",
+   "calls": 15,
+   "appointments": 1,
+   "points": 40,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 11,
+   "db_count": 1123,
+   "pct_called": 0.0098,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 3,
+   "tagged_and_called": 3,
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,7 +276,7 @@
    "excluded_va_calls": 0,
    "tagged": 2,
    "tagged_and_called": 2,
-   "rank": 11
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -276,26 +296,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
-  },
-  {
-   "db_pending": false,
-   "name": "Tiffany Kekumu",
-   "initials": "TK",
-   "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 11,
-   "appointments": 1,
-   "points": 32,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 10,
-   "db_count": 1123,
-   "pct_called": 0.0089,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 3,
-   "tagged_and_called": 3,
    "rank": 13
   },
   {
@@ -916,10 +916,10 @@
   }
  },
  "team": {
-  "calls": 810,
-  "appointments": 27,
+  "calls": 816,
+  "appointments": 28,
   "tags": {
-   "2027-Yes": 15,
+   "2027-Yes": 17,
    "2027-Maybe": 16,
    "2027-No": 1
   },
