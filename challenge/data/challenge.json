@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:57:30Z",
+ "generated_at": "2026-12-12T04:01:19Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 320,
+   "calls": 323,
    "appointments": 4,
-   "points": 680,
+   "points": 686,
    "yesterday_points": 162,
    "yesterday_calls": 76,
    "yesterday_appointments": 1,
-   "unique_called": 270,
+   "unique_called": 273,
    "db_count": 366,
-   "pct_called": 0.7377,
+   "pct_called": 0.7459,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -83,15 +83,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 89,
+   "calls": 118,
    "appointments": 0,
-   "points": 178,
+   "points": 236,
    "yesterday_points": 40,
    "yesterday_calls": 20,
    "yesterday_appointments": 0,
-   "unique_called": 58,
+   "unique_called": 80,
    "db_count": 458,
-   "pct_called": 0.1266,
+   "pct_called": 0.1747,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -140,6 +140,26 @@
   },
   {
    "db_pending": false,
+   "name": "Mateo Ramirez",
+   "initials": "MR",
+   "photo": "assets/agents/mateo-ramirez.jpg",
+   "calls": 39,
+   "appointments": 1,
+   "points": 88,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 35,
+   "db_count": 183,
+   "pct_called": 0.1913,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 2,
+   "tagged_and_called": 2,
+   "rank": 6
+  },
+  {
+   "db_pending": false,
    "name": "Liz Baird",
    "initials": "LB",
    "photo": "assets/agents/liz-baird.jpg?v=2",
@@ -156,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -176,7 +196,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 7
+   "rank": 8
   },
   {
    "db_pending": false,
@@ -196,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 21,
    "tagged_and_called": 19,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,7 @@
    "excluded_va_calls": 0,
    "tagged": 3,
    "tagged_and_called": 3,
-   "rank": 10
+   "rank": 11
   },
   {
    "db_pending": false,
@@ -256,26 +276,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
-  },
-  {
-   "db_pending": false,
-   "name": "Mateo Ramirez",
-   "initials": "MR",
-   "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 14,
-   "appointments": 1,
-   "points": 38,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 10,
-   "db_count": 183,
-   "pct_called": 0.0546,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 2,
-   "tagged_and_called": 2,
    "rank": 12
   },
   {
@@ -283,15 +283,15 @@
    "name": "Caixin Zhang",
    "initials": "CZ",
    "photo": "assets/agents/cai-zhang.png",
-   "calls": 17,
+   "calls": 18,
    "appointments": 0,
-   "points": 34,
+   "points": 36,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 17,
+   "unique_called": 18,
    "db_count": 10,
-   "pct_called": 1.7,
+   "pct_called": 1.8,
    "raffle": true,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -713,7 +713,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 99,
+   "excluded_va_calls": 117,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 24
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 862,
+  "calls": 920,
   "appointments": 28,
   "tags": {
    "2027-Yes": 18,
