@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:57:02Z",
+ "generated_at": "2026-12-12T00:52:55Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -360,6 +360,26 @@
   },
   {
    "db_pending": false,
+   "name": "Daniel Perea",
+   "initials": "DP",
+   "photo": "assets/agents/daniel-perea.jpg",
+   "calls": 8,
+   "appointments": 0,
+   "points": 16,
+   "yesterday_points": 4,
+   "yesterday_calls": 2,
+   "yesterday_appointments": 0,
+   "unique_called": 5,
+   "db_count": 601,
+   "pct_called": 0.0083,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 17
+  },
+  {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -376,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -396,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 17
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -416,27 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
-  },
-  {
-   "db_pending": false,
-   "name": "Daniel Perea",
-   "initials": "DP",
-   "photo": "assets/agents/daniel-perea.jpg",
-   "calls": 7,
-   "appointments": 0,
-   "points": 14,
-   "yesterday_points": 4,
-   "yesterday_calls": 2,
-   "yesterday_appointments": 0,
-   "unique_called": 5,
-   "db_count": 601,
-   "pct_called": 0.0083,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 20
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -631,26 +631,6 @@
    "yesterday_appointments": 0,
    "unique_called": 0,
    "db_count": 225,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 24
-  },
-  {
-   "db_pending": false,
-   "name": "Devan Fenumiai",
-   "initials": "DF",
-   "photo": "assets/agents/devan-ibias-fenumiai.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 288,
    "pct_called": 0.0,
    "raffle": false,
    "excluded_va_calls": 0,
@@ -936,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 809,
+  "calls": 810,
   "appointments": 27,
   "tags": {
    "2027-Yes": 15,
