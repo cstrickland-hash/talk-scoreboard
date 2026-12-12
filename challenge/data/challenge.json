@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:00:05Z",
+ "generated_at": "2026-12-12T21:56:13Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,15 +83,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 142,
+   "calls": 161,
    "appointments": 1,
-   "points": 294,
+   "points": 332,
    "yesterday_points": 64,
    "yesterday_calls": 32,
    "yesterday_appointments": 0,
-   "unique_called": 80,
+   "unique_called": 88,
    "db_count": 458,
-   "pct_called": 0.1747,
+   "pct_called": 0.1921,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -203,9 +203,9 @@
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
-   "calls": 18,
+   "calls": 19,
    "appointments": 3,
-   "points": 66,
+   "points": 68,
    "yesterday_points": 4,
    "yesterday_calls": 2,
    "yesterday_appointments": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 967,
+  "calls": 987,
   "appointments": 30,
   "tags": {
    "2027-Yes": 19,
