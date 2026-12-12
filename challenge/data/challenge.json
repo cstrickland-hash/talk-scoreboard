@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:01:19Z",
+ "generated_at": "2026-12-12T05:01:59Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -243,19 +243,19 @@
    "name": "Tiffany Kekumu",
    "initials": "TK",
    "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 17,
+   "calls": 24,
    "appointments": 1,
-   "points": 44,
+   "points": 58,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 13,
+   "unique_called": 20,
    "db_count": 1123,
-   "pct_called": 0.0116,
+   "pct_called": 0.0178,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 3,
-   "tagged_and_called": 3,
+   "tagged": 5,
+   "tagged_and_called": 5,
    "rank": 11
   },
   {
@@ -363,9 +363,9 @@
    "name": "Daniel Perea",
    "initials": "DP",
    "photo": "assets/agents/daniel-perea.jpg",
-   "calls": 8,
+   "calls": 9,
    "appointments": 0,
-   "points": 16,
+   "points": 18,
    "yesterday_points": 4,
    "yesterday_calls": 2,
    "yesterday_appointments": 0,
@@ -713,7 +713,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 117,
+   "excluded_va_calls": 152,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 24
@@ -916,12 +916,12 @@
   }
  },
  "team": {
-  "calls": 920,
+  "calls": 928,
   "appointments": 28,
   "tags": {
-   "2027-Yes": 18,
+   "2027-Yes": 19,
    "2027-Maybe": 17,
-   "2027-No": 2
+   "2027-No": 3
   },
   "raffle_tickets": 1
  },
