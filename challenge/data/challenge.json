@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:51:03Z",
+ "generated_at": "2026-12-13T23:52:58Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -323,9 +323,9 @@
    "name": "Daniel Perea",
    "initials": "DP",
    "photo": "assets/agents/daniel-perea.jpg",
-   "calls": 11,
+   "calls": 12,
    "appointments": 0,
-   "points": 22,
+   "points": 24,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
@@ -356,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1098,
+  "calls": 1099,
   "appointments": 33,
   "tags": {
    "2027-Yes": 19,
