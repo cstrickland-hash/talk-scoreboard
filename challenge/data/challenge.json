@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:46:28Z",
+ "generated_at": "2026-12-13T03:43:25Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -63,15 +63,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 164,
+   "calls": 170,
    "appointments": 1,
-   "points": 338,
+   "points": 350,
    "yesterday_points": 64,
    "yesterday_calls": 32,
    "yesterday_appointments": 0,
-   "unique_called": 89,
+   "unique_called": 95,
    "db_count": 458,
-   "pct_called": 0.1943,
+   "pct_called": 0.2074,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1039,
+  "calls": 1045,
   "appointments": 33,
   "tags": {
    "2027-Yes": 19,
