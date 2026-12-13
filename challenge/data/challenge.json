@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:00:22Z",
+ "generated_at": "2026-12-13T20:57:14Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -124,8 +124,8 @@
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
    "calls": 43,
-   "appointments": 4,
-   "points": 126,
+   "appointments": 3,
+   "points": 116,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
@@ -203,9 +203,9 @@
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
-   "calls": 19,
+   "calls": 20,
    "appointments": 3,
-   "points": 68,
+   "points": 70,
    "yesterday_points": 2,
    "yesterday_calls": 1,
    "yesterday_appointments": 0,
@@ -916,8 +916,8 @@
   }
  },
  "team": {
-  "calls": 1094,
-  "appointments": 34,
+  "calls": 1095,
+  "appointments": 33,
   "tags": {
    "2027-Yes": 19,
    "2027-Maybe": 17,
