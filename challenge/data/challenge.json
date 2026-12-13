@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:04:57Z",
+ "generated_at": "2026-12-13T20:00:22Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -60,6 +60,26 @@
   },
   {
    "db_pending": false,
+   "name": "David Hwang",
+   "initials": "DH",
+   "photo": "assets/agents/david-hwang.jpg",
+   "calls": 197,
+   "appointments": 4,
+   "points": 434,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 191,
+   "db_count": 521,
+   "pct_called": 0.3666,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 2
+  },
+  {
+   "db_pending": false,
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
@@ -72,26 +92,6 @@
    "unique_called": 95,
    "db_count": 458,
    "pct_called": 0.2074,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 2
-  },
-  {
-   "db_pending": false,
-   "name": "David Hwang",
-   "initials": "DH",
-   "photo": "assets/agents/david-hwang.jpg",
-   "calls": 152,
-   "appointments": 4,
-   "points": 344,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 147,
-   "db_count": 521,
-   "pct_called": 0.2821,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1049,
+  "calls": 1094,
   "appointments": 34,
   "tags": {
    "2027-Yes": 19,
