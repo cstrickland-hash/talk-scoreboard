@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:50:30Z",
+ "generated_at": "2026-12-13T01:45:46Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 328,
+   "calls": 347,
    "appointments": 5,
-   "points": 706,
+   "points": 744,
    "yesterday_points": 78,
    "yesterday_calls": 39,
    "yesterday_appointments": 0,
-   "unique_called": 273,
+   "unique_called": 291,
    "db_count": 366,
-   "pct_called": 0.7459,
+   "pct_called": 0.7951,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -260,6 +260,26 @@
   },
   {
    "db_pending": false,
+   "name": "Jeffrey Trimble",
+   "initials": "JT",
+   "photo": "assets/agents/jeffrey-trimble.jpg",
+   "calls": 16,
+   "appointments": 1,
+   "points": 42,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 15,
+   "db_count": 332,
+   "pct_called": 0.0452,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 12
+  },
+  {
+   "db_pending": false,
    "name": "Audrey Alessi",
    "initials": "AA",
    "photo": null,
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -293,26 +313,6 @@
    "db_count": 10,
    "pct_called": 1.8,
    "raffle": true,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Jeffrey Trimble",
-   "initials": "JT",
-   "photo": "assets/agents/jeffrey-trimble.jpg",
-   "calls": 9,
-   "appointments": 1,
-   "points": 28,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 9,
-   "db_count": 332,
-   "pct_called": 0.0271,
-   "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 996,
+  "calls": 1022,
   "appointments": 31,
   "tags": {
    "2027-Yes": 19,
