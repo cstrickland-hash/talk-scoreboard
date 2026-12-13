@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:15:51Z",
+ "generated_at": "2026-12-13T19:04:57Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,15 +83,15 @@
    "name": "David Hwang",
    "initials": "DH",
    "photo": "assets/agents/david-hwang.jpg",
-   "calls": 148,
+   "calls": 152,
    "appointments": 4,
-   "points": 336,
+   "points": 344,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 143,
+   "unique_called": 147,
    "db_count": 521,
-   "pct_called": 0.2745,
+   "pct_called": 0.2821,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1045,
+  "calls": 1049,
   "appointments": 34,
   "tags": {
    "2027-Yes": 19,
