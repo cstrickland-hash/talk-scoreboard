@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:49:04Z",
+ "generated_at": "2026-12-14T22:44:18Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 364,
+   "calls": 410,
    "appointments": 7,
-   "points": 798,
+   "points": 890,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 303,
+   "unique_called": 335,
    "db_count": 366,
-   "pct_called": 0.8279,
+   "pct_called": 0.9153,
    "raffle": true,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -143,9 +143,9 @@
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 52,
+   "calls": 53,
    "appointments": 0,
-   "points": 104,
+   "points": 106,
    "yesterday_points": 2,
    "yesterday_calls": 1,
    "yesterday_appointments": 0,
@@ -400,6 +400,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 8,
+   "appointments": 0,
+   "points": 16,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 8,
+   "db_count": 1492,
+   "pct_called": 0.0054,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 19
+  },
+  {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -416,7 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -436,27 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 19
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 6,
-   "appointments": 0,
-   "points": 12,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 6,
-   "db_count": 1492,
-   "pct_called": 0.004,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 21
+   "rank": 20
   },
   {
    "db_pending": false,
@@ -476,7 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 1,
-   "rank": 21
+   "rank": 22
   },
   {
    "db_pending": false,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1142,
+  "calls": 1191,
   "appointments": 33,
   "tags": {
    "2027-Yes": 19,
