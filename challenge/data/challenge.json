@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:53:53Z",
+ "generated_at": "2026-12-14T21:49:04Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -63,15 +63,15 @@
    "name": "David Hwang",
    "initials": "DH",
    "photo": "assets/agents/david-hwang.jpg",
-   "calls": 201,
+   "calls": 204,
    "appointments": 4,
-   "points": 442,
+   "points": 448,
    "yesterday_points": 98,
    "yesterday_calls": 49,
    "yesterday_appointments": 0,
-   "unique_called": 195,
+   "unique_called": 198,
    "db_count": 521,
-   "pct_called": 0.3743,
+   "pct_called": 0.38,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -243,15 +243,15 @@
    "name": "Tiffany Kekumu",
    "initials": "TK",
    "photo": "assets/agents/tiffany-kekumu.jpg",
-   "calls": 24,
+   "calls": 25,
    "appointments": 1,
-   "points": 58,
+   "points": 60,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 20,
+   "unique_called": 21,
    "db_count": 1123,
-   "pct_called": 0.0178,
+   "pct_called": 0.0187,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 5,
@@ -383,15 +383,15 @@
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 3,
+   "calls": 4,
    "appointments": 1,
-   "points": 16,
+   "points": 18,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 1,
+   "unique_called": 2,
    "db_count": 246,
-   "pct_called": 0.0041,
+   "pct_called": 0.0081,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -440,6 +440,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 6,
+   "appointments": 0,
+   "points": 12,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 6,
+   "db_count": 1492,
+   "pct_called": 0.004,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 21
+  },
+  {
+   "db_pending": false,
    "name": "William Thompson",
    "initials": "WT",
    "photo": "assets/agents/will-thompson.jpg",
@@ -476,7 +496,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 22
+   "rank": 23
   },
   {
    "db_pending": false,
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 22
+   "rank": 23
   },
   {
    "db_pending": true,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -616,7 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 1,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -636,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -656,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -676,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -696,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -716,7 +736,7 @@
    "excluded_va_calls": 209,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": true,
@@ -736,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -756,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -776,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -796,27 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 1492,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 24
+   "rank": 25
   }
  ],
  "call_tags": [
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1131,
+  "calls": 1142,
   "appointments": 33,
   "tags": {
    "2027-Yes": 19,
