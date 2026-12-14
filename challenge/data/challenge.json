@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:58:13Z",
+ "generated_at": "2026-12-14T20:53:53Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -380,6 +380,26 @@
   },
   {
    "db_pending": false,
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "assets/agents/sophia-cretu.jpg",
+   "calls": 3,
+   "appointments": 1,
+   "points": 16,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 1,
+   "db_count": 246,
+   "pct_called": 0.0041,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 18
+  },
+  {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -396,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -416,27 +436,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 18
-  },
-  {
-   "db_pending": false,
-   "name": "Sophia Cretu",
-   "initials": "SC",
-   "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 2,
-   "appointments": 1,
-   "points": 14,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 1,
-   "db_count": 246,
-   "pct_called": 0.0041,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1130,
+  "calls": 1131,
   "appointments": 33,
   "tags": {
    "2027-Yes": 19,
