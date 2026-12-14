@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:53:08Z",
+ "generated_at": "2026-12-14T03:48:55Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -713,7 +713,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 181,
+   "excluded_va_calls": 196,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 24
