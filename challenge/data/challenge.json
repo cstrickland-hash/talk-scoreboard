@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:02:41Z",
+ "generated_at": "2026-12-15T23:06:32Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -200,6 +200,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 46,
+   "appointments": 1,
+   "points": 102,
+   "yesterday_points": 50,
+   "yesterday_calls": 25,
+   "yesterday_appointments": 0,
+   "unique_called": 45,
+   "db_count": 1492,
+   "pct_called": 0.0302,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 9
+  },
+  {
+   "db_pending": false,
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
@@ -212,26 +232,6 @@
    "unique_called": 41,
    "db_count": 246,
    "pct_called": 0.1667,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 9
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 41,
-   "appointments": 1,
-   "points": 92,
-   "yesterday_points": 50,
-   "yesterday_calls": 25,
-   "yesterday_appointments": 0,
-   "unique_called": 40,
-   "db_count": 1492,
-   "pct_called": 0.0268,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1427,
+  "calls": 1432,
   "appointments": 35,
   "tags": {
    "2027-Yes": 19,
