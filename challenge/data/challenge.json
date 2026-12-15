@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:47:04Z",
+ "generated_at": "2026-12-15T01:04:51Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -260,6 +260,26 @@
   },
   {
    "db_pending": false,
+   "name": "Caixin Zhang",
+   "initials": "CZ",
+   "photo": "assets/agents/cai-zhang.png",
+   "calls": 22,
+   "appointments": 0,
+   "points": 44,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 22,
+   "db_count": 10,
+   "pct_called": 2.2,
+   "raffle": true,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 12
+  },
+  {
+   "db_pending": false,
    "name": "Jeffrey Trimble",
    "initials": "JT",
    "photo": "assets/agents/jeffrey-trimble.jpg",
@@ -276,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -296,27 +316,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 14
   },
   {
    "db_pending": false,
-   "name": "Caixin Zhang",
-   "initials": "CZ",
-   "photo": "assets/agents/cai-zhang.png",
-   "calls": 18,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 17,
    "appointments": 0,
-   "points": 36,
+   "points": 34,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 18,
-   "db_count": 10,
-   "pct_called": 1.8,
-   "raffle": true,
+   "unique_called": 17,
+   "db_count": 1492,
+   "pct_called": 0.0114,
+   "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -356,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 16
+   "rank": 17
   },
   {
    "db_pending": false,
@@ -376,27 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 10,
-   "appointments": 0,
-   "points": 20,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 10,
-   "db_count": 1492,
-   "pct_called": 0.0067,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 17
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1196,
+  "calls": 1207,
   "appointments": 34,
   "tags": {
    "2027-Yes": 19,
