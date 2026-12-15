@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:57:18Z",
+ "generated_at": "2026-12-15T20:53:02Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -103,20 +103,40 @@
    "name": "Mateo Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 55,
+   "calls": 57,
    "appointments": 2,
-   "points": 130,
+   "points": 134,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 51,
+   "unique_called": 53,
    "db_count": 183,
-   "pct_called": 0.2787,
+   "pct_called": 0.2896,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 2,
    "tagged_and_called": 2,
    "rank": 4
+  },
+  {
+   "db_pending": false,
+   "name": "Jeffrey Trimble",
+   "initials": "JT",
+   "photo": "assets/agents/jeffrey-trimble.jpg",
+   "calls": 61,
+   "appointments": 1,
+   "points": 132,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 60,
+   "db_count": 332,
+   "pct_called": 0.1807,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -136,7 +156,7 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
@@ -156,7 +176,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 6
+   "rank": 7
   },
   {
    "db_pending": false,
@@ -176,27 +196,27 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 7
+   "rank": 8
   },
   {
    "db_pending": false,
-   "name": "Jeffrey Trimble",
-   "initials": "JT",
-   "photo": "assets/agents/jeffrey-trimble.jpg",
-   "calls": 37,
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "assets/agents/sophia-cretu.jpg",
+   "calls": 43,
    "appointments": 1,
-   "points": 84,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "points": 96,
+   "yesterday_points": 6,
+   "yesterday_calls": 3,
    "yesterday_appointments": 0,
-   "unique_called": 36,
-   "db_count": 332,
-   "pct_called": 0.1084,
+   "unique_called": 39,
+   "db_count": 246,
+   "pct_called": 0.1585,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
+  },
+  {
+   "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 32,
+   "appointments": 1,
+   "points": 74,
+   "yesterday_points": 50,
+   "yesterday_calls": 25,
+   "yesterday_appointments": 0,
+   "unique_called": 32,
+   "db_count": 1492,
+   "pct_called": 0.0214,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -256,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 11
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -276,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
+   "rank": 14
   },
   {
    "db_pending": false,
@@ -296,47 +336,27 @@
    "excluded_va_calls": 0,
    "tagged": 21,
    "tagged_and_called": 19,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 25,
-   "appointments": 0,
-   "points": 50,
-   "yesterday_points": 50,
-   "yesterday_calls": 25,
-   "yesterday_appointments": 0,
-   "unique_called": 25,
-   "db_count": 1492,
-   "pct_called": 0.0168,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 14
-  },
-  {
-   "db_pending": false,
-   "name": "Sophia Cretu",
-   "initials": "SC",
-   "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 18,
-   "appointments": 1,
-   "points": 46,
-   "yesterday_points": 6,
-   "yesterday_calls": 3,
-   "yesterday_appointments": 0,
-   "unique_called": 15,
-   "db_count": 246,
-   "pct_called": 0.061,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 15
+  },
+  {
+   "db_pending": false,
+   "name": "William Thompson",
+   "initials": "WT",
+   "photo": "assets/agents/will-thompson.jpg",
+   "calls": 26,
+   "appointments": 0,
+   "points": 52,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 23,
+   "db_count": 144,
+   "pct_called": 0.1597,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 2,
+   "tagged_and_called": 2,
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -356,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 16
+   "rank": 17
   },
   {
    "db_pending": false,
@@ -376,7 +396,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 17
+   "rank": 18
   },
   {
    "db_pending": false,
@@ -396,7 +416,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 18
+   "rank": 19
   },
   {
    "db_pending": false,
@@ -416,26 +436,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 19
-  },
-  {
-   "db_pending": false,
-   "name": "William Thompson",
-   "initials": "WT",
-   "photo": "assets/agents/will-thompson.jpg",
-   "calls": 8,
-   "appointments": 0,
-   "points": 16,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 8,
-   "db_count": 144,
-   "pct_called": 0.0556,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 1,
    "rank": 20
   },
   {
@@ -916,11 +916,11 @@
   }
  },
  "team": {
-  "calls": 1326,
-  "appointments": 34,
+  "calls": 1402,
+  "appointments": 35,
   "tags": {
    "2027-Yes": 19,
-   "2027-Maybe": 17,
+   "2027-Maybe": 18,
    "2027-No": 3
   },
   "raffle_tickets": 2
