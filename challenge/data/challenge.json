@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:01:30Z",
+ "generated_at": "2026-12-15T19:57:18Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -103,15 +103,15 @@
    "name": "Mateo Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
-   "calls": 54,
+   "calls": 55,
    "appointments": 2,
-   "points": 128,
+   "points": 130,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 50,
+   "unique_called": 51,
    "db_count": 183,
-   "pct_called": 0.2732,
+   "pct_called": 0.2787,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 2,
@@ -136,7 +136,7 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 4
+   "rank": 5
   },
   {
    "db_pending": false,
@@ -180,6 +180,26 @@
   },
   {
    "db_pending": false,
+   "name": "Jeffrey Trimble",
+   "initials": "JT",
+   "photo": "assets/agents/jeffrey-trimble.jpg",
+   "calls": 37,
+   "appointments": 1,
+   "points": 84,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 36,
+   "db_count": 332,
+   "pct_called": 0.1084,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 8
+  },
+  {
+   "db_pending": false,
    "name": "Liz Baird",
    "initials": "LB",
    "photo": "assets/agents/liz-baird.jpg?v=2",
@@ -196,7 +216,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 8
+   "rank": 9
   },
   {
    "db_pending": false,
@@ -216,7 +236,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 9
+   "rank": 10
   },
   {
    "db_pending": false,
@@ -236,7 +256,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 10
+   "rank": 11
+  },
+  {
+   "db_pending": false,
+   "name": "Caixin Zhang",
+   "initials": "CZ",
+   "photo": "assets/agents/cai-zhang.png",
+   "calls": 34,
+   "appointments": 0,
+   "points": 68,
+   "yesterday_points": 8,
+   "yesterday_calls": 4,
+   "yesterday_appointments": 0,
+   "unique_called": 34,
+   "db_count": 10,
+   "pct_called": 3.4,
+   "raffle": true,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 12
   },
   {
    "db_pending": false,
@@ -256,7 +296,7 @@
    "excluded_va_calls": 0,
    "tagged": 21,
    "tagged_and_called": 19,
-   "rank": 11
+   "rank": 13
   },
   {
    "db_pending": false,
@@ -276,47 +316,27 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 12
+   "rank": 14
   },
   {
    "db_pending": false,
-   "name": "Caixin Zhang",
-   "initials": "CZ",
-   "photo": "assets/agents/cai-zhang.png",
-   "calls": 22,
-   "appointments": 0,
-   "points": 44,
-   "yesterday_points": 8,
-   "yesterday_calls": 4,
-   "yesterday_appointments": 0,
-   "unique_called": 22,
-   "db_count": 10,
-   "pct_called": 2.2,
-   "raffle": true,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 13
-  },
-  {
-   "db_pending": false,
-   "name": "Jeffrey Trimble",
-   "initials": "JT",
-   "photo": "assets/agents/jeffrey-trimble.jpg",
-   "calls": 16,
+   "name": "Sophia Cretu",
+   "initials": "SC",
+   "photo": "assets/agents/sophia-cretu.jpg",
+   "calls": 18,
    "appointments": 1,
-   "points": 42,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
+   "points": 46,
+   "yesterday_points": 6,
+   "yesterday_calls": 3,
    "yesterday_appointments": 0,
    "unique_called": 15,
-   "db_count": 332,
-   "pct_called": 0.0452,
+   "db_count": 246,
+   "pct_called": 0.061,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,7 +356,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
+   "rank": 16
   },
   {
    "db_pending": false,
@@ -356,7 +376,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 16
+   "rank": 17
   },
   {
    "db_pending": false,
@@ -372,26 +392,6 @@
    "unique_called": 6,
    "db_count": 601,
    "pct_called": 0.01,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 17
-  },
-  {
-   "db_pending": false,
-   "name": "Sophia Cretu",
-   "initials": "SC",
-   "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 5,
-   "appointments": 1,
-   "points": 20,
-   "yesterday_points": 6,
-   "yesterday_calls": 3,
-   "yesterday_appointments": 0,
-   "unique_called": 3,
-   "db_count": 246,
-   "pct_called": 0.0122,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -420,6 +420,26 @@
   },
   {
    "db_pending": false,
+   "name": "William Thompson",
+   "initials": "WT",
+   "photo": "assets/agents/will-thompson.jpg",
+   "calls": 8,
+   "appointments": 0,
+   "points": 16,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 8,
+   "db_count": 144,
+   "pct_called": 0.0556,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 1,
+   "tagged_and_called": 1,
+   "rank": 20
+  },
+  {
+   "db_pending": false,
    "name": "Denia Oingerang",
    "initials": "DO",
    "photo": "assets/agents/denia-oingerang.jpg",
@@ -436,7 +456,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 20
+   "rank": 21
   },
   {
    "db_pending": false,
@@ -456,27 +476,7 @@
    "excluded_va_calls": 0,
    "tagged": 4,
    "tagged_and_called": 1,
-   "rank": 20
-  },
-  {
-   "db_pending": false,
-   "name": "William Thompson",
-   "initials": "WT",
-   "photo": "assets/agents/will-thompson.jpg",
-   "calls": 6,
-   "appointments": 0,
-   "points": 12,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 6,
-   "db_count": 144,
-   "pct_called": 0.0417,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 1,
-   "rank": 22
+   "rank": 21
   },
   {
    "db_pending": false,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1277,
+  "calls": 1326,
   "appointments": 34,
   "tags": {
    "2027-Yes": 19,
