@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:06:32Z",
+ "generated_at": "2026-12-16T00:05:04Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -180,6 +180,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 55,
+   "appointments": 1,
+   "points": 120,
+   "yesterday_points": 50,
+   "yesterday_calls": 25,
+   "yesterday_appointments": 0,
+   "unique_called": 53,
+   "db_count": 1492,
+   "pct_called": 0.0355,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 8
+  },
+  {
+   "db_pending": false,
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
@@ -196,26 +216,6 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 8
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 46,
-   "appointments": 1,
-   "points": 102,
-   "yesterday_points": 50,
-   "yesterday_calls": 25,
-   "yesterday_appointments": 0,
-   "unique_called": 45,
-   "db_count": 1492,
-   "pct_called": 0.0302,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 9
   },
   {
@@ -733,7 +733,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 272,
+   "excluded_va_calls": 274,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 25
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1432,
+  "calls": 1441,
   "appointments": 35,
   "tags": {
    "2027-Yes": 19,
