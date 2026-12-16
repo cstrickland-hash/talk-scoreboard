@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:07:08Z",
+ "generated_at": "2026-12-16T02:03:04Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -120,6 +120,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 63,
+   "appointments": 1,
+   "points": 136,
+   "yesterday_points": 50,
+   "yesterday_calls": 25,
+   "yesterday_appointments": 0,
+   "unique_called": 60,
+   "db_count": 1492,
+   "pct_called": 0.0402,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 5
+  },
+  {
+   "db_pending": false,
    "name": "Mateo Ramirez",
    "initials": "MR",
    "photo": "assets/agents/mateo-ramirez.jpg",
@@ -136,7 +156,7 @@
    "excluded_va_calls": 0,
    "tagged": 2,
    "tagged_and_called": 2,
-   "rank": 5
+   "rank": 6
   },
   {
    "db_pending": false,
@@ -156,26 +176,6 @@
    "excluded_va_calls": 0,
    "tagged": 5,
    "tagged_and_called": 5,
-   "rank": 6
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 59,
-   "appointments": 1,
-   "points": 128,
-   "yesterday_points": 50,
-   "yesterday_calls": 25,
-   "yesterday_appointments": 0,
-   "unique_called": 57,
-   "db_count": 1492,
-   "pct_called": 0.0382,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 7
   },
   {
@@ -203,15 +203,15 @@
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 53,
+   "calls": 56,
    "appointments": 0,
-   "points": 106,
+   "points": 112,
    "yesterday_points": 2,
    "yesterday_calls": 1,
    "yesterday_appointments": 0,
-   "unique_called": 50,
+   "unique_called": 53,
    "db_count": 147,
-   "pct_called": 0.3401,
+   "pct_called": 0.3605,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 5,
@@ -733,7 +733,7 @@
    "db_count": 354,
    "pct_called": 0.0,
    "raffle": false,
-   "excluded_va_calls": 274,
+   "excluded_va_calls": 309,
    "tagged": 0,
    "tagged_and_called": 0,
    "rank": 25
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1445,
+  "calls": 1452,
   "appointments": 35,
   "tags": {
    "2027-Yes": 19,
