@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:05:04Z",
+ "generated_at": "2026-12-16T01:07:08Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -160,6 +160,26 @@
   },
   {
    "db_pending": false,
+   "name": "Teondra Mills",
+   "initials": "TM",
+   "photo": "assets/agents/teondra-mills.jpg",
+   "calls": 59,
+   "appointments": 1,
+   "points": 128,
+   "yesterday_points": 50,
+   "yesterday_calls": 25,
+   "yesterday_appointments": 0,
+   "unique_called": 57,
+   "db_count": 1492,
+   "pct_called": 0.0382,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 7
+  },
+  {
+   "db_pending": false,
    "name": "Bruce Potter",
    "initials": "BP",
    "photo": "assets/agents/bruce-potter.jpg",
@@ -172,26 +192,6 @@
    "unique_called": 36,
    "db_count": 236,
    "pct_called": 0.1525,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
-   "rank": 7
-  },
-  {
-   "db_pending": false,
-   "name": "Teondra Mills",
-   "initials": "TM",
-   "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 55,
-   "appointments": 1,
-   "points": 120,
-   "yesterday_points": 50,
-   "yesterday_calls": 25,
-   "yesterday_appointments": 0,
-   "unique_called": 53,
-   "db_count": 1492,
-   "pct_called": 0.0355,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1441,
+  "calls": 1445,
   "appointments": 35,
   "tags": {
    "2027-Yes": 19,
