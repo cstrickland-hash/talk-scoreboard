@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:00:32Z",
+ "generated_at": "2026-12-16T18:56:12Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -104,8 +104,8 @@
    "initials": "TM",
    "photo": "assets/agents/teondra-mills.jpg",
    "calls": 76,
-   "appointments": 5,
-   "points": 202,
+   "appointments": 6,
+   "points": 212,
    "yesterday_points": 122,
    "yesterday_calls": 51,
    "yesterday_appointments": 2,
@@ -183,15 +183,15 @@
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 62,
+   "calls": 63,
    "appointments": 0,
-   "points": 124,
+   "points": 126,
    "yesterday_points": 18,
    "yesterday_calls": 9,
    "yesterday_appointments": 0,
-   "unique_called": 59,
+   "unique_called": 60,
    "db_count": 147,
-   "pct_called": 0.4014,
+   "pct_called": 0.4082,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 5,
@@ -916,8 +916,8 @@
   }
  },
  "team": {
-  "calls": 1486,
-  "appointments": 40,
+  "calls": 1487,
+  "appointments": 41,
   "tags": {
    "2027-Yes": 19,
    "2027-Maybe": 18,
