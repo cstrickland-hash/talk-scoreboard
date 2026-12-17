@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:44:08Z",
+ "generated_at": "2026-12-17T00:58:01Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -103,9 +103,9 @@
    "name": "Teondra Mills",
    "initials": "TM",
    "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 77,
+   "calls": 78,
    "appointments": 6,
-   "points": 214,
+   "points": 216,
    "yesterday_points": 122,
    "yesterday_calls": 51,
    "yesterday_appointments": 2,
@@ -363,9 +363,9 @@
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
    "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 22,
+   "calls": 23,
    "appointments": 0,
-   "points": 44,
+   "points": 46,
    "yesterday_points": 10,
    "yesterday_calls": 5,
    "yesterday_appointments": 0,
@@ -480,6 +480,26 @@
   },
   {
    "db_pending": false,
+   "name": "Chad Snater",
+   "initials": "CS",
+   "photo": "assets/agents/chad-snater.jpg",
+   "calls": 2,
+   "appointments": 0,
+   "points": 4,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 2,
+   "db_count": 2710,
+   "pct_called": 0.0007,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 1,
+   "tagged_and_called": 0,
+   "rank": 23
+  },
+  {
+   "db_pending": false,
    "name": "Jasmin Davis",
    "initials": "JD",
    "photo": "assets/agents/jasmin-maria-davis.jpg",
@@ -496,7 +516,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": false,
@@ -516,7 +536,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 23
+   "rank": 24
   },
   {
    "db_pending": true,
@@ -536,7 +556,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -556,7 +576,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -576,7 +596,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -596,7 +616,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -616,27 +636,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
-  },
-  {
-   "db_pending": false,
-   "name": "Chad Snater",
-   "initials": "CS",
-   "photo": "assets/agents/chad-snater.jpg",
-   "calls": 0,
-   "appointments": 0,
-   "points": 0,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 0,
-   "db_count": 2710,
-   "pct_called": 0.0,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 1,
-   "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -656,7 +656,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -676,7 +676,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -696,7 +696,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -716,7 +716,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -736,7 +736,7 @@
    "excluded_va_calls": 334,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": true,
@@ -756,7 +756,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -776,7 +776,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -796,7 +796,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -816,7 +816,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -836,7 +836,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   },
   {
    "db_pending": false,
@@ -856,7 +856,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 25
+   "rank": 26
   }
  ],
  "call_tags": [
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1514,
+  "calls": 1518,
   "appointments": 42,
   "tags": {
    "2027-Yes": 19,
