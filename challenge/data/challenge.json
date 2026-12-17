@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:58:01Z",
+ "generated_at": "2026-12-17T01:53:16Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -363,9 +363,9 @@
    "name": "Dustin Kyle Dyer",
    "initials": "DD",
    "photo": "assets/agents/dustin-dyer.jpg",
-   "calls": 23,
+   "calls": 24,
    "appointments": 0,
-   "points": 46,
+   "points": 48,
    "yesterday_points": 10,
    "yesterday_calls": 5,
    "yesterday_appointments": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1518,
+  "calls": 1519,
   "appointments": 42,
   "tags": {
    "2027-Yes": 19,
