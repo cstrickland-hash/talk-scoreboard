@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:43:11Z",
+ "generated_at": "2026-12-17T22:38:43Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -43,15 +43,15 @@
    "name": "Montana Martinez",
    "initials": "MM",
    "photo": "assets/agents/montana-martinez.jpg",
-   "calls": 452,
+   "calls": 460,
    "appointments": 8,
-   "points": 984,
+   "points": 1000,
    "yesterday_points": 30,
    "yesterday_calls": 15,
    "yesterday_appointments": 0,
-   "unique_called": 365,
+   "unique_called": 373,
    "db_count": 366,
-   "pct_called": 0.9973,
+   "pct_called": 1.0191,
    "raffle": true,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -300,6 +300,26 @@
   },
   {
    "db_pending": false,
+   "name": "Audrey Alessi",
+   "initials": "AA",
+   "photo": null,
+   "calls": 38,
+   "appointments": 0,
+   "points": 76,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 33,
+   "db_count": 929,
+   "pct_called": 0.0355,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 0,
+   "tagged_and_called": 0,
+   "rank": 14
+  },
+  {
+   "db_pending": false,
    "name": "Tory Eborn",
    "initials": "TE",
    "photo": "assets/agents/tory-eborn.jpg",
@@ -316,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,26 +356,6 @@
    "excluded_va_calls": 0,
    "tagged": 21,
    "tagged_and_called": 19,
-   "rank": 15
-  },
-  {
-   "db_pending": false,
-   "name": "Audrey Alessi",
-   "initials": "AA",
-   "photo": null,
-   "calls": 31,
-   "appointments": 0,
-   "points": 62,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 26,
-   "db_count": 929,
-   "pct_called": 0.028,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 0,
-   "tagged_and_called": 0,
    "rank": 16
   },
   {
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1572,
+  "calls": 1587,
   "appointments": 43,
   "tags": {
    "2027-Yes": 19,
