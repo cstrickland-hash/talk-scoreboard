@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:03:18Z",
+ "generated_at": "2026-12-18T23:59:19Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -103,15 +103,15 @@
    "name": "Teondra Mills",
    "initials": "TM",
    "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 105,
+   "calls": 111,
    "appointments": 6,
-   "points": 270,
+   "points": 282,
    "yesterday_points": 50,
    "yesterday_calls": 25,
    "yesterday_appointments": 0,
-   "unique_called": 95,
+   "unique_called": 101,
    "db_count": 1492,
-   "pct_called": 0.0637,
+   "pct_called": 0.0677,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1677,
+  "calls": 1683,
   "appointments": 44,
   "tags": {
    "2027-Yes": 19,
