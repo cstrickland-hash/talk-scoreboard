@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:04:59Z",
+ "generated_at": "2026-12-18T04:00:54Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -183,9 +183,9 @@
    "name": "Sophia Cretu",
    "initials": "SC",
    "photo": "assets/agents/sophia-cretu.jpg",
-   "calls": 58,
+   "calls": 59,
    "appointments": 2,
-   "points": 136,
+   "points": 138,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1623,
+  "calls": 1624,
   "appointments": 44,
   "tags": {
    "2027-Yes": 19,
