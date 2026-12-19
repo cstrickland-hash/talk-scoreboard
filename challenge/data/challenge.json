@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:04:00Z",
+ "generated_at": "2026-12-19T20:48:22Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -143,15 +143,15 @@
    "name": "Jeffrey Trimble",
    "initials": "JT",
    "photo": "assets/agents/jeffrey-trimble.jpg",
-   "calls": 81,
+   "calls": 83,
    "appointments": 1,
-   "points": 172,
+   "points": 176,
    "yesterday_points": 14,
    "yesterday_calls": 7,
    "yesterday_appointments": 0,
-   "unique_called": 76,
+   "unique_called": 78,
    "db_count": 332,
-   "pct_called": 0.2289,
+   "pct_called": 0.2349,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -163,9 +163,9 @@
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 68,
+   "calls": 69,
    "appointments": 1,
-   "points": 146,
+   "points": 148,
    "yesterday_points": 6,
    "yesterday_calls": 3,
    "yesterday_appointments": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1757,
+  "calls": 1760,
   "appointments": 45,
   "tags": {
    "2027-Yes": 25,
