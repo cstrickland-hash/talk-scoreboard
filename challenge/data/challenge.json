@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:03:45Z",
+ "generated_at": "2026-12-19T03:05:10Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -83,15 +83,15 @@
    "name": "Andrea Inman",
    "initials": "AI",
    "photo": "assets/agents/andrea-inman.jpg",
-   "calls": 206,
+   "calls": 224,
    "appointments": 2,
-   "points": 432,
+   "points": 468,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 120,
+   "unique_called": 127,
    "db_count": 458,
-   "pct_called": 0.262,
+   "pct_called": 0.2773,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -103,15 +103,15 @@
    "name": "Teondra Mills",
    "initials": "TM",
    "photo": "assets/agents/teondra-mills.jpg",
-   "calls": 130,
+   "calls": 131,
    "appointments": 6,
-   "points": 320,
+   "points": 322,
    "yesterday_points": 50,
    "yesterday_calls": 25,
    "yesterday_appointments": 0,
-   "unique_called": 120,
+   "unique_called": 121,
    "db_count": 1492,
-   "pct_called": 0.0804,
+   "pct_called": 0.0811,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 0,
@@ -280,6 +280,26 @@
   },
   {
    "db_pending": false,
+   "name": "Bonnie Walker",
+   "initials": "BW",
+   "photo": "assets/agents/bonnie-walker.jpg",
+   "calls": 29,
+   "appointments": 2,
+   "points": 78,
+   "yesterday_points": 0,
+   "yesterday_calls": 0,
+   "yesterday_appointments": 0,
+   "unique_called": 29,
+   "db_count": 463,
+   "pct_called": 0.0626,
+   "raffle": false,
+   "excluded_va_calls": 0,
+   "tagged": 28,
+   "tagged_and_called": 27,
+   "rank": 13
+  },
+  {
+   "db_pending": false,
    "name": "Tori Palmer",
    "initials": "TP",
    "photo": "assets/agents/tori-palmer.jpg",
@@ -296,7 +316,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 13
+   "rank": 14
   },
   {
    "db_pending": false,
@@ -316,7 +336,7 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 14
+   "rank": 15
   },
   {
    "db_pending": false,
@@ -336,26 +356,6 @@
    "excluded_va_calls": 0,
    "tagged": 0,
    "tagged_and_called": 0,
-   "rank": 15
-  },
-  {
-   "db_pending": false,
-   "name": "Bonnie Walker",
-   "initials": "BW",
-   "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 24,
-   "appointments": 2,
-   "points": 68,
-   "yesterday_points": 0,
-   "yesterday_calls": 0,
-   "yesterday_appointments": 0,
-   "unique_called": 24,
-   "db_count": 463,
-   "pct_called": 0.0518,
-   "raffle": false,
-   "excluded_va_calls": 0,
-   "tagged": 24,
-   "tagged_and_called": 22,
    "rank": 16
   },
   {
@@ -916,10 +916,10 @@
   }
  },
  "team": {
-  "calls": 1707,
+  "calls": 1731,
   "appointments": 44,
   "tags": {
-   "2027-Yes": 20,
+   "2027-Yes": 24,
    "2027-Maybe": 19,
    "2027-No": 4
   },
