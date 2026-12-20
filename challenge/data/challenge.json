@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:02:25Z",
+ "generated_at": "2026-12-20T20:58:12Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -483,15 +483,15 @@
    "name": "Chad Snater",
    "initials": "CS",
    "photo": "assets/agents/chad-snater.jpg",
-   "calls": 3,
+   "calls": 4,
    "appointments": 0,
-   "points": 6,
+   "points": 8,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 3,
+   "unique_called": 4,
    "db_count": 2710,
-   "pct_called": 0.0011,
+   "pct_called": 0.0015,
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 1,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1794,
+  "calls": 1795,
   "appointments": 46,
   "tags": {
    "2027-Yes": 25,
