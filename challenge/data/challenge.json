@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:01:01Z",
+ "generated_at": "2026-12-20T19:07:06Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -163,9 +163,9 @@
    "name": "Faye Falcon",
    "initials": "FF",
    "photo": "assets/agents/faye-falcon.jpg",
-   "calls": 69,
+   "calls": 70,
    "appointments": 1,
-   "points": 148,
+   "points": 150,
    "yesterday_points": 2,
    "yesterday_calls": 1,
    "yesterday_appointments": 0,
@@ -916,7 +916,7 @@
   }
  },
  "team": {
-  "calls": 1793,
+  "calls": 1794,
   "appointments": 46,
   "tags": {
    "2027-Yes": 25,
