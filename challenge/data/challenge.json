@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:51:56Z",
+ "generated_at": "2026-12-21T00:18:49Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -243,19 +243,19 @@
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 34,
+   "calls": 37,
    "appointments": 3,
-   "points": 98,
+   "points": 104,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 34,
+   "unique_called": 37,
    "db_count": 463,
-   "pct_called": 0.0734,
+   "pct_called": 0.0799,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 34,
-   "tagged_and_called": 32,
+   "tagged": 36,
+   "tagged_and_called": 34,
    "rank": 11
   },
   {
@@ -916,11 +916,11 @@
   }
  },
  "team": {
-  "calls": 1807,
+  "calls": 1810,
   "appointments": 46,
   "tags": {
    "2027-Yes": 26,
-   "2027-Maybe": 23,
+   "2027-Maybe": 25,
    "2027-No": 4
   },
   "raffle_tickets": 2
