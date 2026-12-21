@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:10:16Z",
+ "generated_at": "2026-12-21T03:05:32Z",
  "mode": "LIVE",
  "phase": "live",
  "challenge": {
@@ -223,19 +223,19 @@
    "name": "Bonnie Walker",
    "initials": "BW",
    "photo": "assets/agents/bonnie-walker.jpg",
-   "calls": 45,
+   "calls": 46,
    "appointments": 3,
-   "points": 120,
+   "points": 122,
    "yesterday_points": 0,
    "yesterday_calls": 0,
    "yesterday_appointments": 0,
-   "unique_called": 44,
+   "unique_called": 45,
    "db_count": 463,
-   "pct_called": 0.095,
+   "pct_called": 0.0972,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 43,
-   "tagged_and_called": 40,
+   "tagged": 46,
+   "tagged_and_called": 41,
    "rank": 10
   },
   {
@@ -263,9 +263,9 @@
    "name": "Daniel Perea",
    "initials": "DP",
    "photo": "assets/agents/daniel-perea.jpg",
-   "calls": 51,
+   "calls": 52,
    "appointments": 0,
-   "points": 102,
+   "points": 104,
    "yesterday_points": 58,
    "yesterday_calls": 29,
    "yesterday_appointments": 0,
@@ -916,11 +916,11 @@
   }
  },
  "team": {
-  "calls": 1822,
+  "calls": 1824,
   "appointments": 46,
   "tags": {
    "2027-Yes": 29,
-   "2027-Maybe": 27,
+   "2027-Maybe": 30,
    "2027-No": 6
   },
   "raffle_tickets": 2
