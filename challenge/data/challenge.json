@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:06:40Z",
+ "generated_at": "2026-12-23T22:29:29Z",
  "mode": "LIVE",
  "phase": "final",
  "challenge": {
@@ -234,7 +234,7 @@
    "pct_called": 0.0972,
    "raffle": false,
    "excluded_va_calls": 0,
-   "tagged": 58,
+   "tagged": 57,
    "tagged_and_called": 41,
    "rank": 10
   },
@@ -921,7 +921,7 @@
   "tags": {
    "2027-Yes": 31,
    "2027-Maybe": 41,
-   "2027-No": 6
+   "2027-No": 5
   },
   "raffle_tickets": 2
  },
