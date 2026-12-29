@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:00:12Z",
+ "generated_at": "2026-12-29T22:59:35Z",
  "mode": "LIVE",
  "phase": "final",
  "challenge": {
@@ -235,7 +235,7 @@
    "raffle": false,
    "excluded_va_calls": 0,
    "tagged": 58,
-   "tagged_and_called": 41,
+   "tagged_and_called": 40,
    "rank": 10
   },
   {
